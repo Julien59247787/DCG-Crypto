@@ -244,6 +244,7 @@ void SettingsWidget::onSaveOptionsClicked()
                 args.removeAll(ZAPTXES2);
                 args.removeAll(UPGRADEWALLET);
                 args.removeAll(REINDEX);
+                args.removeAll(RESYNC);
 
                 Q_EMIT handleRestart(args);
             } else {

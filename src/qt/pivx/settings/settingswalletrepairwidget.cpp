@@ -114,6 +114,7 @@ void SettingsWalletRepairWidget::buildParameterlist(QString arg)
     args.removeAll(ZAPTXES2);
     args.removeAll(UPGRADEWALLET);
     args.removeAll(REINDEX);
+    args.removeAll(RESYNC);
 
     // Append repair parameter to command line.
     args.append(arg);
