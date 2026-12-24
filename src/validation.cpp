@@ -786,6 +786,12 @@ public:
 static DcgKeptFile keptBlockFile;
 static DcgKeptFile keptUndoFile;
 
+void DcgCloseKeptFiles()
+{
+    keptBlockFile.Close();
+    keptUndoFile.Close();
+}
+
 bool WriteBlockToDisk(const CBlock& block, FlatFilePos& pos)
 {
     // Open history file to append
@@ -3969,8 +3975,7 @@ bool ReplayBlocks(const CChainParams& params, CCoinsView* view)
 void UnloadBlockIndex()
 {
     LOCK(cs_main);
-    keptBlockFile.Close();
-    keptUndoFile.Close();
+    DcgCloseKeptFiles();
     setBlockIndexCandidates.clear();
     chainActive.SetTip(nullptr);
     pindexBestInvalid = nullptr;

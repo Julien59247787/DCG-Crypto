@@ -288,6 +288,7 @@ void Shutdown()
             //record that client took the proper shutdown procedure
             pblocktree->WriteFlag("shutdown", true);
         }
+        DcgCloseKeptFiles();
         pcoinsTip.reset();
         pcoinscatcher.reset();
         pcoinsdbview.reset();

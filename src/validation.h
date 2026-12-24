@@ -215,6 +215,8 @@ CAmount GetBlockValue(int nHeight);
 CBlockIndex* InsertBlockIndex(const uint256& hash) EXCLUSIVE_LOCKS_REQUIRED(cs_main);
 /** Flush all state, indexes and buffers to disk. */
 void FlushStateToDisk();
+/** DCG : ferme les fichiers blk et rev gardes ouverts (a l'arret, sinon -resync ne peut pas les effacer sous Windows). */
+void DcgCloseKeptFiles();
 
 
 /** (try to) add transaction to memory pool **/
