@@ -761,7 +761,7 @@
               <item>
                <widget class="QLabel" name="labelNextSuperblock">
                 <property name="text">
-                 <string notr="true">Next superblock unknown. Wait until the node is fully sync.</string>
+                 <string>Next superblock unknown. Wait until the node is fully sync.</string>
                 </property>
                 <property name="wordWrap">
                  <bool>true</bool>

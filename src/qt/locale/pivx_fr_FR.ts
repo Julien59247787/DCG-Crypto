@@ -232,6 +232,10 @@ Are you sure?</source>
 <context>
     <name>AskPassphraseDialog</name>
     <message>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
+        <translation>Votre portefeuille est maintenant chiffré. Attention : le chiffrement ne protège pas totalement vos DCG contre le vol par un logiciel malveillant présent sur votre ordinateur.</translation>
+    </message>
+    <message>
         <source>Passphrase Dialog</source>
         <translation>Dialogue phrase secrète</translation>
     </message>
@@ -568,6 +572,10 @@ pour le staking</translation>
 <context>
     <name>ColdStakingWidget</name>
     <message>
+        <source>Blacklist</source>
+        <translation>Liste noire</translation>
+    </message>
+    <message>
         <source>Owner address (optional, if empty a new address will be created)</source>
         <translation>Adresse propriétaire (optionnel, si vide une nouvelle adresse sera créée)</translation>
     </message>
@@ -887,6 +895,14 @@ propriétaire</translation>
 <context>
     <name>DashboardWidget</name>
     <message>
+        <source>Staking/MN Rewards</source>
+        <translation>Récompenses staking et MN</translation>
+    </message>
+    <message>
+        <source>Rewards statistics</source>
+        <translation>Statistiques des récompenses</translation>
+    </message>
+    <message>
         <source>Amount of DCG stakes and masternodes rewards.</source>
         <translation>Récompenses de staking et de masternodes.</translation>
     </message>
@@ -1040,6 +1056,18 @@ Il commencera automatiquement dès que le portefeuille aura assez de confirmatio
 </context>
 <context>
     <name>GovernanceWidget</name>
+    <message>
+        <source>Next superblock unknown. Wait until the node is fully sync.</source>
+        <translation>Prochain superbloc inconnu. Attendez la fin de la synchronisation.</translation>
+    </message>
+    <message>
+        <source>Create Proposal</source>
+        <translation>Créer une proposition</translation>
+    </message>
+    <message>
+        <source>Cannot create proposal, superblock is too close. Need to wait %1 blocks</source>
+        <translation>Impossible de créer la proposition : le prochain superbloc est trop proche. Attendez encore %1 blocs</translation>
+    </message>
     <message>
         <source>Governance</source>
         <translation>Gouvernance</translation>
@@ -1343,12 +1371,38 @@ Faites partie du DAO.</translation>
 <context>
     <name>MasterNodesWidget</name>
     <message>
+        <source>Select the source of coins to create a Masternode</source>
+        <translation>Choisir les pièces utilisées pour créer un masternode</translation>
+    </message>
+    <message>
+        <source>Coin Control</source>
+        <translation>Contrôle des pièces</translation>
+    </message>
+    <message>
+        <source>successfully started</source>
+        <translation>a démarré</translation>
+    </message>
+    <message>
+        <source>failed to start.
+Error: %1</source>
+        <translation>n'a pas démarré.
+Erreur : %1</translation>
+    </message>
+    <message>
+        <source>Not enough coins selected to create a masternode, %1 required.</source>
+        <translation>Pas assez de pièces choisies pour créer un masternode : %1 sont nécessaires.</translation>
+    </message>
+    <message>
+        <source>Invalid collateral output index</source>
+        <translation>Numéro de sortie de la garantie non valide</translation>
+    </message>
+    <message>
         <source>Start All</source>
         <translation>Tout démarrer</translation>
     </message>
     <message>
         <source>Start Inactive/s</source>
-        <translation>Démarer les inactifs</translation>
+        <translation>Démarrer les inactifs</translation>
     </message>
     <message>
         <source>Full nodes that incentivize node operators to perform the core consensus functions
@@ -1645,6 +1699,10 @@ STAKING</source>
 <context>
     <name>PIVXGUI</name>
     <message>
+        <source>Information</source>
+        <translation>Informations</translation>
+    </message>
+    <message>
         <source>Wallet</source>
         <translation>Portefeuille</translation>
     </message>
@@ -1742,6 +1800,10 @@ Adresse : %4
 <context>
     <name>ProposalCard</name>
     <message>
+        <source>Over Budget</source>
+        <translation>Hors budget</translation>
+    </message>
+    <message>
         <source>Inactive proposal</source>
         <translation>Projet inactif</translation>
     </message>
@@ -1823,6 +1885,42 @@ Adresse : %4
     </context>
 <context>
     <name>QObject</name>
+    <message>
+        <source>A fee %1 times higher than %2 per kB is considered an insanely high fee.</source>
+        <translation>Des frais %1 fois supérieurs à %2 par ko sont considérés comme beaucoup trop élevés.</translation>
+    </message>
+    <message>
+        <source>Duplicate address found, can only send to each address once per send operation.</source>
+        <translation>Adresse en double : chaque adresse ne peut recevoir qu'une fois par envoi.</translation>
+    </message>
+    <message>
+        <source>The transaction is not valid!</source>
+        <translation>La transaction n'est pas valide !</translation>
+    </message>
+    <message>
+        <source>The total amount to pay exceeds the available balance when the %1 transaction fee is included.</source>
+        <translation>Le total à payer, avec %1 de frais, dépasse le solde disponible.</translation>
+    </message>
+    <message>
+        <source>The recipient address is not valid, please recheck.</source>
+        <translation>L'adresse du destinataire n'est pas valide, vérifiez-la.</translation>
+    </message>
+    <message>
+        <source>The amount to pay must be larger than 0.</source>
+        <translation>Le montant à payer doit être supérieur à 0.</translation>
+    </message>
+    <message>
+        <source>The amount to pay exceeds the available balance.</source>
+        <translation>Le montant à payer dépasse le solde disponible.</translation>
+    </message>
+    <message>
+        <source>Error: The wallet was unlocked for staking only. Unlock canceled.</source>
+        <translation>Erreur : le portefeuille n'a été déverrouillé que pour le staking. Déverrouillage annulé.</translation>
+    </message>
+    <message>
+        <source>Error: The wallet is unlocked for staking only. Fully unlock the wallet to send the transaction.</source>
+        <translation>Erreur : le portefeuille n'est déverrouillé que pour le staking. Déverrouillez-le complètement pour envoyer la transaction.</translation>
+    </message>
     <message>
         <source>Amount</source>
         <translation>Montant</translation>
@@ -2026,6 +2124,26 @@ Adresse : %4
     </context>
 <context>
     <name>RPCConsole</name>
+    <message>
+        <source>Ban Score</source>
+        <translation>Score d'exclusion</translation>
+    </message>
+    <message>
+        <source>Direction</source>
+        <translation>Sens</translation>
+    </message>
+    <message>
+        <source>The buttons below will restart the wallet with command-line options to repair the wallet, fix issues with corrupt blockchain files or missing/obsolete transactions.</source>
+        <translation>Les boutons ci-dessous redémarrent le portefeuille pour le réparer, corriger des fichiers de blockchain abîmés ou des transactions manquantes ou périmées.</translation>
+    </message>
+    <message>
+        <source>Network activity disabled</source>
+        <translation>Réseau désactivé</translation>
+    </message>
+    <message>
+        <source>&amp;Information</source>
+        <translation>&amp;Informations</translation>
+    </message>
     <message>
         <source>Tools window</source>
         <translation>Fenêtre outils</translation>
@@ -2924,6 +3042,10 @@ Voulez-vous continuer?
 <context>
     <name>SettingsBackupWallet</name>
     <message>
+        <source>Wallet Data (*.dat)</source>
+        <translation>Données du portefeuille (*.dat)</translation>
+    </message>
+    <message>
         <source>Change Wallet Passphrase</source>
         <translation>Changer la phrase secrète du portefeuille</translation>
     </message>
@@ -2949,7 +3071,7 @@ Souvenez vous de l'écrire et de la stocker en sécurité, afin d'éviter de per
     </message>
     <message>
         <source>Change Passphrase</source>
-        <translation>Modifier phrase secrète</translation>
+        <translation>Modifier la phrase</translation>
     </message>
     <message>
         <source>Backup Wallet</source>
@@ -3303,8 +3425,8 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
         <translation>Vous pouvez voir l'état de votre staking en survolant l'icône « cadeau » en haut du portefeuille. Le cadeau est allumé et indique que le staking est actif quand il fonctionne. Dans la console (%1), la commande %2 permet de le confirmer.</translation>
     </message>
     <message>
-        <source>Newly received DCG can be spent after 1 confirmation (about 1 minute). Staking and masternode rewards need 75 confirmations (about 75 minutes).</source>
-        <translation>Les DCG que vous recevez peuvent être dépensés après 1 confirmation (environ 1 minute). Les récompenses de staking et de masternode demandent 75 confirmations (environ 75 minutes).</translation>
+        <source>Newly received DCG can be spent after 1 confirmation (about 1 minute). Staking and masternode rewards need 76 confirmations (about 76 minutes).</source>
+        <translation>Les DCG que vous recevez peuvent être dépensés après 1 confirmation (environ 1 minute). Les récompenses de staking et de masternode demandent 76 confirmations (environ 76 minutes).</translation>
     </message>
     <message>
         <source>You must have a balance of DCG with a minimum of 60 confirmations.</source>
@@ -3324,7 +3446,7 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
     </message>
     <message>
         <source>What is DCG?</source>
-        <translation>Qu'est ce que DCG ?</translation>
+        <translation>Qu'est-ce que DCG ?</translation>
     </message>
     <message>
         <source>Why are my DCG unspendable?</source>
@@ -3368,7 +3490,7 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
     </message>
     <message>
         <source>6) What is a Masternode Controller?</source>
-        <translation>6) Qu'est ce qu'un contrôleur de Masternode?</translation>
+        <translation>6) Qu'est-ce qu'un contrôleur de Masternode?</translation>
     </message>
     <message>
         <source>You can read more here</source>
@@ -3380,7 +3502,7 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
     </message>
     <message>
         <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>DCG utilise un algorithme de consensus Proof of Stake (PoS) qui permet a tous ses porteurs de sécuriser le réseau en opérant des noeuds réseaux ou des Masternodes tout en gagnant des récompenses à chaque bloc.</translation>
+        <translation>DCG utilise un algorithme de consensus Proof of Stake (PoS) qui permet à tous ses porteurs de sécuriser le réseau en opérant des noeuds réseaux ou des Masternodes tout en gagnant des récompenses à chaque bloc.</translation>
     </message>
     <message>
         <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
@@ -3489,6 +3611,30 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
 </context>
 <context>
     <name>SettingsInformationWidget</name>
+    <message>
+        <source>Wallet Conf</source>
+        <translation>Configuration</translation>
+    </message>
+    <message>
+        <source>Network activity disabled</source>
+        <translation>Réseau désactivé</translation>
+    </message>
+    <message>
+        <source>Memory Pool</source>
+        <translation>Transactions en attente</translation>
+    </message>
+    <message>
+        <source>Information</source>
+        <translation>Informations</translation>
+    </message>
+    <message>
+        <source>Datadir:</source>
+        <translation>Dossier de données :</translation>
+    </message>
+    <message>
+        <source>Connections:</source>
+        <translation>Connexions :</translation>
+    </message>
     <message>
         <source>Network Monitor</source>
         <translation>Moniteur réseau</translation>
@@ -3646,6 +3792,10 @@ Confirmez-vous?
 <context>
     <name>SettingsSignMessageWidgets</name>
     <message>
+        <source>Signature</source>
+        <translation>Signature</translation>
+    </message>
+    <message>
         <source>Sign/Verify Message</source>
         <translation>Signer/Vérifier un message</translation>
     </message>
@@ -3744,6 +3894,26 @@ Confirmez-vous?
 </context>
 <context>
     <name>SettingsWalletOptionsWidget</name>
+    <message>
+        <source>Network activity enabled</source>
+        <translation>Réseau activé</translation>
+    </message>
+    <message>
+        <source>Network activity disabled</source>
+        <translation>Réseau désactivé</translation>
+    </message>
+    <message>
+        <source>Enable or disable network activity</source>
+        <translation>Activer ou désactiver le réseau</translation>
+    </message>
+    <message>
+        <source>Enable</source>
+        <translation>Activer</translation>
+    </message>
+    <message>
+        <source>Disable</source>
+        <translation>Désactiver</translation>
+    </message>
     <message>
         <source>Reset to default</source>
         <translation>Valeurs par défaut</translation>
@@ -3907,6 +4077,10 @@ Confirmez-vous?
 <context>
     <name>SettingsWidget</name>
     <message>
+        <source>Information</source>
+        <translation>Informations</translation>
+    </message>
+    <message>
         <source>Wallet Data</source>
         <translation>Données portefeuille</translation>
     </message>
@@ -4050,6 +4224,18 @@ Confirmez-vous ?
 </context>
 <context>
     <name>TopBar</name>
+    <message>
+        <source>Wallet Data (*.dat)</source>
+        <translation>Données du portefeuille (*.dat)</translation>
+    </message>
+    <message>
+        <source>Network activity disabled</source>
+        <translation>Réseau désactivé</translation>
+    </message>
+    <message>
+        <source>Immature</source>
+        <translation>Immature</translation>
+    </message>
     <message>
         <source>shielded</source>
         <translation>protégé</translation>
@@ -4264,6 +4450,10 @@ nouvelle sauvegarde sera créée.
 </context>
 <context>
     <name>TransactionTableModel</name>
+    <message>
+        <source>Budget Payment</source>
+        <translation>Paiement du budget</translation>
+    </message>
     <message>
         <source>Address</source>
         <translation>Adresse</translation>
@@ -4651,6 +4841,10 @@ Portefeuille %1</translation>
 <context>
     <name>governancewidget</name>
     <message>
+        <source>Next superblock unknown. Wait until the node is fully sync.</source>
+        <translation>Prochain superbloc inconnu. Attendez la fin de la synchronisation.</translation>
+    </message>
+    <message>
         <source>No active proposals yet</source>
         <translation>Aucun projet actif</translation>
     </message>
@@ -4673,6 +4867,62 @@ Portefeuille %1</translation>
 </context>
 <context>
     <name>pivx-core</name>
+    <message>
+        <source>Finished</source>
+        <translation>Terminée</translation>
+    </message>
+    <message>
+        <source>Not Passing</source>
+        <translation>Refusée</translation>
+    </message>
+    <message>
+        <source>Passing</source>
+        <translation>Acceptée</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>En attente</translation>
+    </message>
+    <message>
+        <source>Amount exceeding the maximum available of %s DCG</source>
+        <translation>Montant supérieur au maximum disponible de %s DCG</translation>
+    </message>
+    <message>
+        <source>Amount below the minimum of %s DCG</source>
+        <translation>Montant inférieur au minimum de %s DCG</translation>
+    </message>
+    <message>
+        <source>Proposal is not valid %s</source>
+        <translation>Proposition non valide %s</translation>
+    </message>
+    <message>
+        <source>invalid recipient address for the proposal</source>
+        <translation>adresse du destinataire de la proposition non valide</translation>
+    </message>
+    <message>
+        <source>Invalid payment count, cannot be greater than %d</source>
+        <translation>Nombre de paiements non valide : %d au maximum</translation>
+    </message>
+    <message>
+        <source>Invalid payment count, must be greater than zero.</source>
+        <translation>Nombre de paiements non valide : il doit être supérieur à zéro.</translation>
+    </message>
+    <message>
+        <source>Invalid URL, invalid characters</source>
+        <translation>Adresse web non valide : caractères interdits</translation>
+    </message>
+    <message>
+        <source>Invalid name, maximum size of %d exceeded</source>
+        <translation>Nom non valide : plus de %d caractères</translation>
+    </message>
+    <message>
+        <source>Invalid name, invalid characters</source>
+        <translation>Nom non valide : caractères interdits</translation>
+    </message>
+    <message>
+        <source>Passing not funded</source>
+        <translation>Acceptée, non financée</translation>
+    </message>
     <message>
         <source>Distributed under the MIT software license, see the accompanying file COPYING or &lt;http://www.opensource.org/licenses/mit-license.php&gt;.</source>
         <translation>Distribué sous la licence du logiciel MIT, consultez le fichier d'accompagnement COPYING ou &lt;http://www.opensource.org/licenses/mit-license.php&gt;.</translation>
@@ -5379,6 +5629,83 @@ Portefeuille %1</translation>
     <message>
         <source>Include delegated</source>
         <translation>Inclus les délégations</translation>
+    </message>
+</context>
+<context>
+    <name>std</name>
+    <message>
+        <source>MN alias %1 not found in %2 file</source>
+        <translation>Masternode %1 introuvable dans le fichier %2</translation>
+    </message>
+    <message>
+        <source>Invalid %1 file</source>
+        <translation>Fichier %1 non valide</translation>
+    </message>
+    <message>
+        <source>Error parsing %1 file</source>
+        <translation>Erreur de lecture du fichier %1</translation>
+    </message>
+    <message>
+        <source>%1 file doesn't exists</source>
+        <translation>Le fichier %1 n'existe pas</translation>
+    </message>
+</context>
+<context>
+    <name>BitcoinUnits</name>
+    <message>
+        <source>Prepare master node failed.
+
+%1
+</source>
+        <translation>La préparation du masternode a échoué.
+
+%1
+</translation>
+    </message>
+    <message>
+        <source>Invalid collateral output index</source>
+        <translation>Numéro de sortie de la garantie non valide</translation>
+    </message>
+    <message>
+        <source>Cannot send collateral transaction.
+
+%1</source>
+        <translation>Impossible d'envoyer la transaction de garantie.
+
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>GUIUtil</name>
+    <message>
+        <source>URL copied to clipboard</source>
+        <translation>Adresse web copiée</translation>
+    </message>
+    <message>
+        <source>Recipient copied to clipboard</source>
+        <translation>Destinataire copié</translation>
+    </message>
+    <message>
+        <source>Proposal name copied to clipboard</source>
+        <translation>Nom de la proposition copié</translation>
+    </message>
+    <message>
+        <source>ID copied to clipboard</source>
+        <translation>Identifiant copié</translation>
+    </message>
+</context>
+<context>
+    <name>QString</name>
+    <message>
+        <source>Masternode created! Wait %1 confirmations before starting it.</source>
+        <translation>Masternode créé ! Attendez %1 confirmations avant de le démarrer.</translation>
+    </message>
+</context>
+<context>
+    <name>MNModel</name>
+    <message>
+        <source>Unknown error</source>
+        <translation>Erreur inconnue</translation>
     </message>
 </context>
 </TS>

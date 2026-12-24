@@ -89,7 +89,7 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
     QString unspendablePIVContent = formatFAQContent(
         formatFAQParagraph(
             tr("Newly received DCG can be spent after 1 confirmation (about 1 minute). "
-               "Staking and masternode rewards need 75 confirmations (about 75 minutes).")) +
+               "Staking and masternode rewards need 76 confirmations (about 76 minutes).")) +
         formatFAQParagraph(
             tr("Your DCG wallet also needs to be completely synchronized "
                "to see and spend balances on the network.")));

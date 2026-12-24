@@ -4460,7 +4460,7 @@ stvorit će se nova sigurnosna kopija.
     </message>
     <message>
         <source>Burned DCG</source>
-        <translation>Uništeni PIVovi</translation>
+        <translation>Uništeni DCG</translation>
     </message>
     <message>
         <source>watch-only</source>

@@ -1794,7 +1794,7 @@ Adres: %4
     </message>
     <message>
         <source>Cannot start dailycrypto: click-to-pay handler</source>
-        <translation>Kan pivx niet starten: click-to-pay handler</translation>
+        <translation>Kan dailycrypto niet starten: click-to-pay handler</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>

@@ -92,7 +92,7 @@ GovernanceWidget::GovernanceWidget(PIVXGUI* parent) :
     setCssProperty(ui->imgWarning, "ic-warning");
 
     // Create proposal
-    ui->btnCreateProposal->setTitleClassAndText("btn-title-grey", "Create Proposal");
+    ui->btnCreateProposal->setTitleClassAndText("btn-title-grey", tr("Create Proposal"));
     ui->btnCreateProposal->setSubTitleClassAndText("text-subtitle", tr("Prepare and submit a new proposal."));
     connect(ui->btnCreateProposal, &OptionButton::clicked, this, &GovernanceWidget::onCreatePropClicked);
     ui->emptyContainer->setVisible(false);

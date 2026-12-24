@@ -3213,7 +3213,7 @@ HH        FAQ
 HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH*/
 
 *[cssClass="text-title-faq"] {
-    color:#6a93c9;
+    color: #b4d2ff;
     font-size:26px;
 }
 
@@ -3259,7 +3259,7 @@ QPushButton[cssClass="btn-faq-web"] {
     background-color:transparent;
     border:none;
     font-size:16px;
-    color: #6a93c9;
+    color: #b4d2ff;
     text-align:left;
 }
 
@@ -3377,7 +3377,7 @@ QPushButton[cssClass="ic-step-confirm-welcome"] {
 
 
 *[cssClass="line-welcome"] {
-    background-color: #677389;
+    background-color: #c3cede;
 }
 
 *[cssClass="container-welcome-stack"] {
@@ -3455,7 +3455,7 @@ QPushButton[cssClass="btn-welcome-number-check"] {
     background-color:transparent;
     font-size:14px;
     border-radius:11px;
-    color: #677389;
+    color: #c3cede;
 }
 
 QPushButton[cssClass="btn-welcome-number-check"]:checked {
@@ -3470,14 +3470,14 @@ QPushButton[cssClass="btn-welcome-name-check"] {
     background-color: transparent;
     border:none;
     font-size:20px;
-    color: #677389;
+    color: #c3cede;
 }
 
 QPushButton[cssClass="btn-welcome-name-check"]:checked {
     background-color:transparent;
     border:none;
     font-size:20px;
-    color: #6a93c9;
+    color: #b4d2ff;
 }
 
 

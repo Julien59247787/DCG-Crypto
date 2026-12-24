@@ -120,7 +120,7 @@ bool AppInit(int argc, char* argv[])
 
 #ifndef WIN32
         if (gArgs.GetBoolArg("-daemon", false)) {
-            fprintf(stdout, "PIVX server starting\n");
+            fprintf(stdout, "DCG server starting\n");
 
             // Daemonize
             pid_t pid = fork();

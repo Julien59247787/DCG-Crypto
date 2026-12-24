@@ -27,6 +27,9 @@
 
 const int BITCOIN_IPC_CONNECT_TIMEOUT = 1000; // milliseconds
 const QString BITCOIN_IPC_PREFIX("dailycrypto:");
+// DCG : liens crees par les versions 3.0.0 et 3.0.1, encore acceptes
+const QString OLD_IPC_PREFIX("pivx:");
+static bool IsPaymentUri(const QString& s) { return s.startsWith(BITCOIN_IPC_PREFIX, Qt::CaseInsensitive) || s.startsWith(OLD_IPC_PREFIX, Qt::CaseInsensitive); }
 
 //
 // Create a name that is unique for:
@@ -73,7 +76,7 @@ void PaymentServer::ipcParseCommandLine(int argc, char* argv[])
         // network as that would require fetching and parsing the payment request.
         // That means clicking such an URI which contains a testnet payment request
         // will start a mainnet instance and throw a "wrong network" error.
-        if (arg.startsWith(BITCOIN_IPC_PREFIX, Qt::CaseInsensitive)) // pivx: URI
+        if (IsPaymentUri(arg)) // pivx: URI
         {
             savedPaymentRequests.append(arg);
 
@@ -194,7 +197,7 @@ void PaymentServer::handleURIOrFile(const QString& s)
         return;
     }
 
-    if (s.startsWith(BITCOIN_IPC_PREFIX, Qt::CaseInsensitive)) // pivx: URI
+    if (IsPaymentUri(s)) // pivx: URI
     {
         QUrlQuery uri((QUrl(s)));
         // normal URI
