@@ -888,7 +888,7 @@ propriétaire</translation>
     <name>DashboardWidget</name>
     <message>
         <source>Amount of DCG stakes and masternodes rewards.</source>
-        <translation>Montant de vos récompenses de staking et de masternodes.</translation>
+        <translation>Récompenses de staking et de masternodes.</translation>
     </message>
     <message>
         <source>View your account's history</source>
