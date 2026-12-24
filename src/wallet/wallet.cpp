@@ -2527,7 +2527,7 @@ bool CWallet::GetMasternodeVinAndKeys(CPubKey& pubKeyRet,
     // Masternode collateral value
     const auto& consensus = Params().GetConsensus();
     if (txOut.nValue != consensus.nMNCollateralAmt) {
-        strError = strprintf("Invalid collateral tx value, must be %s PIV", FormatMoney(Params().GetConsensus().nMNCollateralAmt));
+        strError = strprintf("Invalid collateral tx value, must be %s DCG", FormatMoney(Params().GetConsensus().nMNCollateralAmt));
         return error("%s: tx %s, index %d not a masternode collateral", __func__, collateralOut.hash.GetHex(), collateralOut.n);
     }
 

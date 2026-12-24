@@ -289,7 +289,7 @@ for staking</source>
     </message>
     <message>
         <location line="-15"/>
-        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your PIVs from being stolen by malware infecting your computer.</source>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -418,7 +418,7 @@ for staking</source>
     </message>
     <message>
         <location line="+81"/>
-        <source>Select PIV Outputs to Spend</source>
+        <source>Select DCG Outputs to Spend</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1898,7 +1898,7 @@ Error: %1</source>
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press &quot;start&quot;).
 </source>
@@ -2259,7 +2259,7 @@ Address: %4
     </message>
     <message>
         <location line="-54"/>
-        <source>Cannot start pivx: click-to-pay handler</source>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3466,7 +3466,7 @@ try unlocking the wallet</source>
     </message>
     <message>
         <location line="-43"/>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3570,7 +3570,7 @@ try unlocking the wallet</source>
     </message>
     <message>
         <location line="+72"/>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the &quot;change&quot; PIVX address</source>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the &quot;change&quot; DCG address</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4477,7 +4477,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     <name>SettingsFaqWidget</name>
     <message>
         <location filename="../pivx/settings/forms/settingsfaqwidget.ui" line="+166"/>
-        <source>1) What is PIVX?</source>
+        <source>1) What is DCG?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4840,7 +4840,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+4"/>
-        <source>Unable to open pivx.conf with default application</source>
+        <source>Unable to open dailycrypto.conf with default application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4980,7 +4980,7 @@ Are you sure?
     </message>
     <message>
         <location line="-62"/>
-        <source>PIVX address or contact label</source>
+        <source>DCG address or contact label</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6009,7 +6009,7 @@ backup will be created.
     </message>
     <message>
         <location line="+2"/>
-        <source>Burned PIVs</source>
+        <source>Burned DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

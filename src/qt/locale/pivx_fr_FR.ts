@@ -174,7 +174,7 @@
     </message>
     <message>
         <source>Invalid Contact Address</source>
-        <translation>Adresse Pivx incorrecte</translation>
+        <translation>Adresse de contact incorrecte</translation>
     </message>
     <message>
         <source>Cannot store your own address as contact</source>
@@ -417,8 +417,8 @@ pour le staking</translation>
         <translation>Sélection des pièces</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>Choisir les sorties PIV à dépenser</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>Choisir les sorties DCG à dépenser</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -1108,7 +1108,7 @@ Faites partie du DAO.</translation>
     </message>
     <message>
         <source>Cannot create proposal, need to have at least %1 to pay for the proposal fee</source>
-        <translation>Impossible de créer un projet, %1 PIV sont requis afin de payer les frais de soumission</translation>
+        <translation>Impossible de créer un projet, %1 sont requis afin de payer les frais de soumission</translation>
     </message>
     <message>
         <source>Proposal transaction fee broadcasted!</source>
@@ -1317,11 +1317,11 @@ Faites partie du DAO.</translation>
     </message>
     <message>
         <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>Pour créer un Masternode, vous devez bloquer %1 (l'unité de DCG) sur le réseau (ces DCG restent en votre possession et ne quitteront jamais votre portefeuille).</translation>
+        <translation>Pour créer un Masternode, vous devez bloquer %1 sur le réseau (ces DCG restent en votre possession et ne quitteront jamais votre portefeuille).</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
-        <translation>Vous pouvez désactiver le Masternode et débloquer ces PIVs à tout moment.</translation>
+        <translation>Vous pouvez désactiver le Masternode et débloquer ces DCG à tout moment.</translation>
     </message>
     <message>
         <source>A transaction of %1 will be made</source>
@@ -1453,7 +1453,7 @@ Merci de patienter quelques minutes de plus (le dépôt de garantie du Masternod
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
@@ -1461,7 +1461,7 @@ this controller wallet (select the Masternode in the list and press "start").
 sur un serveur distant vers votre presse-papiers.
 
 
-Il vous suffira de coller les données dans le fichier pivx.conf
+Il vous suffira de coller les données dans le fichier dailycrypto.conf
 de votre serveur distant, le démarrer, puis de lancer le masternode en utilisant
 ce portefeuille (sélectionnez le masternode dans la liste et appuyez sur "Démarrer").
 </translation>
@@ -1720,8 +1720,8 @@ Adresse : %4
         <translation>Adresse de paiement invalide %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>Impossible de démarrer pivx: gestionnaire click-to-pay</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>Impossible de démarrer dailycrypto: gestionnaire click-to-pay</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -2494,8 +2494,8 @@ essayez de dévérouiller le portefeuille</translation>
         <translation>Montant</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>Plutôt que de ne partager qu'une adresse PIVX, vous pouvez créer une demande de paiement, et  y ajouter des informations complémentaires</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>Plutôt que de ne partager qu'une adresse DCG, vous pouvez créer une demande de paiement, et  y ajouter des informations complémentaires</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2577,8 +2577,8 @@ essayez de dévérouiller le portefeuille</translation>
         <translation>Adresse personnalisée pour el change</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>Le reste de la valeur résultant des entrées moins les sorties sera envoyé à l'adresse "change" de PIVX </translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>Le reste de la valeur résultant des entrées moins les sorties sera envoyé à l'adresse "change" de DCG </translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3299,6 +3299,14 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
 <context>
     <name>SettingsFaqWidget</name>
     <message>
+        <source>You can see the status of staking in the wallet by mousing over the package icon in the row at the top of the wallet interface. The package will be lit up and will state "Staking active" to indicate it is staking. Using the command line interface (%1); the command %2 will confirm that staking is active.</source>
+        <translation>Vous pouvez voir l'état de votre staking en survolant l'icône « cadeau » en haut du portefeuille. Le cadeau est allumé et indique que le staking est actif quand il fonctionne. Dans la console (%1), la commande %2 permet de le confirmer.</translation>
+    </message>
+    <message>
+        <source>Newly received DCG can be spent after 1 confirmation (about 1 minute). Staking and masternode rewards need 75 confirmations (about 75 minutes).</source>
+        <translation>Les DCG que vous recevez peuvent être dépensés après 1 confirmation (environ 1 minute). Les récompenses de staking et de masternode demandent 75 confirmations (environ 75 minutes).</translation>
+    </message>
+    <message>
         <source>You must have a balance of DCG with a minimum of 60 confirmations.</source>
         <translation>Vous devez avoir un solde de DCG avec un minimum de 60 confirmations.</translation>
     </message>
@@ -3307,8 +3315,8 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
         <translation>DCG est une forme de monnaie numérique basée sur la technologie blockchain, qui peut être transférée partout dans le monde, instantanément et avec des frais presque nuls.</translation>
     </message>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) Qu'est ce que PIVX?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) Qu'est-ce que DCG ?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3372,7 +3380,7 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
     </message>
     <message>
         <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>DCG utilise un algorithme de consensus Proof of Staks (PoS) qui permet a tous ses porteurs de sécuriser le réseau en opérant des noeuds réseaux ou des Masternodes tout en gagnant des récompenses à chaque bloc.</translation>
+        <translation>DCG utilise un algorithme de consensus Proof of Stake (PoS) qui permet a tous ses porteurs de sécuriser le réseau en opérant des noeuds réseaux ou des Masternodes tout en gagnant des récompenses à chaque bloc.</translation>
     </message>
     <message>
         <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
@@ -3550,8 +3558,8 @@ Il y a eu une erreur de sauvegarde de la liste d'adresses vers %1. SVP rééssay
         <translation>Impossible d'ouvrir le répertoire de backups</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>Impossible d'ouvrir pivx.conf avec l'application par défaut</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>Impossible d'ouvrir dailycrypto.conf avec l'application par défaut</translation>
     </message>
     <message>
         <source>In:</source>
@@ -3658,8 +3666,8 @@ Confirmez-vous?
         <translation>Sélectionnez le mode</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>Adresse PIVX ou nom du contact</translation>
+        <source>DCG address or contact label</source>
+        <translation>Adresse DCG ou nom du contact</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4373,8 +4381,8 @@ nouvelle sauvegarde sera créée.
         <translation>Envoi protégé vers</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>PIVs détruits</translation>
+        <source>Burned DCG</source>
+        <translation>DCG détruits</translation>
     </message>
     <message>
         <source>watch-only</source>
@@ -4687,7 +4695,7 @@ Portefeuille %1</translation>
     </message>
     <message>
         <source>Warning: We do not appear to fully agree with our peers! You may need to upgrade, or other nodes may need to upgrade.</source>
-        <translation>Attention: Il semble que nous soyons en désaccord avec nos pairs sur le réseau! Cela signifie que vous pourriez avoir besoin de mettre à jour votre PIVX Core, ou que les autres noeuds aient besoin de se mettre à jour de leur côté.</translation>
+        <translation>Attention: Il semble que nous soyons en désaccord avec nos pairs sur le réseau! Cela signifie que vous pourriez avoir besoin de mettre à jour votre DCG Core, ou que les autres noeuds aient besoin de se mettre à jour de leur côté.</translation>
     </message>
     <message>
         <source>"local" vote is no longer available with DMNs. Use "alias" from the wallet with the voting key.</source>

@@ -433,8 +433,8 @@ for staking</source>
         <translation>কয়েন নির্বাচন</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>ব্যয় করতে PIV আউটপুট নির্বাচন করুন</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>ব্যয় করতে DCG আউটপুট নির্বাচন করুন</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -1534,7 +1534,7 @@ Please wait few more minutes (masternode collaterals require %1 confirmations).<
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
@@ -1542,8 +1542,8 @@ this controller wallet (select the Masternode in the list and press "start").
 আপনার একটি দূরবর্তী সার্ভারে রপ্তানী করতে চলেছেন।
 
 
-আপনাকে আপনার রিমোট সার্ভারের pivx.conf ফাইলে এই ডেটা পেস্ট করতে হবে
-এবং PIVX নোডটি শুরু করতে হবে।
+আপনাকে আপনার রিমোট সার্ভারের dailycrypto.conf ফাইলে এই ডেটা পেস্ট করতে হবে
+এবং DCG নোডটি শুরু করতে হবে।
 তারপরে এই নিয়ন্ত্রক ওয়ালেট ব্যবহার করে মাস্টারনোড শুরু করতে হবে (তালিকার
 মাস্টারনোড নির্বাচন করুন এবং "শুরু" টিপুন)।
 </translation>
@@ -1831,8 +1831,8 @@ Address: %4
         <translation>ভুল অর্থ প্রদানের ঠিকানা %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>PIVX অ্যাপ্লিকেশন শুরু করা যাবে না: ক্লিক-টু-পে হ্যান্ডলার</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>DCG অ্যাপ্লিকেশন শুরু করা যাবে না: ক্লিক-টু-পে হ্যান্ডলার</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -2705,8 +2705,8 @@ try unlocking the wallet</source>
         <translation>পরিমাণ</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>শুধুমাত্র একটি PIVX ঠিকানা শেয়ার করার পরিবর্তে, আপনি আরও তথ্য যুক্ত একটি পূর্ণ অর্থ প্রদানের অনুরোধ তৈরি করতে পারেন</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>শুধুমাত্র একটি DCG ঠিকানা শেয়ার করার পরিবর্তে, আপনি আরও তথ্য যুক্ত একটি পূর্ণ অর্থ প্রদানের অনুরোধ তৈরি করতে পারেন</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2788,8 +2788,8 @@ try unlocking the wallet</source>
         <translation>অবশিষ্টাংশ বা খুচরা রাখার ঠিকানা</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>আউটপুট এবং ইনপুটের পার্থক্য "অবশিষ্টাংশ বা খুচরা" রাখার PIVX ঠিকানায় যায়</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>আউটপুট এবং ইনপুটের পার্থক্য "অবশিষ্টাংশ বা খুচরা" রাখার DCG ঠিকানায় যায়</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3530,8 +3530,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>১) PIVX কি?</translation>
+        <source>1) What is DCG?</source>
+        <translation>১) DCG কি?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3821,8 +3821,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>ব্যাকআপ ফোল্ডার খুলতে অক্ষম৷</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>ডিফল্ট অ্যাপ্লিকেশন সহ pivx.conf খুলতে অক্ষম৷</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>ডিফল্ট অ্যাপ্লিকেশন সহ dailycrypto.conf খুলতে অক্ষম৷</translation>
     </message>
     <message>
         <source>In:</source>
@@ -3933,8 +3933,8 @@ Are you sure?
         <translation>বার্তা</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>PIVX ঠিকানা বা যোগাযোগের লেবেল</translation>
+        <source>DCG address or contact label</source>
+        <translation>DCG ঠিকানা বা যোগাযোগের লেবেল</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4712,8 +4712,8 @@ backup will be created.
         <translation>সুরক্ষিত ভাবে প্রেরিত</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>PIVs পোড়ানো হয়েছে</translation>
+        <source>Burned DCG</source>
+        <translation>DCG পোড়ানো হয়েছে</translation>
     </message>
     <message>
         <source>watch-only</source>

@@ -55,7 +55,8 @@
 #include <QUrlQuery>
 #include <QMouseEvent>
 
-#define URI_SCHEME "pivx"
+#define URI_SCHEME "dailycrypto"
+#define URI_SCHEME_OLD "pivx" // DCG : liens crees par les versions 3.0.0 et 3.0.1, encore lus
 
 #if defined(Q_OS_MAC)
 
@@ -155,8 +156,8 @@ void updateWidgetTextAndCursorPosition(QLineEdit* widget, const QString& str)
 
 bool parseBitcoinURI(const QUrl& uri, SendCoinsRecipient* out)
 {
-    // return if URI is not valid or is no PIVX: URI
-    if (!uri.isValid() || uri.scheme() != QString(URI_SCHEME))
+    // return if URI is not valid or is no dailycrypto: URI
+    if (!uri.isValid() || (uri.scheme() != QString(URI_SCHEME) && uri.scheme() != QString(URI_SCHEME_OLD)))
         return false;
 
     SendCoinsRecipient rv;
@@ -204,12 +205,14 @@ bool parseBitcoinURI(const QUrl& uri, SendCoinsRecipient* out)
 
 bool parseBitcoinURI(QString uri, SendCoinsRecipient* out)
 {
-    // Convert pivx:// to pivx:
+    // Convert dailycrypto:// to dailycrypto:
     //
-    //    Cannot handle this later, because pivx:// will cause Qt to see the part after // as host,
+    //    Cannot handle this later, because dailycrypto:// will cause Qt to see the part after // as host,
     //    which will lower-case it (and thus invalidate the address).
     if (uri.startsWith(URI_SCHEME "://", Qt::CaseInsensitive)) {
         uri.replace(0, std::strlen(URI_SCHEME) + 3, URI_SCHEME ":");
+    } else if (uri.startsWith(URI_SCHEME_OLD "://", Qt::CaseInsensitive)) {
+        uri.replace(0, std::strlen(URI_SCHEME_OLD) + 3, URI_SCHEME ":");
     }
     QUrl uriInstance(uri);
     return parseBitcoinURI(uriInstance, out);
@@ -466,16 +469,45 @@ fs::path static StartupShortcutPath()
     return GetSpecialFolderPath(CSIDL_STARTUP) / "Daily Crypto Giveaways.lnk";
 }
 
+// DCG : jusqu'a la 3.0.1 le raccourci s'appelait "PIVX.lnk", comme celui du vrai wallet PIVX.
+// On ne reconnait que celui qui lance dailycrypto-qt.exe, pour ne jamais toucher a l'autre.
+fs::path static OldStartupShortcutPath()
+{
+    std::string chain = gArgs.GetChainName();
+    const char* name = chain == CBaseChainParams::TESTNET ? "PIVX (testnet).lnk" : chain == CBaseChainParams::REGTEST ? "PIVX (regtest).lnk" : "PIVX.lnk";
+    const fs::path path = GetSpecialFolderPath(CSIDL_STARTUP) / name;
+    if (!fs::exists(path)) return fs::path();
+
+    bool fOurs = false;
+    const HRESULT hinit = CoInitialize(nullptr);
+    IShellLinkW* psl = nullptr;
+    if (SUCCEEDED(CoCreateInstance(CLSID_ShellLink, nullptr, CLSCTX_INPROC_SERVER, IID_IShellLinkW, reinterpret_cast<void**>(&psl)))) {
+        IPersistFile* ppf = nullptr;
+        if (SUCCEEDED(psl->QueryInterface(IID_IPersistFile, reinterpret_cast<void**>(&ppf)))) {
+            WCHAR target[MAX_PATH] = {0};
+            if (SUCCEEDED(ppf->Load(path.wstring().c_str(), STGM_READ)) && SUCCEEDED(psl->GetPath(target, MAX_PATH, nullptr, SLGP_RAWPATH))) {
+                fOurs = QString::fromWCharArray(target).endsWith("dailycrypto-qt.exe", Qt::CaseInsensitive);
+            }
+            ppf->Release();
+        }
+        psl->Release();
+    }
+    if (SUCCEEDED(hinit)) CoUninitialize();
+    return fOurs ? path : fs::path();
+}
+
 bool GetStartOnSystemStartup()
 {
-    // check for PIVX*.lnk
-    return fs::exists(StartupShortcutPath());
+    // check for Daily Crypto Giveaways*.lnk
+    return fs::exists(StartupShortcutPath()) || !OldStartupShortcutPath().empty();
 }
 
 bool SetStartOnSystemStartup(bool fAutoStart)
 {
     // If the shortcut exists already, remove it for updating
     fs::remove(StartupShortcutPath());
+    const fs::path oldPath = OldStartupShortcutPath();
+    if (!oldPath.empty()) fs::remove(oldPath);
 
     if (fAutoStart) {
         CoInitialize(nullptr);
@@ -542,9 +574,23 @@ fs::path static GetAutostartFilePath()
     return GetAutostartDir() / "dailycrypto.desktop";
 }
 
+// DCG : jusqu'a la 3.0.1 le fichier s'appelait "pivx.desktop", comme celui du vrai wallet PIVX.
+// On ne reconnait que celui qui lance dailycrypto-qt, pour ne jamais toucher a l'autre.
+fs::path static OldAutostartFilePath()
+{
+    const fs::path path = GetAutostartDir() / "pivx.desktop";
+    fsbridge::ifstream file(path);
+    std::string line;
+    while (file.good() && getline(file, line)) {
+        if (line.compare(0, 5, "Exec=") == 0 && line.find("dailycrypto-qt") != std::string::npos) return path;
+    }
+    return fs::path();
+}
+
 bool GetStartOnSystemStartup()
 {
-    fsbridge::ifstream optionFile(GetAutostartFilePath());
+    const fs::path oldPath = OldAutostartFilePath();
+    fsbridge::ifstream optionFile(fs::exists(GetAutostartFilePath()) || oldPath.empty() ? GetAutostartFilePath() : oldPath);
     if (!optionFile.good())
         return false;
     // Scan through file for "Hidden=true":
@@ -562,6 +608,8 @@ bool GetStartOnSystemStartup()
 
 bool SetStartOnSystemStartup(bool fAutoStart)
 {
+    const fs::path oldPath = OldAutostartFilePath();
+    if (!oldPath.empty()) fs::remove(oldPath);
     if (!fAutoStart) {
         fs::remove(GetAutostartFilePath());
     } else {

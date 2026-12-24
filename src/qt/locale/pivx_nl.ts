@@ -326,8 +326,8 @@ voor staken</translation>
         <translation>Portemonneeversleuteling mislukt</translation>
     </message>
     <message>
-        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your PIVs from being stolen by malware infecting your computer.</source>
-        <translation>Uw portemonnee is nu versleuteld. Onthoud dat het versleutelen van uw portemonnee u niet volledig kan beschermen tegen malware infecties op uw computer die uw PIV's kunnen stelen.</translation>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
+        <translation>Uw portemonnee is nu versleuteld. Onthoud dat het versleutelen van uw portemonnee u niet volledig kan beschermen tegen malware infecties op uw computer die uw DCG's kunnen stelen.</translation>
     </message>
     <message>
         <source>OK</source>
@@ -417,8 +417,8 @@ voor staken</translation>
         <translation>Munt Selectie</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>Selecteer PIV Outputs om te besteden</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>Selecteer DCG Outputs om te besteden</translation>
     </message>
     <message>
         <source>Change:</source>
@@ -1529,7 +1529,7 @@ Fout: %1</translation>
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
@@ -1537,7 +1537,7 @@ this controller wallet (select the Masternode in the list and press "start").
 op een externe server aan uw klembord.
 
 
-U hoeft alleen de gegevens in het pivx.conf bestand te plakken
+U hoeft alleen de gegevens in het dailycrypto.conf bestand te plakken
 van uw externe server en start deze vervolgens de Masternode met
 deze controller portemonnee (selecteer de Masternode in de lijst en druk op "start").
 </translation>
@@ -1793,7 +1793,7 @@ Adres: %4
         <translation>Ongeldig betalingsadres %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
         <translation>Kan pivx niet starten: click-to-pay handler</translation>
     </message>
     <message>
@@ -2551,8 +2551,8 @@ probeer de portemonnee te ontgrendelen</translation>
         <translation>Bedrag</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>In plaats van een PIVX-adres te delen, kunt u een betalingsverzoek creëren dat meer informatie bundelt.</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>In plaats van een DCG-adres te delen, kunt u een betalingsverzoek creëren dat meer informatie bundelt.</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2626,8 +2626,8 @@ probeer de portemonnee te ontgrendelen</translation>
         <translation>Aangepast Wisselgeldadres</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>De rest van de waarde die resulteert uit de ingangen minus de waarde van de uitgangen gaat naar het "wisselgeld" PIVX-adres</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>De rest van de waarde die resulteert uit de ingangen minus de waarde van de uitgangen gaat naar het "wisselgeld" DCG-adres</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3332,8 +3332,8 @@ Er was een fout opgetreden tijdens het opslaan van deze adreslijst naar %1. Prob
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) Wat is PIVX?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) Wat is DCG?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3583,8 +3583,8 @@ Er was een fout opgetreden tijdens het opslaan van deze adreslijst naar %1. Prob
         <translation>Kan de back-upmap niet openen</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>Kan pivx.conf niet openen met de standaard applicatie</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>Kan dailycrypto.conf niet openen met de standaard applicatie</translation>
     </message>
     <message>
         <source>Network activity disabled</source>
@@ -3695,8 +3695,8 @@ Weet u het zeker?
         <translation>Bericht</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>PIVX adres of contactlabel</translation>
+        <source>DCG address or contact label</source>
+        <translation>DCG adres of contactlabel</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4451,8 +4451,8 @@ zal er een nieuwe back-up gemaakt worden.
         <translation>Shielded sturen naar</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>Verbrande PIVs</translation>
+        <source>Burned DCG</source>
+        <translation>Verbrande DCG</translation>
     </message>
     <message>
         <source>Anonymous</source>

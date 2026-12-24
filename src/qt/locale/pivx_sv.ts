@@ -332,8 +332,8 @@ for staking</source>
         <translation>Plånboks kryptering misslyckades</translation>
     </message>
     <message>
-        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your PIVs from being stolen by malware infecting your computer.</source>
-        <translation>Din plånbok är nu krypterad. Kom ihåg att din plånbok inte alltid kan skydda dina PIVs från att bli stulen pga skadmjukvara som har infekterad din dator.</translation>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
+        <translation>Din plånbok är nu krypterad. Kom ihåg att din plånbok inte alltid kan skydda dina DCG från att bli stulen pga skadmjukvara som har infekterad din dator.</translation>
     </message>
     <message>
         <source>OK</source>
@@ -423,8 +423,8 @@ for staking</source>
         <translation>Välj mynt</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>Välj PIV att Spendera</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>Välj DCG att Spendera</translation>
     </message>
     <message>
         <source>Change:</source>
@@ -1601,14 +1601,14 @@ plånboken låst</translation>
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
         <translation>Du är precis på väg att exportera nödvändig data för att köra en Masternode
 på en server.
 
-Du behöver bara infoga data i filen pivx.conf
+Du behöver bara infoga data i filen dailycrypto.conf
 på din server och starta den och starta sedan Masternode med
 denna plånbok (välj Masternode i listan och tryck på "start").
 </translation>
@@ -1879,8 +1879,8 @@ Adress: %4
         <translation>Ogiltig betalningsadress %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>Kan ej starta pivx: klicka-för-att-betala hanterare</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>Kan ej starta dailycrypto: klicka-för-att-betala hanterare</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -2689,8 +2689,8 @@ försök låsa upp plånboken</translation>
         <translation>Mängd</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>Istället för att bara dela en PIVX-adress kan du skapa en betalningsförfrågan och samla mer information.</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>Istället för att bara dela en DCG-adress kan du skapa en betalningsförfrågan och samla mer information.</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2772,8 +2772,8 @@ försök låsa upp plånboken</translation>
         <translation>Anpassad växelmynt adress</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>Resten av värdet som resulterar från inputs minus outputs går till "växel" PIVX-adressen.</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>Resten av värdet som resulterar från inputs minus outputs går till "växel" DCG-adressen.</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3505,8 +3505,8 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) Vad är PIVX?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) Vad är DCG?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3756,8 +3756,8 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
         <translation>Det går inte att öppna mappen för säkerhetskopior</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>Det går inte att öppna pivx.conf med standardprogrammet</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>Det går inte att öppna dailycrypto.conf med standardprogrammet</translation>
     </message>
     <message>
         <source>Network activity disabled</source>
@@ -3864,8 +3864,8 @@ Are you sure?
         <translation>Meddelande</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>PIVX adress eller kontakttagg</translation>
+        <source>DCG address or contact label</source>
+        <translation>DCG adress eller kontakttagg</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4601,8 +4601,8 @@ säkerhetskopia att skapas.
         <translation>Skyddat skicka till</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>Brända PIVs</translation>
+        <source>Burned DCG</source>
+        <translation>Brända DCG</translation>
     </message>
     <message>
         <source>watch-only</source>

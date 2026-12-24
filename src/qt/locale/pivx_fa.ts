@@ -434,8 +434,8 @@ for staking</source>
         <translation>انتخاب کوین</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>خروجی ها برای مصرف PIV را انتخاب کنید</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>خروجی ها برای مصرف DCG را انتخاب کنید</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -1539,14 +1539,14 @@ Please wait few more minutes (masternode collaterals require %1 confirmations).<
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
         <translation>شما قرار است داده‌های لازم برای اجرای یک مسترنود روی سرویر راه دور را در کلیپبورد خود صادر کنید.
 
 
-تنها باید داده‌ها را در فایل پیکربندی pivx.conf سرویر راه دور تان پِست کرده آن را راه اندازی کنید، بعد با استفاده از این کیف پول کنترل‌کننده، مسترنود را شروع کنید( مسترنود را در لیست انتخاب کرده و "شروع" را فشار دهید).
+تنها باید داده‌ها را در فایل پیکربندی dailycrypto.conf سرویر راه دور تان پِست کرده آن را راه اندازی کنید، بعد با استفاده از این کیف پول کنترل‌کننده، مسترنود را شروع کنید( مسترنود را در لیست انتخاب کرده و "شروع" را فشار دهید).
 </translation>
     </message>
     <message>
@@ -1840,7 +1840,7 @@ Address: %4
         <translation>آدرس پرداختی %1 نامعتبر</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
         <translation>امکان راه اندازی pivx نیست، کنترول کننده کلیک-برای-پرداخت</translation>
     </message>
     <message>
@@ -2722,8 +2722,8 @@ try unlocking the wallet</source>
         <translation>مقدار</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>بجای به اشتراک گذاری تنها یک آدرس PIVX، شما می‌توانید یک درخواست پرداخت ایجاد کرده، اطلاعات بیشتر جمع آوری کنید</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>بجای به اشتراک گذاری تنها یک آدرس DCG، شما می‌توانید یک درخواست پرداخت ایجاد کرده، اطلاعات بیشتر جمع آوری کنید</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2805,8 +2805,8 @@ try unlocking the wallet</source>
         <translation>شخصی سازی آدرس </translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation> باقیمانده مقدار حاصل از ورودی ها منهای مقدار خروجی به آدرس PIVX "تغییر" می رود.</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation> باقیمانده مقدار حاصل از ورودی ها منهای مقدار خروجی به آدرس DCG "تغییر" می رود.</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3547,8 +3547,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) PIVX چیست؟</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) DCG چیست؟</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3814,8 +3814,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>پوشه پشتیبان باز نمی شود</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>امکان باز کردن pivx.conf توسط برنامه پیش فرض نیست</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>امکان باز کردن dailycrypto.conf توسط برنامه پیش فرض نیست</translation>
     </message>
     <message>
         <source>In:</source>
@@ -3926,8 +3926,8 @@ Are you sure?
         <translation>پیام</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>برچسب مخاطب یا آدرس PIVX </translation>
+        <source>DCG address or contact label</source>
+        <translation>برچسب مخاطب یا آدرس DCG </translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4709,8 +4709,8 @@ backup will be created.
         <translation>ارسال محافظت شده shielded به</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>PIVs سوخته</translation>
+        <source>Burned DCG</source>
+        <translation>DCG سوخته</translation>
     </message>
     <message>
         <source>watch-only</source>

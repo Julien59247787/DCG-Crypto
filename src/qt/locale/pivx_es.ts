@@ -334,8 +334,8 @@ para staking</translation>
         <translation>El encriptado de la wallet ha fallado</translation>
     </message>
     <message>
-        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your PIVs from being stolen by malware infecting your computer.</source>
-        <translation>Tu wallet está ahora encriptada. Recuerda que encriptar tu wallet no puede proteger tus PIVs de ser robados por algún malware que infecte tu computadora.</translation>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
+        <translation>Tu wallet está ahora encriptada. Recuerda que encriptar tu wallet no puede proteger tus DCG de ser robados por algún malware que infecte tu computadora.</translation>
     </message>
     <message>
         <source>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</source>
@@ -425,8 +425,8 @@ para staking</translation>
         <translation>Selección de Moneda</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>Seleccionar Salidas PIV para Gastar</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>Seleccionar Salidas DCG para Gastar</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -1563,14 +1563,14 @@ Error: %1</translation>
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
         <translation>Estás a punto de exportar los datos necesarios para ejecutar un Masternode de un servidor remoto a tu portapapeles.
 
 
-Sólo tendrás que pegar los datos en el archivo pivx.conf de tu servidor remoto e iniciarlo, luego inicia el Masternode usando esta wallet de controladores (selecciona el Masternode en la lista y presione "start").
+Sólo tendrás que pegar los datos en el archivo dailycrypto.conf de tu servidor remoto e iniciarlo, luego inicia el Masternode usando esta wallet de controladores (selecciona el Masternode en la lista y presione "start").
 </translation>
     </message>
     <message>
@@ -1848,8 +1848,8 @@ Dirección: %4
         <translation>Dirección de pago inválida %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>No se puede iniciar pivx: módulo click-to-pay</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>No se puede iniciar dailycrypto: módulo click-to-pay</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -2682,8 +2682,8 @@ intenta desbloquear la wallet</translation>
         <translation>Cantidad</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>En lugar de compartir solo una dirección PIVX, puede crear una solicitud de pago, agrupando más información</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>En lugar de compartir solo una dirección DCG, puede crear una solicitud de pago, agrupando más información</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2761,8 +2761,8 @@ intenta desbloquear la wallet</translation>
         <translation>Cambio de dirección personalizado</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>El resto del valor resultante de las entradas menos el valor de las salidas va al "cambio" de dirección de PIVX</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>El resto del valor resultante de las entradas menos el valor de las salidas va al "cambio" de dirección de DCG</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3498,8 +3498,8 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) ¿Qué es PIVX?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) ¿Qué es DCG?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3749,8 +3749,8 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
         <translation>No se puede abrir la carpeta de copias de seguridad</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>No se puede abrir pivx.conf con la aplicación predeterminada</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>No se puede abrir dailycrypto.conf con la aplicación predeterminada</translation>
     </message>
     <message>
         <source>Network activity disabled</source>
@@ -3865,8 +3865,8 @@ Are you sure?
         <translation>Mensaje</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>Dirección PIVX o etiqueta de contacto</translation>
+        <source>DCG address or contact label</source>
+        <translation>Dirección DCG o etiqueta de contacto</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4650,8 +4650,8 @@ NOTA: después de la actualización, se creará una nueva copia de seguridad.
         <translation>Shielded enviado a</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>PIVs quemados</translation>
+        <source>Burned DCG</source>
+        <translation>DCG quemados</translation>
     </message>
     <message>
         <source>watch-only</source>

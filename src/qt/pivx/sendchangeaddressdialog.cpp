@@ -3,6 +3,7 @@
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
 #include "qt/pivx/sendchangeaddressdialog.h"
+#include "guiconstants.h"
 #include "qt/pivx/forms/ui_sendchangeaddressdialog.h"
 #include "qt/pivx/qtutils.h"
 
@@ -76,7 +77,7 @@ void SendChangeAddressDialog::accept()
         bool isStaking = false, isExchange = false, isShielded = false;
         dest = Standard::DecodeDestination(ui->lineEditAddress->text().toStdString(), isStaking, isExchange, isShielded);
 
-        if (!Standard::IsValidDestination(dest)) {
+        if (!Standard::IsValidDestination(dest) || (!DCG_SHIELD_ENABLED && isShielded)) {
             inform(tr("Invalid address"));
         } else if (isStaking) {
             inform(tr("Cannot use cold staking addresses for change"));

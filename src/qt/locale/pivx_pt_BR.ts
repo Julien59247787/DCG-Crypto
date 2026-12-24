@@ -329,8 +329,8 @@ para 'Staking'</translation>
         <translation>A criptografia da carteira falhou</translation>
     </message>
     <message>
-        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your PIVs from being stolen by malware infecting your computer.</source>
-        <translation>A sua carteira foi cifrada. Tenha em atenção que cifrar a sua carteira não previne o roubo dos seus PIVs por malware que esteja a afectar o seu computador.</translation>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
+        <translation>A sua carteira foi cifrada. Tenha em atenção que cifrar a sua carteira não previne o roubo dos seus DCG por malware que esteja a afectar o seu computador.</translation>
     </message>
     <message>
         <source>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</source>
@@ -420,8 +420,8 @@ para 'Staking'</translation>
         <translation>Seleção de Moedas</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>Selecione saídas PIV para gastar</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>Selecione saídas DCG para gastar</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -1573,7 +1573,7 @@ Erro: %1</translation>
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
@@ -1581,7 +1581,7 @@ this controller wallet (select the Masternode in the list and press "start").
 em um servidor remoto para a área de transferência.
 
 
-Você só precisará transferir os dados no arquivo pivx.conf
+Você só precisará transferir os dados no arquivo dailycrypto.conf
 do servidor remoto e inicie-o, reinicie o Masternode usando
 esta carteira do controlador (selecione o Masternode na lista e pressione "Iniciar").
 
@@ -1861,8 +1861,8 @@ Endereço: %4
         <translation>Carteira de pagamento inválida %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>PIVX não pode ser iniciado: gestão click-to-pay</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>DCG não pode ser iniciado: gestão click-to-pay</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -2715,8 +2715,8 @@ tente desbloquear a carteira.</translation>
         <translation>Quantidade</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>Em vez de partilhar um endereço PIVX, pode criar um pedido de pagamento, adicionando mais informação.</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>Em vez de partilhar um endereço DCG, pode criar um pedido de pagamento, adicionando mais informação.</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2798,8 +2798,8 @@ tente desbloquear a carteira.</translation>
         <translation>Personalizar endereço de alteração </translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>O valor remanescente entre a diferença dos valores de entrada menos os valores de saída irá para o endereço PIVX de remanescente.</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>O valor remanescente entre a diferença dos valores de entrada menos os valores de saída irá para o endereço DCG de remanescente.</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -3516,8 +3516,8 @@ Ocorreu um erro ao guardar a lista de endereços em %1. Por favor tente novament
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) O que é o PIVX?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) O que é o DCG?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3767,8 +3767,8 @@ Ocorreu um erro ao guardar a lista de endereços em %1. Por favor tente novament
         <translation>Não foi possível abrir a pasta de backups</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>Não foi possível abrir o ficheiro pivx.conf com a aplicação padrão</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>Não foi possível abrir o ficheiro dailycrypto.conf com a aplicação padrão</translation>
     </message>
     <message>
         <source>Network activity disabled</source>
@@ -3883,8 +3883,8 @@ Tem a certeza?
         <translation>Mensagem</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>Endereço PIVX ou etiqueta de contacto</translation>
+        <source>DCG address or contact label</source>
+        <translation>Endereço DCG ou etiqueta de contacto</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4669,8 +4669,8 @@ criado um novo backup.
         <translation>Shielded enviado para</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>PIVs queimados</translation>
+        <source>Burned DCG</source>
+        <translation>DCG queimados</translation>
     </message>
     <message>
         <source>watch-only</source>

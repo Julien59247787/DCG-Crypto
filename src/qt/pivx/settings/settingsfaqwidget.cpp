@@ -88,8 +88,8 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
 
     QString unspendablePIVContent = formatFAQContent(
         formatFAQParagraph(
-            tr("Newly received DCG requires 6 confirmations on the network "
-               "to become eligible for spending which can take ~6 minutes.")) +
+            tr("Newly received DCG can be spent after 1 confirmation (about 1 minute). "
+               "Staking and masternode rewards need 75 confirmations (about 75 minutes).")) +
         formatFAQParagraph(
             tr("Your DCG wallet also needs to be completely synchronized "
                "to see and spend balances on the network.")));
@@ -103,8 +103,8 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
             formatFAQListItem(tr("Once all those steps are followed staking should be enabled."))) +
         formatFAQParagraph(
             tr("You can see the status of staking in the wallet by mousing over the "
-               "package icon in the row on the top left of the wallet interface. The "
-               "package will be lit up and will state \"Staking Enabled\" to indicate "
+               "package icon in the row at the top of the wallet interface. The "
+               "package will be lit up and will state \"Staking active\" to indicate "
                "it is staking. Using the command line interface (%1); the command %2 "
                "will confirm that staking is active.")
                 .arg("dailycrypto-cli", "<span style=\"font-style:italic\">getstakingstatus</span>")));

@@ -335,8 +335,8 @@ do stakingu</translation>
         <translation>Szyfrowanie portfela nieudane</translation>
     </message>
     <message>
-        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your PIVs from being stolen by malware infecting your computer.</source>
-        <translation>Twój portfel jest teraz zaszyfrowany. Pamiętaj, że zaszyfrowanie portfela nie gwarantuje pełnej ochrony Twoich PIV's przed kradzieżą przez złośliwe oprogramowanie zainfekowane na Twoim komputerze.</translation>
+        <source>Your wallet is now encrypted. Remember that encrypting your wallet cannot fully protect your DCG from being stolen by malware infecting your computer.</source>
+        <translation>Twój portfel jest teraz zaszyfrowany. Pamiętaj, że zaszyfrowanie portfela nie gwarantuje pełnej ochrony Twoich DCG's przed kradzieżą przez złośliwe oprogramowanie zainfekowane na Twoim komputerze.</translation>
     </message>
     <message>
         <source>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</source>
@@ -423,8 +423,8 @@ do stakingu</translation>
         <translation>Wybór monet</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>Wybierz adres wyjściowy PIV do wydania</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>Wybierz adres wyjściowy DCG do wydania</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -1544,7 +1544,7 @@ Błąd: %1</translation>
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
@@ -1552,7 +1552,7 @@ this controller wallet (select the Masternode in the list and press "start").
 na zdalnym serwerze do twojego schowka.
 
 
-Wystarczy wkleić dane do pliku pivx.conf
+Wystarczy wkleić dane do pliku dailycrypto.conf
 zdalnego serwera i uruchom go, a następnie uruchom Masternode przy użyciu
 portfela kontrolujacego (wybierz Masternode z listy i naciśnij „start”).
 </translation>
@@ -1824,8 +1824,8 @@ Adres: %4
         <translation>Nieprawidłowy adres płatności %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>Nie można uruchomić pivx: click-to-pay handler</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>Nie można uruchomić dailycrypto: click-to-pay handler</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -2694,8 +2694,8 @@ spróbuj odblokować portfel</translation>
         <translation>Ilość</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>Zamiast udostępniać tylko adres PIVX, możesz utworzyć żądanie zapłaty, łącząc więcej informacji</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>Zamiast udostępniać tylko adres DCG, możesz utworzyć żądanie zapłaty, łącząc więcej informacji</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2777,7 +2777,7 @@ spróbuj odblokować portfel</translation>
         <translation>Standardowy adres reszty</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
         <translation>Pozostała wartość wynikająca z wpłat i wypłat trafia na adresu „reszty”</translation>
     </message>
     <message>
@@ -3502,8 +3502,8 @@ Wystąpił błąd podczas próby zapisania listy adresów w %1. Proszę spróbuj
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) Co to jest PIVX?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) Co to jest DCG?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
@@ -3761,8 +3761,8 @@ Wystąpił błąd podczas próby zapisania listy adresów w %1. Proszę spróbuj
         <translation>Nie można otworzyć folderu kopii zapasowych</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>Nie można otworzyć pliku pivx.conf w domyślnej aplikacji</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>Nie można otworzyć pliku dailycrypto.conf w domyślnej aplikacji</translation>
     </message>
     <message>
         <source>Network activity disabled</source>
@@ -3877,8 +3877,8 @@ Jesteś pewny?
         <translation>Wiadomość</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>Adres PIVX lub etykieta kontaktowa</translation>
+        <source>DCG address or contact label</source>
+        <translation>Adres DCG lub etykieta kontaktowa</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -4649,8 +4649,8 @@ zostanie utworzona nowa kopia zapasowa.
         <translation>Osłonięte wysłane do</translation>
     </message>
     <message>
-        <source>Burned PIVs</source>
-        <translation>Spalone PIVs</translation>
+        <source>Burned DCG</source>
+        <translation>Spalone DCG</translation>
     </message>
     <message>
         <source>Anonymous</source>

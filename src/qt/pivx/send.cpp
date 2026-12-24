@@ -181,7 +181,7 @@ void SendWidget::refreshAmounts()
     }
 
     QString type = isTransparent ? "transparent" : "shielded";
-    QString labelAmountRemaining = GUIUtil::formatBalance( totalAmount, nDisplayUnit, false) + " " + type;
+    QString labelAmountRemaining = GUIUtil::formatBalance( totalAmount, nDisplayUnit, false) + (DCG_SHIELD_ENABLED ? " " + type : QString());
     QMetaObject::invokeMethod(this, "updateAmounts", Qt::QueuedConnection,
                               Q_ARG(QString, titleTotalRemaining),
                               Q_ARG(QString, GUIUtil::formatBalance(total, nDisplayUnit, false)),
@@ -885,7 +885,8 @@ void SendWidget::onMenuClicked(SendMultiRow* entry)
         this->menu->setEditBtnText(tr("Save contact"));
         this->menu->setLastBtnVisible(true);
         this->menu->setLastBtnText(tr("Subtract fee"));
-        this->menu->setMinimumHeight(157);
+        this->menu->setCopyBtnVisible(DCG_SHIELD_ENABLED);
+        this->menu->setMinimumHeight(DCG_SHIELD_ENABLED ? 157 : 120);
         this->menu->setMinimumSize(this->menu->width() + 30, this->menu->height());
         connect(this->menu, &TooltipMenu::message, this, &AddressesWidget::message);
         connect(this->menu, &TooltipMenu::onEditClicked, this, &SendWidget::onContactMultiClicked);

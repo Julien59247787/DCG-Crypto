@@ -415,8 +415,8 @@ for staking</source>
         <translation>코인 선택</translation>
     </message>
     <message>
-        <source>Select PIV Outputs to Spend</source>
-        <translation>사용할 PIV 아웃풋 선택</translation>
+        <source>Select DCG Outputs to Spend</source>
+        <translation>사용할 DCG 아웃풋 선택</translation>
     </message>
     <message>
         <source>Dust:</source>
@@ -834,7 +834,7 @@ address</source>
     </message>
     <message>
         <source>Make sure you have 50 DCG for the proposal fee</source>
-        <translation>제안된 수수료를 위한 50 PIV를 가지고 있는지 확인하십시오.</translation>
+        <translation>제안된 수수료를 위한 50 DCG를 가지고 있는지 확인하십시오.</translation>
     </message>
     <message>
         <source>Proposal Name</source>
@@ -925,7 +925,7 @@ address</source>
     </message>
     <message>
         <source>How to get DCG</source>
-        <translation>PIV를 얻을 수 있는 방법</translation>
+        <translation>DCG를 얻을 수 있는 방법</translation>
     </message>
     <message>
         <source>Sort by</source>
@@ -1357,7 +1357,7 @@ Be part of the DAO.</source>
     </message>
     <message>
         <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>DCG 마스터노드를 생성하기 위해  당신은 네트워크에 %1(PIVX의 단위)를 할당해야만 합니다.(하지만, 이 코인들은 여전히 당신의 것이며 당신의 소유에서 떠나지 않을 것입니다.)</translation>
+        <translation>DCG 마스터노드를 생성하기 위해  당신은 네트워크에 %1(DCG의 단위)를 할당해야만 합니다.(하지만, 이 코인들은 여전히 당신의 것이며 당신의 소유에서 떠나지 않을 것입니다.)</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1500,7 +1500,7 @@ Please wait few more minutes (masternode collaterals require %1 confirmations).<
 on a remote server to your clipboard.
 
 
-You will only have to paste the data in the pivx.conf file
+You will only have to paste the data in the dailycrypto.conf file
 of your remote server and start it, then start the Masternode using
 this controller wallet (select the Masternode in the list and press "start").
 </source>
@@ -1508,7 +1508,7 @@ this controller wallet (select the Masternode in the list and press "start").
 클립보드로 내보내려고 합니다.
 
 
-그 데이터를 리모트 서버의 pivx.conf 파일에
+그 데이터를 리모트 서버의 dailycrypto.conf 파일에
 붙여넣고 시작합니다. 그리고 컨트롤러 지갑에서 마스터노드를
 시작합니다. (리스트에서 마스터노드를 선택하고 "시작"을 누르십시오.)
 </translation>
@@ -1779,8 +1779,8 @@ Address: %4
         <translation>잘못된 결제 주소 %1</translation>
     </message>
     <message>
-        <source>Cannot start pivx: click-to-pay handler</source>
-        <translation>PIVX을 시작할 수 없습니다: 결제하기 위한 클릭 처리</translation>
+        <source>Cannot start dailycrypto: click-to-pay handler</source>
+        <translation>DCG을 시작할 수 없습니다: 결제하기 위한 클릭 처리</translation>
     </message>
     <message>
         <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
@@ -1916,7 +1916,7 @@ Address: %4
     </message>
     <message>
         <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
-        <translation>치명적인 오류가 발생하였습니다. PIVX는 더 이상 안전하게 계속될 수 없으며, 곧 종료됩니다.</translation>
+        <translation>치명적인 오류가 발생하였습니다. DCG는 더 이상 안전하게 계속될 수 없으며, 곧 종료됩니다.</translation>
     </message>
     <message>
         <source>Error: Cannot parse configuration file: %1. Only use key=value syntax.</source>
@@ -2473,7 +2473,7 @@ Address: %4
     <name>ReceiveWidget</name>
     <message>
         <source>Scan the QR code or copy the address to receive DCG</source>
-        <translation>PIV를 받기 위해 QR 코드를 스캔하거나 주소를 복사하십시오.</translation>
+        <translation>DCG를 받기 위해 QR 코드를 스캔하거나 주소를 복사하십시오.</translation>
     </message>
     <message>
         <source>Accept transparent or shielded DCG</source>
@@ -2573,8 +2573,8 @@ try unlocking the wallet</source>
         <translation>금액</translation>
     </message>
     <message>
-        <source>Instead of sharing only a PIVX address, you can create a payment request, bundling up more information</source>
-        <translation>오직 PIVX 주소를 공유하는 대신에, 추가 정보를 묶어서 결제 요청을 생성할 수 있다.</translation>
+        <source>Instead of sharing only a DCG address, you can create a payment request, bundling up more information</source>
+        <translation>오직 DCG 주소를 공유하는 대신에, 추가 정보를 묶어서 결제 요청을 생성할 수 있다.</translation>
     </message>
     <message>
         <source>COPY ADDRESS</source>
@@ -2656,8 +2656,8 @@ try unlocking the wallet</source>
         <translation>커스텀 잔돈 주소</translation>
     </message>
     <message>
-        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" PIVX address</source>
-        <translation>입력값에서 출력값을 빼고 난 나머지 값은 '변경된' PIVX 주소로 이동합니다.</translation>
+        <source>The remainder of the value resultant from the inputs minus the outputs value goes to the "change" DCG address</source>
+        <translation>입력값에서 출력값을 빼고 난 나머지 값은 '변경된' DCG 주소로 이동합니다.</translation>
     </message>
     <message>
         <source>SAVE</source>
@@ -2758,7 +2758,7 @@ try unlocking the wallet</source>
     </message>
     <message>
         <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-        <translation>수수료는 보낸 금액에서 차감됩니다. 수취인은 금액 필드에 입력한 것보다 적은 PIV를 받게 됩니다. 다수의 수취인들을 선택하게 되면, 수수료가 동등하게 분할 됩니다.</translation>
+        <translation>수수료는 보낸 금액에서 차감됩니다. 수취인은 금액 필드에 입력한 것보다 적은 DCG를 받게 됩니다. 다수의 수취인들을 선택하게 되면, 수수료가 동등하게 분할 됩니다.</translation>
     </message>
     <message>
         <source>Subtract fee from amount</source>
@@ -3357,12 +3357,12 @@ There was an error trying to save the address list to %1. Please try again.</sou
 <context>
     <name>SettingsFaqWidget</name>
     <message>
-        <source>1) What is PIVX?</source>
-        <translation>1) PIVX가 무엇입니까?</translation>
+        <source>1) What is DCG?</source>
+        <translation>1) DCG가 무엇입니까?</translation>
     </message>
     <message>
         <source>2) Why are my DCG unspendable?</source>
-        <translation>2) 왜 내 PIV는 사용할 수 없는 건가요?</translation>
+        <translation>2) 왜 내 DCG는 사용할 수 없는 건가요?</translation>
     </message>
     <message>
         <source>What is DCG?</source>
@@ -3370,7 +3370,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <source>Why are my DCG unspendable?</source>
-        <translation>왜 내 PIV는 사용할 수 없는 건가요?</translation>
+        <translation>왜 내 DCG는 사용할 수 없는 건가요?</translation>
     </message>
     <message>
         <source>How do I stake DCG?</source>
@@ -3422,7 +3422,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>PIVX는 지분 증명(Pos)합의 시스템 알고리즘을 활용하여 PIVX의 모든 소유자가 블록을 보상받는 동시에 전체 노드 지갑으로 네트워크를 보호하고 마스터노드를 실행하여 제안을 생성하고 투표할 수 있도록 합니다.</translation>
+        <translation>DCG는 지분 증명(Pos)합의 시스템 알고리즘을 활용하여 DCG의 모든 소유자가 블록을 보상받는 동시에 전체 노드 지갑으로 네트워크를 보호하고 마스터노드를 실행하여 제안을 생성하고 투표할 수 있도록 합니다.</translation>
     </message>
     <message>
         <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
@@ -3616,8 +3616,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>백업 폴더를 열 수 없습니다.</translation>
     </message>
     <message>
-        <source>Unable to open pivx.conf with default application</source>
-        <translation>pivx.conf 파일을 기본 앱으로 열 수 없습니다.</translation>
+        <source>Unable to open dailycrypto.conf with default application</source>
+        <translation>dailycrypto.conf 파일을 기본 앱으로 열 수 없습니다.</translation>
     </message>
     <message>
         <source>In:</source>
@@ -3728,8 +3728,8 @@ Are you sure?
         <translation>메세지</translation>
     </message>
     <message>
-        <source>PIVX address or contact label</source>
-        <translation>PIVX 주소 / 연락처 라벨</translation>
+        <source>DCG address or contact label</source>
+        <translation>DCG 주소 / 연락처 라벨</translation>
     </message>
     <message>
         <source>Enter address</source>

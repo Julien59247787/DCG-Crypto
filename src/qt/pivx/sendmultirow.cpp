@@ -34,7 +34,7 @@ SendMultiRow::SendMultiRow(PIVXGUI* _window, PWidget *parent) :
 
     // future: when we get a designer, this should have another icon. A "memo" icon instead of a "+"
     setCssProperty(ui->btnAddMemo, "btn-secundary-add");
-    ui->containerMemo->setVisible(DCG_SHIELD_ENABLED);
+    ui->btnAddMemo->setVisible(DCG_SHIELD_ENABLED); // le conteneur porte aussi la case des frais, elle doit rester
 
     setCssProperty(ui->checkboxSubtractFeeFromAmount, "combo-light");
 
@@ -307,7 +307,7 @@ void SendMultiRow::setFocus()
 void SendMultiRow::setOnlyStakingAddressAccepted(bool onlyStakingAddress)
 {
     this->onlyStakingAddressAccepted = onlyStakingAddress;
-    ui->containerMemo->setVisible(DCG_SHIELD_ENABLED && !onlyStakingAddress);
+    ui->containerMemo->setVisible(!onlyStakingAddress);
 }
 
 
