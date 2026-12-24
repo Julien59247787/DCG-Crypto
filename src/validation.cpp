@@ -3684,6 +3684,9 @@ bool LoadChainTip(const CChainParams& chainparams)
     }
     chainActive.SetTip(pindex);
 
+    // DCG : si l'arret a eu lieu entre l'ecriture de l'index et celle des pieces, la pointe peut etre marquee invalide
+    // dans l'index. Elle reste un candidat, sinon l'assertion de PruneBlockIndexCandidates bloque chaque demarrage.
+    setBlockIndexCandidates.insert(pindex);
     PruneBlockIndexCandidates();
 
     const CBlockIndex* pChainTip = chainActive.Tip();

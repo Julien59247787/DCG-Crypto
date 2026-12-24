@@ -48,6 +48,7 @@
 #include "util/system.h"
 #include "utilmoneystr.h"
 #include "util/threadnames.h"
+#include "util/validation.h"
 #include "validation.h"
 #include "validationinterface.h"
 #include "warnings.h"
@@ -186,7 +187,8 @@ static CScheduler scheduler;
 
 // DCG : branche morte d'avril 2022 (blocs 325572 a 325736), produite apres l'arret de l'ancien reseau (bloc 325571).
 // La chaine actuelle est repartie de 325571. Un wallet reste sur cette branche refuse la chaine actuelle, car
-// l'ecart depasse -maxreorg. Aucune regle de consensus n'est changee : seul ce bloc precis est ecarte, au demarrage.
+// l'ecart depasse -maxreorg. Seul ce bloc precis est ecarte, au demarrage ; le point de controle 325572
+// (chainparams.cpp) empeche de le reprendre, par exemple apres un -reindex.
 static const char* DCG_DEAD_BRANCH_2022_HASH = "b4009b21be861912d174b8c4f7da2a395c7a478354ebc08ea93127f2e276c2f1";
 static const int DCG_DEAD_BRANCH_2022_HEIGHT = 325572;
 static bool fDcgClearAutoBans = false;
@@ -717,13 +719,18 @@ void ThreadImport(const std::vector<fs::path>& vImportFiles)
  * (ils sont prevenus des blocs retires) et avant ThreadImport. Sans effet sur tout autre wallet. Peut etre relance
  * sans risque si le programme est coupe en cours de route.
  */
-static void DcgLeaveDeadBranch2022()
+static void DcgLeaveDeadBranch2022(bool fChainRebuild)
 {
     if (Params().NetworkIDString() != CBaseChainParams::MAIN) return;
 
     bool fLeft = false;
     {
         LOCK(cs_main);
+        // Un wallet arrete avant cette hauteur a pu bannir a tort les noeuds de la chaine actuelle, y compris si sa
+        // chaine a ete effacee depuis : les bannissements automatiques sont leves une fois la liste chargee.
+        fDcgClearAutoBans = chainActive.Height() < DCG_DEAD_BRANCH_2022_HEIGHT;
+        if (fChainRebuild) return;
+
         BlockMap::iterator it = mapBlockIndex.find(uint256S(DCG_DEAD_BRANCH_2022_HASH));
         if (it == mapBlockIndex.end() || !it->second || it->second->nHeight != DCG_DEAD_BRANCH_2022_HEIGHT) return;
 
@@ -731,18 +738,19 @@ static void DcgLeaveDeadBranch2022()
         if (chainActive.Contains(pindexDead)) {
             LogPrintf("DCG: chain tip %d is on the dead branch of April 2022, going back to block %d\n",
                 chainActive.Height(), DCG_DEAD_BRANCH_2022_HEIGHT - 1);
-            uiInterface.InitMessage(_("Leaving an old branch of the chain..."));
+            uiInterface.InitMessage(_("Verifying blocks..."));
+            fDcgClearAutoBans = true;
             CValidationState state;
             if (!InvalidateBlock(state, Params(), pindexDead)) {
                 LogPrintf("DCG: could not leave the dead branch: %s\n", FormatStateMessage(state));
+                // Revient a l'etat precedent : ne pas enregistrer des blocs actifs marques invalides
+                CValidationState stateUndo;
+                ReconsiderBlock(stateUndo, pindexDead);
                 return;
             }
             FlushStateToDisk();
             fLeft = true;
         }
-        // Les noeuds de la chaine actuelle ont pu etre bannis a tort pendant le blocage (levee des bannissements
-        // automatiques une fois la liste chargee). Reste vrai tant que la chaine n'a pas repris.
-        fDcgClearAutoBans = chainActive.Height() < DCG_DEAD_BRANCH_2022_HEIGHT;
     }
     // Laisse les wallets traiter les blocs retires avant de continuer le demarrage
     if (fLeft) SyncWithValidationInterfaceQueue();
@@ -1733,7 +1741,7 @@ bool AppInitMain()
     }
 
     // DCG : avant l'import des blocs et avant toute connexion
-    if (!fReindex && !fReindexChainState) DcgLeaveDeadBranch2022();
+    DcgLeaveDeadBranch2022(fReindex || fReindexChainState);
 
     std::vector<fs::path> vImportFiles;
     for (const std::string& strFile : gArgs.GetArgs("-loadblock")) {

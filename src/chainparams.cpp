@@ -164,6 +164,7 @@ static MapCheckpoints mapCheckpoints = {
     { 100000, uint256S("67a36731eabd24391ffceabc8b52ea17e0e92aa0d19ea78630abc13ef9892bac")},
     { 200000, uint256S("62aed0968805c1316eede621eee0fc20d3d866621e5d5ddc6ec2782d2b3f119d")},
     { 300000, uint256S("bd9325ed9c312155b44a82301b1be7b987f0a1cccccc61bc60af1e5933ebb47e")},
+    { 325572, uint256S("26778be2f1c1c981ef2714f94b729f284116281f12d9c74b154d436705fa8bd2")}, //!< Premier bloc de la chaine relancee en 2026 (ecarte la branche morte de 2022)
     { 325730, uint256S("4abef3a5700085494de3dfc57f9f734e5e04c69119bf5e327a19f7291ba50b37")}, //!< Profondeur de stake 60 (relance 2026)
     { 325811, uint256S("8a1052b98cceb37a0dfa06c1ddfa3b4a6557c83f66515c6c90ecb6a9ff0cb569")},
     { 326700, uint256S("4b9c32fe681b3b3020884f7055e227af404363b0c40d8b95233b342150292630")}, //!< Bloc de reserve DCG Reborn
