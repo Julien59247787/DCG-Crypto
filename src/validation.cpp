@@ -736,10 +736,60 @@ bool GetTransaction(const uint256& hash, CTransactionRef& txOut, uint256& hashBl
 // CBlock and CBlockIndex
 //
 
+/**
+ * DCG : garde ouvert le fichier en cours d'ecriture (blk ou rev) au lieu de l'ouvrir et de le fermer a chaque bloc.
+ * Sous Windows, l'antivirus reexamine le fichier a chaque fermeture : 10 a 30 ms par bloc, soit des heures de
+ * premiere synchronisation. Les donnees sont remises au systeme (fflush) apres chaque ecriture, comme avec fclose :
+ * les lectures, faites par d'autres descripteurs, et FileCommit voient donc le meme contenu qu'avant.
+ */
+class DcgKeptFile
+{
+private:
+    Mutex cs;
+    FILE* file GUARDED_BY(cs){nullptr};
+    int nFile GUARDED_BY(cs){-1};
+
+public:
+    //! Rend le fichier positionne en pos ; l'appelant en devient proprietaire jusqu'a Keep()
+    FILE* Take(const FlatFilePos& pos, FILE* (*open)(const FlatFilePos&, bool))
+    {
+        LOCK(cs);
+        FILE* f = file;
+        file = nullptr;
+        if (f && nFile == pos.nFile && !pos.IsNull() && fseek(f, pos.nPos, SEEK_SET) == 0) return f;
+        if (f) fclose(f);
+        return open(pos, false);
+    }
+    //! Remet les donnees au systeme et garde le fichier ouvert. En cas d'echec, le fichier est ferme.
+    bool Keep(FILE* f, int nFileIn)
+    {
+        LOCK(cs);
+        if (file) fclose(file);
+        file = nullptr;
+        if (!f) return false;
+        if (fflush(f) != 0) {
+            fclose(f);
+            return false;
+        }
+        file = f;
+        nFile = nFileIn;
+        return true;
+    }
+    void Close()
+    {
+        LOCK(cs);
+        if (file) fclose(file);
+        file = nullptr;
+        nFile = -1;
+    }
+};
+static DcgKeptFile keptBlockFile;
+static DcgKeptFile keptUndoFile;
+
 bool WriteBlockToDisk(const CBlock& block, FlatFilePos& pos)
 {
     // Open history file to append
-    CAutoFile fileout(OpenBlockFile(pos), SER_DISK, CLIENT_VERSION);
+    CAutoFile fileout(keptBlockFile.Take(pos, OpenBlockFile), SER_DISK, CLIENT_VERSION);
     if (fileout.IsNull())
         return error("WriteBlockToDisk : OpenBlockFile failed");
 
@@ -753,6 +803,9 @@ bool WriteBlockToDisk(const CBlock& block, FlatFilePos& pos)
         return error("WriteBlockToDisk : ftell failed");
     pos.nPos = (unsigned int)fileOutPos;
     fileout << block;
+
+    if (!keptBlockFile.Keep(fileout.release(), pos.nFile))
+        return error("WriteBlockToDisk : fflush failed");
 
     return true;
 }
@@ -1199,7 +1252,7 @@ namespace {
 bool UndoWriteToDisk(const CBlockUndo& blockundo, FlatFilePos& pos, const uint256& hashBlock)
 {
     // Open history file to append
-    CAutoFile fileout(OpenUndoFile(pos), SER_DISK, CLIENT_VERSION);
+    CAutoFile fileout(keptUndoFile.Take(pos, OpenUndoFile), SER_DISK, CLIENT_VERSION);
     if (fileout.IsNull())
         return error("%s : OpenUndoFile failed", __func__);
 
@@ -1219,6 +1272,9 @@ bool UndoWriteToDisk(const CBlockUndo& blockundo, FlatFilePos& pos, const uint25
     hasher << hashBlock;
     hasher << blockundo;
     fileout << hasher.GetHash();
+
+    if (!keptUndoFile.Keep(fileout.release(), pos.nFile))
+        return error("%s : fflush failed", __func__);
 
     return true;
 }
@@ -1409,6 +1465,12 @@ void static FlushBlockFile(bool fFinalize = false)
 
     FlatFilePos block_pos_old(nLastBlockFile, vinfoBlockFile[nLastBlockFile].nSize);
     FlatFilePos undo_pos_old(nLastBlockFile, vinfoBlockFile[nLastBlockFile].nUndoSize);
+
+    // Fichier termine : le fermer avant de le tronquer
+    if (fFinalize) {
+        keptBlockFile.Close();
+        keptUndoFile.Close();
+    }
 
     bool status = true;
     status &= BlockFileSeq().Flush(block_pos_old, fFinalize);
@@ -3907,6 +3969,8 @@ bool ReplayBlocks(const CChainParams& params, CCoinsView* view)
 void UnloadBlockIndex()
 {
     LOCK(cs_main);
+    keptBlockFile.Close();
+    keptUndoFile.Close();
     setBlockIndexCandidates.clear();
     chainActive.SetTip(nullptr);
     pindexBestInvalid = nullptr;
