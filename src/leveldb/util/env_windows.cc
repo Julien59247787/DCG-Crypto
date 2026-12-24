@@ -559,34 +559,56 @@ class WindowsEnv : public Env {
   }
 
   Status RenameFile(const std::string& from, const std::string& to) override {
-    // Try a simple move first. It will only succeed when |to| doesn't already
-    // exist.
+    // DCG: an antivirus (or a backup or indexing tool) may hold one of the two
+    // files for a moment, just after it was written or copied. A single refusal
+    // used to stop the program with "Error opening block database" and to offer
+    // a full rebuild. Such errors are now retried for up to about 10 seconds.
+    constexpr int kMaxAttempts = 100;
+    constexpr DWORD kRetryDelayMs = 100;
     auto wFrom = toUtf16(from);
     auto wTo = toUtf16(to);
-    if (::MoveFileW(wFrom.c_str(), wTo.c_str())) {
-      return Status::OK();
-    }
-    DWORD move_error = ::GetLastError();
+    DWORD error = ERROR_SUCCESS;
+    for (int attempt = 0; attempt < kMaxAttempts; ++attempt) {
+      if (attempt > 0) ::Sleep(kRetryDelayMs);
 
-    // Try the full-blown replace if the move fails, as ReplaceFile will only
-    // succeed when |to| does exist. When writing to a network share, we may not
-    // be able to change the ACLs. Ignore ACL errors then
-    // (REPLACEFILE_IGNORE_MERGE_ERRORS).
-    if (::ReplaceFileW(wTo.c_str(), wFrom.c_str(), /*lpBackupFileName=*/nullptr,
-                       REPLACEFILE_IGNORE_MERGE_ERRORS,
-                       /*lpExclude=*/nullptr, /*lpReserved=*/nullptr)) {
-      return Status::OK();
+      // Try a simple move first. It will only succeed when |to| doesn't already
+      // exist.
+      if (::MoveFileW(wFrom.c_str(), wTo.c_str())) {
+        return Status::OK();
+      }
+      DWORD move_error = ::GetLastError();
+
+      // Try the full-blown replace if the move fails, as ReplaceFile will only
+      // succeed when |to| does exist. When writing to a network share, we may
+      // not be able to change the ACLs. Ignore ACL errors then
+      // (REPLACEFILE_IGNORE_MERGE_ERRORS).
+      if (::ReplaceFileW(wTo.c_str(), wFrom.c_str(),
+                         /*lpBackupFileName=*/nullptr,
+                         REPLACEFILE_IGNORE_MERGE_ERRORS,
+                         /*lpExclude=*/nullptr, /*lpReserved=*/nullptr)) {
+        return Status::OK();
+      }
+      DWORD replace_error = ::GetLastError();
+      // In the case of FILE_ERROR_NOT_FOUND from ReplaceFile, it is likely that
+      // |to| does not exist. In this case, the more relevant error comes from
+      // the call to MoveFile.
+      if (replace_error == ERROR_FILE_NOT_FOUND ||
+          replace_error == ERROR_PATH_NOT_FOUND) {
+        error = move_error;
+      } else {
+        error = replace_error;
+      }
+      if (!IsTransientRenameError(error)) break;
     }
-    DWORD replace_error = ::GetLastError();
-    // In the case of FILE_ERROR_NOT_FOUND from ReplaceFile, it is likely that
-    // |to| does not exist. In this case, the more relevant error comes from the
-    // call to MoveFile.
-    if (replace_error == ERROR_FILE_NOT_FOUND ||
-        replace_error == ERROR_PATH_NOT_FOUND) {
-      return WindowsError(from, move_error);
-    } else {
-      return WindowsError(from, replace_error);
-    }
+    return WindowsError(from, error);
+  }
+
+  // Errors returned while another program briefly holds one of the files.
+  static bool IsTransientRenameError(DWORD error) {
+    return error == ERROR_ACCESS_DENIED || error == ERROR_SHARING_VIOLATION ||
+           error == ERROR_LOCK_VIOLATION ||
+           error == ERROR_UNABLE_TO_REMOVE_REPLACED ||
+           error == ERROR_UNABLE_TO_MOVE_REPLACEMENT;
   }
 
   Status LockFile(const std::string& filename, FileLock** lock) override {
