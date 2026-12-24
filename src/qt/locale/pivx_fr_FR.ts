@@ -1205,7 +1205,7 @@ Faites partie du DAO.</translation>
     <name>Intro</name>
     <message>
         <source>Welcome</source>
-        <translation>Bienvenu</translation>
+        <translation>Bienvenue</translation>
     </message>
     <message>
         <source>Welcome to %1.</source>
@@ -4797,7 +4797,7 @@ Select fewer inputs with coin control.</source>
     </message>
     <message>
         <source>Welcome</source>
-        <translation>Bienvenu</translation>
+        <translation>Bienvenue</translation>
     </message>
     <message>
         <source>Privacy</source>
@@ -4826,7 +4826,7 @@ Select fewer inputs with coin control.</source>
     <message>
         <source>Welcome to
 %1 Wallet</source>
-        <translation>Bienvenu dans le
+        <translation>Bienvenue dans le
 Portefeuille %1</translation>
     </message>
     <message>
