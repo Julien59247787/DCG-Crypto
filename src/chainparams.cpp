@@ -303,7 +303,9 @@ public:
         pchMessageStart[3] = 0xcb;
         nDefaultPort = 6744;
 
-        // DCG : pas de seeder DNS actif pour le moment (noeuds via addnode, seeds fixes a ajouter)
+        // DCG : point d'entree du reseau. Ce nom peut porter plusieurs adresses IPv4 et IPv6 ;
+        // le port utilise est nDefaultPort. Ajouter un noeud se fait dans le DNS, sans nouvelle version.
+        vSeeds.emplace_back("seed.dailycryptogiveaways.eu");
 
         base58Prefixes[PUBKEY_ADDRESS] = std::vector<unsigned char>(1, 30);
         base58Prefixes[SCRIPT_ADDRESS] = std::vector<unsigned char>(1, 38);     // DCG : G
