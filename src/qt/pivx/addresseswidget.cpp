@@ -3,6 +3,7 @@
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
 #include "qt/pivx/addresseswidget.h"
+#include "guiconstants.h"
 #include "qt/pivx/forms/ui_addresseswidget.h"
 #include "qt/pivx/addressfilterproxymodel.h"
 #include "qt/pivx/addresslabelrow.h"
@@ -187,7 +188,7 @@ void AddressesWidget::onStoreContactClicked()
         bool isStaking = false, isExchange = false, isShield = false;
         auto pivAdd = Standard::DecodeDestination(address.toUtf8().constData(), isStaking, isExchange, isShield);
 
-        if (!Standard::IsValidDestination(pivAdd)) {
+        if (!Standard::IsValidDestination(pivAdd) || (!DCG_SHIELD_ENABLED && isShield)) {
             setCssEditLine(ui->lineEditAddress, false, true);
             inform(tr("Invalid Contact Address"));
             return;

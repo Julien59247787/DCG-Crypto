@@ -11,6 +11,8 @@
 #include "qt/pivx/mnmodel.h"
 #include "qt/pivx/qtutils.h"
 
+#include <QDesktopServices>
+#include <QUrl>
 #include <QScrollBar>
 #include <QMetaObject>
 
@@ -76,12 +78,10 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
         formatFAQParagraph(
             tr("DCG is a form of digital online money using blockchain technology "
                "that can be easily transferred globally, instantly, and with near "
-               "zero fees. PIVX incorporates market leading security & "
-               "privacy and is also the first PoS (Proof of Stake) Cryptocurrency "
-               "to implement Sapling(SHIELD), a zk-SNARKs based privacy protocol.")) +
+               "zero fees.")) +
         formatFAQParagraph(
             tr("DCG utilizes a Proof of Stake (PoS) consensus system algorithm, "
-               "allowing all owners of PIVX to participate in earning block rewards "
+               "allowing all owners of DCG to participate in earning block rewards "
                "while securing the network with full node wallets, as well as to "
                "run Masternodes to create and vote on proposals.")));
     ui->labelContent_Intro->setText(introContent);
@@ -98,7 +98,7 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
     QString stakeContent = formatFAQContent(
         formatFAQOrderedList(
             formatFAQListItem(tr("Make sure your wallet is completely synchronized and you are using the latest release.")) +
-            formatFAQListItem(tr("You must have a balance of DCG with a minimum of 600 confirmations.")) +
+            formatFAQListItem(tr("You must have a balance of DCG with a minimum of 60 confirmations.")) +
             formatFAQListItem(tr("Your wallet must stay online and be unlocked for staking purposes.")) +
             formatFAQListItem(tr("Once all those steps are followed staking should be enabled."))) +
         formatFAQParagraph(
@@ -113,7 +113,7 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
     QString supportContent = formatFAQContent(
         formatFAQParagraph(
             tr("We have support channels in most of our official chat groups, for example %1")
-                .arg("<a style='color: #6a93c9' href='https://discord.PIVX.org'>" + tr("#support in our Discord") + "</a>.")));
+                .arg("<a style='color: #6a93c9' href='https://discord.gg/ZvHB9WRTwt'>" + tr("#support in our Discord") + "</a>.")));
     ui->labelContent_Support->setText(supportContent);
 
     QString masternodeContent = formatFAQContent(
@@ -169,6 +169,7 @@ SettingsFaqWidget::SettingsFaqWidget(PIVXGUI* parent, MNModel* mnModel) :
 
     // Buttons
     connect(ui->pushButtonExit, &QPushButton::clicked, this, &SettingsFaqWidget::close);
+    connect(ui->pushButtonWebLink, &QPushButton::clicked, [](){QDesktopServices::openUrl(QUrl("https://dailycryptogiveaways.eu"));});
     connect(ui->pushButton_Intro, &QPushButton::clicked, [this](){onFaqClicked(ui->widget_Intro);});
     connect(ui->pushButton_UnspendablePIV, &QPushButton::clicked, [this](){onFaqClicked(ui->widget_UnspendablePIV);});
     connect(ui->pushButton_Stake, &QPushButton::clicked, [this](){onFaqClicked(ui->widget_Stake);});

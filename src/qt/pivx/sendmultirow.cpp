@@ -3,6 +3,7 @@
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
 #include "qt/pivx/sendmultirow.h"
+#include "guiconstants.h"
 #include "qt/pivx/forms/ui_sendmultirow.h"
 
 #include "optionsmodel.h"
@@ -33,6 +34,7 @@ SendMultiRow::SendMultiRow(PIVXGUI* _window, PWidget *parent) :
 
     // future: when we get a designer, this should have another icon. A "memo" icon instead of a "+"
     setCssProperty(ui->btnAddMemo, "btn-secundary-add");
+    ui->containerMemo->setVisible(DCG_SHIELD_ENABLED);
 
     setCssProperty(ui->checkboxSubtractFeeFromAmount, "combo-light");
 
@@ -305,7 +307,7 @@ void SendMultiRow::setFocus()
 void SendMultiRow::setOnlyStakingAddressAccepted(bool onlyStakingAddress)
 {
     this->onlyStakingAddressAccepted = onlyStakingAddress;
-    ui->containerMemo->setVisible(!onlyStakingAddress);
+    ui->containerMemo->setVisible(DCG_SHIELD_ENABLED && !onlyStakingAddress);
 }
 
 

@@ -81,7 +81,7 @@
             <item>
              <widget class="QLabel" name="labelSubtitle1">
               <property name="text">
-               <string>Transfer coins publicly or privately</string>
+               <string>Transfer coins to one or more addresses</string>
               </property>
              </widget>
             </item>
@@ -578,7 +578,7 @@ padding-top:2px;
                      <item>
                       <widget class="QLabel" name="labelAmountSend">
                        <property name="text">
-                        <string notr="true">0.00 PIV</string>
+                        <string notr="true">0.00 DCG</string>
                        </property>
                       </widget>
                      </item>

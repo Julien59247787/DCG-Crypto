@@ -3,6 +3,7 @@
 // file COPYING or https://www.opensource.org/licenses/mit-license.php.
 
 #include "qt/pivx/topbar.h"
+#include "guiconstants.h"
 #include "qt/pivx/forms/ui_topbar.h"
 #include "qt/pivx/lockunlock.h"
 #include "qt/pivx/qtutils.h"
@@ -145,6 +146,10 @@ TopBar::TopBar(PIVXGUI* _mainWindow, QWidget *parent) :
     setCssProperty(ui->qrContainer, "container-qr");
     setCssProperty(ui->pushButtonQR, "btn-qr");
     setCssProperty(ui->pushButtonBalanceInfo, "btn-info");
+    // DCG : pas de solde protege, donc rien a detailler
+    for (QWidget* w : std::initializer_list<QWidget*>{ui->labelTrans, ui->typeSpacerTop, ui->labelAmountTopShieldedPiv, ui->labelShield, ui->pushButtonBalanceInfo}) {
+        w->setVisible(DCG_SHIELD_ENABLED);
+    }
     ButtonHoverWatcher * watcher = new ButtonHoverWatcher(this);
     ui->pushButtonBalanceInfo->installEventFilter(watcher);
 
@@ -594,7 +599,7 @@ void TopBar::loadWalletModel()
 {
     // Upgrade wallet.
     if (walletModel->isHDEnabled()) {
-        if (walletModel->isSaplingWalletEnabled()) {
+        if (!DCG_SHIELD_ENABLED || walletModel->isSaplingWalletEnabled()) {
             // hide upgrade
             ui->pushButtonHDUpgrade->setVisible(false);
         } else {
@@ -708,7 +713,7 @@ void TopBar::updateBalances(const interfaces::WalletBalances& newBalance)
 
     // PIV
     // Top
-    ui->labelAmountTopPiv->setText(totalTransparent);
+    ui->labelAmountTopPiv->setText(DCG_SHIELD_ENABLED ? totalTransparent : totalPiv);
     ui->labelAmountTopShieldedPiv->setText(totalShielded);
     // Expanded
     ui->labelAmountPiv->setText(totalPiv);

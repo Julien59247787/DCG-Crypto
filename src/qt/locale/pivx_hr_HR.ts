@@ -624,7 +624,7 @@ za staking</translation>
         <translation>Greška pri učitavanju delegacija: %1</translation>
     </message>
     <message>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
         <translation>Možete delegirati vaše novčiće, dozvoljavajući drugom novčaniku (koji radi 24/7)
 staking u vaše ime, dok su vaši novčići spremljeni na sigurnom.</translation>
@@ -634,8 +634,8 @@ staking u vaše ime, dok su vaši novčići spremljeni na sigurnom.</translation
         <translation>Unesi adresu vlasnika</translation>
     </message>
     <message>
-        <source>Accept PIV delegation / Delegate PIV</source>
-        <translation>Prihvati PIV delegaciju / Delegiraj PIV</translation>
+        <source>Accept DCG delegation / Delegate DCG</source>
+        <translation>Prihvati DCG delegaciju / Delegiraj DCG</translation>
     </message>
     <message>
         <source>Cold Staking address</source>
@@ -828,8 +828,8 @@ vlasnika</translation>
         <translation>Napravi novi prijedlog</translation>
     </message>
     <message>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
-        <translation>Provjerite imate li 50 PIV za naknadu za prijedlog</translation>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
+        <translation>Provjerite imate li 50 DCG za naknadu za prijedlog</translation>
     </message>
     <message>
         <source>Proposal Name</source>
@@ -915,8 +915,8 @@ vlasnika</translation>
         <translation>Pogledajte povijest vašeg novčanika</translation>
     </message>
     <message>
-        <source>How to get PIV</source>
-        <translation>Kako dobiti PIV</translation>
+        <source>How to get DCG</source>
+        <translation>Kako dobiti DCG</translation>
     </message>
     <message>
         <source>Sort by</source>
@@ -1023,8 +1023,8 @@ Staking će se automatski pokrenuti čim novčanik dobije dovoljno potvrda o nep
         <translation>Uredi adresu pošiljatelja</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid PIVX address.</source>
-        <translation>Unesena adresa "%1" nije ispravna PIVX adresa.</translation>
+        <source>The entered address "%1" is not a valid DCG address.</source>
+        <translation>Unesena adresa "%1" nije ispravna DCG adresa.</translation>
     </message>
     <message>
         <source>The entered address "%1" is already in the address book.</source>
@@ -1217,8 +1217,8 @@ Budite dio DAO-a. </translation>
         <translation>Budući da je ovo prvi put da se program pokreće, možete odabrati gdje će %1 pohraniti svoje podatke.</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
-        <translation>%1 će preuzeti i pohraniti kopiju lanca blokova PIVX-a. Najmanje %2 GB podataka bit će pohranjeno u ovaj direktorij i s vremenom će rasti. Novčanik će također biti pohranjen u ovom direktoriju.</translation>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <translation>%1 će preuzeti i pohraniti kopiju lanca blokova DCG-a. Najmanje %2 GB podataka bit će pohranjeno u ovaj direktorij i s vremenom će rasti. Novčanik će također biti pohranjen u ovom direktoriju.</translation>
     </message>
     <message>
         <source>Use the default data directory</source>
@@ -1341,8 +1341,8 @@ Budite dio DAO-a. </translation>
         <translation>Neispravna IP adresa</translation>
     </message>
     <message>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>Da biste stvorili PIVX Masternode, morate posvetiti %1 (jedinicu PIVX-a) mreži (međutim, ti su novčići i dalje Vaši i nikada neće napustiti vaš posjed).</translation>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <translation>Da biste stvorili DCG Masternode, morate posvetiti %1 (jedinicu DCG-a) mreži (međutim, ti su novčići i dalje Vaši i nikada neće napustiti vaš posjed).</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1670,8 +1670,8 @@ NODEOVI</translation>
         <translation>Otvori URI</translation>
     </message>
     <message>
-        <source>Open PIVX URI</source>
-        <translation>Otvorite PIVX URI </translation>
+        <source>Open DCG URI</source>
+        <translation>Otvorite DCG URI </translation>
     </message>
     <message>
         <source>CANCEL</source>
@@ -1760,8 +1760,8 @@ Adresa: %4
         <translation>Ne može se pokrenuti pivx: clik-to-pay handler</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
-        <translation>URI se ne može analizirati! To može biti uzrokovana nevažećom PIVX adresom ili nepravilnim URI parametrima.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
+        <translation>URI se ne može analizirati! To može biti uzrokovana nevažećom DCG adresom ili nepravilnim URI parametrima.</translation>
     </message>
 </context>
 <context>
@@ -1860,8 +1860,8 @@ Adresa: %4
         <translation>Iznos</translation>
     </message>
     <message>
-        <source>Enter PIVX address (e.g. %1)</source>
-        <translation>Upišite PIVX adresu (npr. %1)</translation>
+        <source>Enter DCG address (e.g. %1)</source>
+        <translation>Upišite DCG adresu (npr. %1)</translation>
     </message>
     <message>
         <source>NETWORK</source>
@@ -1880,8 +1880,8 @@ Adresa: %4
         <translation>Ništa</translation>
     </message>
     <message>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
-        <translation>Dogodila se fatalna pogreška. PIVX ne može sigurno nastaviti i izaći će.</translation>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
+        <translation>Dogodila se fatalna pogreška. DCG ne može sigurno nastaviti i izaći će.</translation>
     </message>
     <message>
         <source>Error: Specified data directory "%1" does not exist.</source>
@@ -2131,8 +2131,8 @@ Adresa: %4
         <translation>Upotreba verzije BerkeleyDB</translation>
     </message>
     <message>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
-        <translation>Otvorite PIVX debug log datoteku iz aktualnog direktorija podataka. To može potrajati nekoliko sekundi za velike datoteke zapisnika.</translation>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <translation>Otvorite DCG debug log datoteku iz aktualnog direktorija podataka. To može potrajati nekoliko sekundi za velike datoteke zapisnika.</translation>
     </message>
     <message>
         <source>Number of Masternodes</source>
@@ -2335,8 +2335,8 @@ Adresa: %4
         <translation>Iz:</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>Dobrodošli na PIVX RPC konzolu.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>Dobrodošli na DCG RPC konzolu.</translation>
     </message>
     <message>
         <source>&amp;Disconnect Node</source>
@@ -2437,8 +2437,8 @@ Adresa: %4
 <context>
     <name>ReceiveWidget</name>
     <message>
-        <source>Scan the QR code or copy the address to receive PIV</source>
-        <translation>Skeniraj QR kod ili kopiraj adresu da bi primio PIV</translation>
+        <source>Scan the QR code or copy the address to receive DCG</source>
+        <translation>Skeniraj QR kod ili kopiraj adresu da bi primio DCG</translation>
     </message>
     <message>
         <source>Transparent</source>
@@ -2449,8 +2449,8 @@ Adresa: %4
         <translation>Zaštićeno</translation>
     </message>
     <message>
-        <source>Accept transparent or shielded PIV</source>
-        <translation>Prihvati transparentan ili zaštićeni PIV</translation>
+        <source>Accept transparent or shielded DCG</source>
+        <translation>Prihvati transparentan ili zaštićeni DCG</translation>
     </message>
     <message>
         <source>Add Label</source>
@@ -2773,8 +2773,8 @@ Do you want to continue?</source>
         <translation>Maksimalni iznos rezultata dosegnut</translation>
     </message>
     <message>
-        <source>Parse a PIVX URI</source>
-        <translation>Raščlani PIVX URI</translation>
+        <source>Parse a DCG URI</source>
+        <translation>Raščlani DCG URI</translation>
     </message>
     <message>
         <source>Invalid entry, previous entries must be valid before add a new one</source>
@@ -3030,9 +3030,9 @@ Ne zaboravite zapisati i sigurno pohraniti novu lozinku, jer u protivnom ćete i
         <translation>BIP38 alat</translation>
     </message>
     <message>
-        <source>Encrypt your PIVX addresses (key pair actually) using BIP38 encryption.
+        <source>Encrypt your DCG addresses (key pair actually) using BIP38 encryption.
 Using this mechanism you can share your keys without middle-man risk, only need to store your passphrase safely</source>
-        <translation>Kriptirajte vašu PIVX adresu (odnosno par ključeva) koristeći BIP38 enkripciju.
+        <translation>Kriptirajte vašu DCG adresu (odnosno par ključeva) koristeći BIP38 enkripciju.
 Korištenjem ovog mehanizma možete dijeliti vaše ključeve bez rizika posredništva, samo trebate sigurno pohraniti lozinku</translation>
     </message>
     <message>
@@ -3068,8 +3068,8 @@ Korištenjem ovog mehanizma možete dijeliti vaše ključeve bez rizika posredni
         <translation>DEŠIFRIRAJ KLJUČ</translation>
     </message>
     <message>
-        <source>PIVX address</source>
-        <translation>PIVX adresa</translation>
+        <source>DCG address</source>
+        <translation>DCG adresa</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -3201,8 +3201,8 @@ Verify that you have installed a predetermined text editor.</source>
 Provjerite jeste li instalirali unaprijed određjeni uređjivač teksta.</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>Dobrodošli na PIVX RPC konzolu.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>Dobrodošli na DCG RPC konzolu.</translation>
     </message>
     <message>
         <source>Use up and down arrows to navigate history, and %1 to clear screen.</source>
@@ -3359,20 +3359,20 @@ Došlo je do greške prilikom spremanja popisa adresa u %1. Molimo pokušajte po
         <translation>1) Što je PIVX?</translation>
     </message>
     <message>
-        <source>2) Why are my PIV unspendable?</source>
-        <translation>2) Zašto se moji PIV ne mogu potrošiti?</translation>
+        <source>2) Why are my DCG unspendable?</source>
+        <translation>2) Zašto se moji DCG ne mogu potrošiti?</translation>
     </message>
     <message>
-        <source>What is PIVX?</source>
-        <translation>Što je PIVX?</translation>
+        <source>What is DCG?</source>
+        <translation>Što je DCG?</translation>
     </message>
     <message>
-        <source>Why are my PIV unspendable?</source>
-        <translation>Zašto se moji PIV ne mogu potrošiti?</translation>
+        <source>Why are my DCG unspendable?</source>
+        <translation>Zašto se moji DCG ne mogu potrošiti?</translation>
     </message>
     <message>
-        <source>How do I stake PIV?</source>
-        <translation>Kako stakeat PIV?</translation>
+        <source>How do I stake DCG?</source>
+        <translation>Kako stakeat DCG?</translation>
     </message>
     <message>
         <source>Where should I go if I need support?</source>
@@ -3396,8 +3396,8 @@ pitanja</translation>
         <translation>Zatvori FAQ</translation>
     </message>
     <message>
-        <source>3) How do I stake PIV?</source>
-        <translation>3) Kako stake-am PIV?</translation>
+        <source>3) How do I stake DCG?</source>
+        <translation>3) Kako stake-am DCG?</translation>
     </message>
     <message>
         <source>4) Where I should go if I need support?</source>
@@ -3420,16 +3420,16 @@ pitanja</translation>
         <translation>PIVX je oblik digitalnog internetskog novca koji koristi blockchain tehnologiju koji se može lako prenositi globalno, odmah i gotovo bez naknade. PIVX uključuje vodeću sigurnost i privatnost na tržištu, a ujedno je i prva PoS (Proof of Stake) kriptovaluta koja je implementirala Sapling (SHIELD), protokol privatnosti zasnovan na zk-SNARKs tehnologiji.</translation>
     </message>
     <message>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>PIVX koristi algoritam sustava konsenzusa Proof of Stake (PoS), koji svim vlasnicima PIVX-a omogućuje sudjelovanje u zarađjivanju nagrada za blokove dok osiguravaju mrežu sa vlastitim čvorovima, kao i da pokreću Masternode za kreiranje i glasanje o prijedlozima. </translation>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <translation>DCG koristi algoritam sustava konsenzusa Proof of Stake (PoS), koji svim vlasnicima DCG-a omogućuje sudjelovanje u zarađjivanju nagrada za blokove dok osiguravaju mrežu sa vlastitim čvorovima, kao i da pokreću Masternode za kreiranje i glasanje o prijedlozima. </translation>
     </message>
     <message>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
-        <translation>Za novoprimljeni PIVX potrebno je 6 potvrda na mreži da bi postao prihvatljiv za potrošnju što može potrajati ~6 minuta.</translation>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <translation>Za novoprimljeni DCG potrebno je 6 potvrda na mreži da bi postao prihvatljiv za potrošnju što može potrajati ~6 minuta.</translation>
     </message>
     <message>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
-        <translation>Vaš PIVX novčanik također mora biti potpuno sinkroniziran da biste mogli vidjeti i trošiti sredstva na mreži.</translation>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <translation>Vaš DCG novčanik također mora biti potpuno sinkroniziran da biste mogli vidjeti i trošiti sredstva na mreži.</translation>
     </message>
     <message>
         <source>Make sure your wallet is completely synchronized and you are using the latest release.</source>
@@ -3484,8 +3484,8 @@ pitanja</translation>
         <translation>Prednosti Masternodea:</translation>
     </message>
     <message>
-        <source>Participate in PIVX Governance</source>
-        <translation>Sudjeluj u upravljanju PIVX-om</translation>
+        <source>Participate in DCG Governance</source>
+        <translation>Sudjeluj u upravljanju DCG-om</translation>
     </message>
     <message>
         <source>Earn Masternode Rewards</source>
@@ -3496,8 +3496,8 @@ pitanja</translation>
         <translation>Robna opcija za buduću prodaju</translation>
     </message>
     <message>
-        <source>Help secure the PIVX network</source>
-        <translation>Pomozite osigurati PIVX mrežu</translation>
+        <source>Help secure the DCG network</source>
+        <translation>Pomozite osigurati DCG mrežu</translation>
     </message>
     <message>
         <source>Requirements:</source>
@@ -4013,8 +4013,8 @@ podatke</translation>
         <translation>Najčešće postavljena pitanja</translation>
     </message>
     <message>
-        <source>About PIVX</source>
-        <translation>O PIVX-u</translation>
+        <source>About DCG</source>
+        <translation>O DCG-u</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4701,8 +4701,8 @@ Odaberite manje ulaza pomoću Upravljanja novčićima.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kao što naš manifest kaže: Privatnost je osnovno ljudsko pravo o kojemu se ne pregovara; korisnicima daje slobodu dijeljenja svojih podataka kad god i s kim god žele - PIVX vjeruje u suverenitet.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <source>The masternode network is PIVX's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
-        <translation>Masternode mreža je mreža drugog sloja PIVX-a na vrhu blockchaina koja omogućuje našem DAO-u pružanje decentraliziranog upravljanja i riznice.</translation>
+        <source>The masternode network is DCG's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <translation>Masternode mreža je mreža drugog sloja DCG-a na vrhu blockchaina koja omogućuje našem DAO-u pružanje decentraliziranog upravljanja i riznice.</translation>
     </message>
     <message>
         <source>How PIVX respects your privacy?</source>

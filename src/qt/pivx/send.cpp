@@ -3,6 +3,7 @@
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
 #include "qt/pivx/send.h"
+#include "guiconstants.h"
 #include "addresstablemodel.h"
 #include "clientmodel.h"
 #include "coincontrol.h"
@@ -54,6 +55,8 @@ SendWidget::SendWidget(PIVXGUI* parent) :
     setCssProperty(ui->pushLeft, "btn-check-left");
     ui->pushLeft->setChecked(true);
     setCssProperty(ui->pushRight, "btn-check-right");
+    ui->groupBox->setVisible(DCG_SHIELD_ENABLED);
+    ui->labelSubtitle2->setVisible(DCG_SHIELD_ENABLED);
 
     /* Subtitle */
     setCssProperty({ui->labelSubtitle1, ui->labelSubtitle2}, "text-subtitle");

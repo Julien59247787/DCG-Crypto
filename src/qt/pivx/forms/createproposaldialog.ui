@@ -1132,7 +1132,7 @@
                     <item>
                      <widget class="QLabel" name="labelResultName">
                       <property name="text">
-                       <string notr="true">PIVX-MBD-JanJun2021</string>
+                       <string notr="true">DCG-MBD-JanJun2021</string>
                       </property>
                      </widget>
                     </item>
@@ -1159,7 +1159,7 @@
                     <item>
                      <widget class="QLabel" name="labelResultAmount">
                       <property name="text">
-                       <string notr="true">5500 PIV</string>
+                       <string notr="true">5500 DCG</string>
                       </property>
                       <property name="alignment">
                        <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>

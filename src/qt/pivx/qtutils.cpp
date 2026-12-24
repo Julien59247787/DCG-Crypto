@@ -138,8 +138,10 @@ void setFilterAddressBook(QComboBox* filter, SortEdit* lineEdit)
     filter->addItem(QObject::tr("Delegator"), AddressTableModel::Delegator);
     filter->addItem(QObject::tr("Delegable"), AddressTableModel::Delegable);
     filter->addItem(QObject::tr("Staking Contacts"), AddressTableModel::ColdStakingSend);
-    filter->addItem(QObject::tr("Shielded Recv"), AddressTableModel::ShieldedReceive);
-    filter->addItem(QObject::tr("Shielded Contact"), AddressTableModel::ShieldedSend);
+    if (DCG_SHIELD_ENABLED) {
+        filter->addItem(QObject::tr("Shielded Recv"), AddressTableModel::ShieldedReceive);
+        filter->addItem(QObject::tr("Shielded Contact"), AddressTableModel::ShieldedSend);
+    }
 }
 
 void setSortTx(QComboBox* filter, SortEdit* lineEdit)
@@ -166,13 +168,15 @@ void setSortTxTypeFilter(QComboBox* filter, SortEdit* lineEditType)
                     TransactionFilterProxy::TYPE(TransactionRecord::SendToOther) |
                     TransactionFilterProxy::TYPE(TransactionRecord::SendToShielded) |
                     TransactionFilterProxy::TYPE(TransactionRecord::SendToNobody));
-    filter->addItem(QObject::tr("Shield"),
-                    TransactionFilterProxy::TYPE(TransactionRecord::RecvWithShieldedAddress) |
-                    TransactionFilterProxy::TYPE(TransactionRecord::RecvWithShieldedAddressMemo) |
-                    TransactionFilterProxy::TYPE(TransactionRecord::SendToShielded) |
-                    TransactionFilterProxy::TYPE(TransactionRecord::SendToSelfShieldToShieldChangeAddress) |
-                    TransactionFilterProxy::TYPE(TransactionRecord::SendToSelfShieldToTransparent) |
-                    TransactionFilterProxy::TYPE(TransactionRecord::SendToSelfShieldedAddress));
+    if (DCG_SHIELD_ENABLED) {
+        filter->addItem(QObject::tr("Shield"),
+                        TransactionFilterProxy::TYPE(TransactionRecord::RecvWithShieldedAddress) |
+                        TransactionFilterProxy::TYPE(TransactionRecord::RecvWithShieldedAddressMemo) |
+                        TransactionFilterProxy::TYPE(TransactionRecord::SendToShielded) |
+                        TransactionFilterProxy::TYPE(TransactionRecord::SendToSelfShieldToShieldChangeAddress) |
+                        TransactionFilterProxy::TYPE(TransactionRecord::SendToSelfShieldToTransparent) |
+                        TransactionFilterProxy::TYPE(TransactionRecord::SendToSelfShieldedAddress));
+    }
     filter->addItem(QObject::tr("Mined"), TransactionFilterProxy::TYPE(TransactionRecord::Generated));
     filter->addItem(QObject::tr("Minted"), TransactionFilterProxy::TYPE(TransactionRecord::StakeMint));
     filter->addItem(QObject::tr("MN reward"), TransactionFilterProxy::TYPE(TransactionRecord::MNReward));

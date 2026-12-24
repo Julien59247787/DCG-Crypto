@@ -54,4 +54,8 @@ static const int MAX_URI_LENGTH = 255;
 #define QAPP_APP_NAME_DEFAULT "PIVX-Qt"
 #define QAPP_APP_NAME_TESTNET "PIVX-Qt-testnet"
 
+/* DCG : le protocole Shield (Sapling, herite de PIVX) n'est pas actif sur le reseau DCG.
+ * Tout ce qui s'y rapporte est cache dans la fenetre ; passer a true si le reseau l'active un jour. */
+static const bool DCG_SHIELD_ENABLED = false;
+
 #endif // BITCOIN_QT_GUICONSTANTS_H

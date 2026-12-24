@@ -648,7 +648,7 @@ for staking</source>
         <translation>প্রতিনিধিত্ব লোড করার সময় ত্রুটি: %1</translation>
     </message>
     <message>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
         <translation>আপনি আপনার পিআইভিগুলি নিযুক্ত করতে পারেন একটি হট নোডে (24/7 অনলাইন নোড),
 যা আপনার হয়ে স্টেকিং করবে, ফলে আপনি আপনার ওয়ালেট নিরাপদে অফলাইনে রাখতে পারবেন।</translation>
@@ -658,7 +658,7 @@ stake on your behalf, while you keep the keys securely offline.</source>
         <translation>মালিকের ঠিকানা লিখুন</translation>
     </message>
     <message>
-        <source>Accept PIV delegation / Delegate PIV</source>
+        <source>Accept DCG delegation / Delegate DCG</source>
         <translation>পিআইভি প্রতিনিধিত্ব গ্রহণ করুন / নিযুক্ত করুন</translation>
     </message>
     <message>
@@ -853,8 +853,8 @@ address</source>
         <translation>নতুন প্রস্তাব তৈরি করুন</translation>
     </message>
     <message>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
-        <translation>প্রস্তাব ফি এর জন্য 50 PIV আছে তা নিশ্চিত করুন</translation>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
+        <translation>প্রস্তাব ফি এর জন্য 50 DCG আছে তা নিশ্চিত করুন</translation>
     </message>
     <message>
         <source>Proposal Name</source>
@@ -944,8 +944,8 @@ address</source>
         <translation>আপনার অ্যাকাউন্টের ইতিহাস দেখুন</translation>
     </message>
     <message>
-        <source>How to get PIV</source>
-        <translation>কিভাবে PIV পাওয়া যাবে</translation>
+        <source>How to get DCG</source>
+        <translation>কিভাবে DCG পাওয়া যাবে</translation>
     </message>
     <message>
         <source>Sort by</source>
@@ -1056,8 +1056,8 @@ It will start automatically as soon as the wallet has enough confirmations on an
         <translation>প্রেরণের ঠিকানা এডিট করুন</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid PIVX address.</source>
-        <translation> প্রবেশক্রিত ঠিকানা "%1" একটি সঠিক PIVX ঠিকানা নয়।</translation>
+        <source>The entered address "%1" is not a valid DCG address.</source>
+        <translation> প্রবেশক্রিত ঠিকানা "%1" একটি সঠিক DCG ঠিকানা নয়।</translation>
     </message>
     <message>
         <source>The entered address "%1" is already in the address book.</source>
@@ -1257,8 +1257,8 @@ Be part of the DAO.</source>
         <translation>যেহেতু এই প্রথমবার প্রোগ্রামটি চালু হয়েছে, আপনি বেছে নিতে পারেন যে %1 এর ডেটা কোথায় সংরক্ষণ করবে।</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
-        <translation>%1 PIVX ব্লক চেইনের একটি অনুলিপি ডাউনলোড ও সংরক্ষণ করবে। কমপক্ষে %2GB তথ্য এই ডিরেক্টরিতে সঞ্চিত হবে এবং এটি সময়ের সাথে সাথে বৃদ্ধি পাবে। ওয়ালেটটিও এই ডিরেক্টরিতে সংরক্ষণ করা হবে।</translation>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <translation>%1 DCG ব্লক চেইনের একটি অনুলিপি ডাউনলোড ও সংরক্ষণ করবে। কমপক্ষে %2GB তথ্য এই ডিরেক্টরিতে সঞ্চিত হবে এবং এটি সময়ের সাথে সাথে বৃদ্ধি পাবে। ওয়ালেটটিও এই ডিরেক্টরিতে সংরক্ষণ করা হবে।</translation>
     </message>
     <message>
         <source>Use the default data directory</source>
@@ -1389,8 +1389,8 @@ Be part of the DAO.</source>
         <translation>ভুল IP ঠিকানা</translation>
     </message>
     <message>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>একটি PIVX মাস্টারনোড তৈরি করতে আপনাকে অবশ্যই %1 (PIVX-এর ইউনিট) নেটওয়ার্কে বরাদ্দ করতে হবে (তবে, এই কয়েনগুলি সর্বদা আপনার এবং কখনই আপনার দখল ছাড়বে না)।</translation>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <translation>একটি DCG মাস্টারনোড তৈরি করতে আপনাকে অবশ্যই %1 (DCG-এর ইউনিট) নেটওয়ার্কে বরাদ্দ করতে হবে (তবে, এই কয়েনগুলি সর্বদা আপনার এবং কখনই আপনার দখল ছাড়বে না)।</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1733,8 +1733,8 @@ STAKING</source>
         <translation>URI খুলুন</translation>
     </message>
     <message>
-        <source>Open PIVX URI</source>
-        <translation>PIVX URI খুলুন</translation>
+        <source>Open DCG URI</source>
+        <translation>DCG URI খুলুন</translation>
     </message>
     <message>
         <source>CANCEL</source>
@@ -1835,8 +1835,8 @@ Address: %4
         <translation>PIVX অ্যাপ্লিকেশন শুরু করা যাবে না: ক্লিক-টু-পে হ্যান্ডলার</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
-        <translation>URI পার্স করা যাচ্ছেনা! এটি একটি ভুল PIVX ঠিকানা বা বিকৃত URI।</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
+        <translation>URI পার্স করা যাচ্ছেনা! এটি একটি ভুল DCG ঠিকানা বা বিকৃত URI।</translation>
     </message>
 </context>
 <context>
@@ -1959,8 +1959,8 @@ Address: %4
         <translation>পরিমাণ</translation>
     </message>
     <message>
-        <source>Enter PIVX address (e.g. %1)</source>
-        <translation>PIVX ঠিকানা লিখুন (উদাঃ %1)</translation>
+        <source>Enter DCG address (e.g. %1)</source>
+        <translation>DCG ঠিকানা লিখুন (উদাঃ %1)</translation>
     </message>
     <message>
         <source>%1 d</source>
@@ -2003,8 +2003,8 @@ Address: %4
         <translation>%1 মিলিসেকেন্ড</translation>
     </message>
     <message>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
-        <translation>একটি মারাত্মক ত্রুটি ঘটেছে৷ PIVX আর নিরাপদে চালিয়ে যেতে পারবে না এবং প্রস্থান করবে।</translation>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
+        <translation>একটি মারাত্মক ত্রুটি ঘটেছে৷ DCG আর নিরাপদে চালিয়ে যেতে পারবে না এবং প্রস্থান করবে।</translation>
     </message>
     <message>
         <source>Error: Specified data directory "%1" does not exist.</source>
@@ -2270,8 +2270,8 @@ Address: %4
         <translation>ব্লক চেইন</translation>
     </message>
     <message>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
-        <translation>বর্তমান ডেটা ডিরেক্টরি থেকে PIVX ডিবাগ লগ ফাইল খুলুন। বড় লগ ফাইলের জন্য এটি কয়েক সেকেন্ড সময় নিতে পারে।</translation>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <translation>বর্তমান ডেটা ডিরেক্টরি থেকে DCG ডিবাগ লগ ফাইল খুলুন। বড় লগ ফাইলের জন্য এটি কয়েক সেকেন্ড সময় নিতে পারে।</translation>
     </message>
     <message>
         <source>Number of Masternodes</source>
@@ -2478,8 +2478,8 @@ Address: %4
         <translation>বাইরে:</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>PIVX RPC কনসোলে স্বাগতম।</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>DCG RPC কনসোলে স্বাগতম।</translation>
     </message>
     <message>
         <source>&amp;Disconnect Node</source>
@@ -2596,8 +2596,8 @@ Address: %4
 <context>
     <name>ReceiveWidget</name>
     <message>
-        <source>Scan the QR code or copy the address to receive PIV</source>
-        <translation>QR কোডটি স্ক্যান করুন বা PIV পেতে ঠিকানাটি কপি করুন</translation>
+        <source>Scan the QR code or copy the address to receive DCG</source>
+        <translation>QR কোডটি স্ক্যান করুন বা DCG পেতে ঠিকানাটি কপি করুন</translation>
     </message>
     <message>
         <source>Transparent</source>
@@ -2608,8 +2608,8 @@ Address: %4
         <translation>সুরক্ষিত</translation>
     </message>
     <message>
-        <source>Accept transparent or shielded PIV</source>
-        <translation>স্বচ্ছ বা সুরক্ষিত PIV গ্রহণ করুন</translation>
+        <source>Accept transparent or shielded DCG</source>
+        <translation>স্বচ্ছ বা সুরক্ষিত DCG গ্রহণ করুন</translation>
     </message>
     <message>
         <source>Add Label</source>
@@ -2893,8 +2893,8 @@ try unlocking the wallet</source>
         <translation>লেবেল লিখুন</translation>
     </message>
     <message>
-        <source>The fee will be deducted from the amount being sent. The recipient will receive less PIV than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-        <translation>পাঠানো অর্থ থেকে ফি কেটে নেওয়া হবে। প্রাপক আপনার পরিমাণ ফিল্ডে প্রবেশ করার চেয়ে কম PIV পাবেন। একাধিক প্রাপক নির্বাচিত হলে, ফি সমানভাবে ভাগ করা হয়।</translation>
+        <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+        <translation>পাঠানো অর্থ থেকে ফি কেটে নেওয়া হবে। প্রাপক আপনার পরিমাণ ফিল্ডে প্রবেশ করার চেয়ে কম DCG পাবেন। একাধিক প্রাপক নির্বাচিত হলে, ফি সমানভাবে ভাগ করা হয়।</translation>
     </message>
     <message>
         <source>Subtract fee from amount</source>
@@ -3194,9 +3194,9 @@ Remember to write it down and store it safely, otherwise you might lose access t
         <translation>BIP38 টুল</translation>
     </message>
     <message>
-        <source>Encrypt your PIVX addresses (key pair actually) using BIP38 encryption.
+        <source>Encrypt your DCG addresses (key pair actually) using BIP38 encryption.
 Using this mechanism you can share your keys without middle-man risk, only need to store your passphrase safely</source>
-        <translation>BIP38 এনক্রিপশন ব্যবহার করে আপনার PIVX ঠিকানাগুলি (আসল public and private কী জোড়া) এনক্রিপ্ট করুন।
+        <translation>BIP38 এনক্রিপশন ব্যবহার করে আপনার DCG ঠিকানাগুলি (আসল public and private কী জোড়া) এনক্রিপ্ট করুন।
 এই প্রক্রিয়াটি ব্যবহার করে আপনি ঝুঁকি ছাড়াই আপনার কীগুলি অন্যদের সাথে শেয়ার করতে পারেন, শুধুমাত্র আপনার পাসফ্রেজ নিরাপদে সংরক্ষণ করতে হবে।</translation>
     </message>
     <message>
@@ -3232,8 +3232,8 @@ Using this mechanism you can share your keys without middle-man risk, only need 
         <translation>ডিক্রিপ্ট কী</translation>
     </message>
     <message>
-        <source>PIVX address</source>
-        <translation>PIVX ঠিকানা</translation>
+        <source>DCG address</source>
+        <translation>DCG ঠিকানা</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -3365,8 +3365,8 @@ Verify that you have installed a predetermined text editor.</source>
 যাচাই করুন যে আপনি একটি এডিটর ইনস্টল করেছেন।</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>PIVX RPC কনসোলে স্বাগতম।</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>DCG RPC কনসোলে স্বাগতম।</translation>
     </message>
     <message>
         <source>Use up and down arrows to navigate history, and %1 to clear screen.</source>
@@ -3534,32 +3534,32 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>১) PIVX কি?</translation>
     </message>
     <message>
-        <source>2) Why are my PIV unspendable?</source>
-        <translation>২) কেন আমার PIV খরচের অযোগ্য?</translation>
+        <source>2) Why are my DCG unspendable?</source>
+        <translation>২) কেন আমার DCG খরচের অযোগ্য?</translation>
     </message>
     <message>
         <source>1</source>
         <translation>১</translation>
     </message>
     <message>
-        <source>What is PIVX?</source>
-        <translation>PIVX কি?</translation>
+        <source>What is DCG?</source>
+        <translation>DCG কি?</translation>
     </message>
     <message>
         <source>2</source>
         <translation>২</translation>
     </message>
     <message>
-        <source>Why are my PIV unspendable?</source>
-        <translation>কেন আমার PIV খরচের অযোগ্য?</translation>
+        <source>Why are my DCG unspendable?</source>
+        <translation>কেন আমার DCG খরচের অযোগ্য?</translation>
     </message>
     <message>
         <source>3</source>
         <translation>৩</translation>
     </message>
     <message>
-        <source>How do I stake PIV?</source>
-        <translation>কিভাবে PIV স্টেক করব?</translation>
+        <source>How do I stake DCG?</source>
+        <translation>কিভাবে DCG স্টেক করব?</translation>
     </message>
     <message>
         <source>4</source>
@@ -3594,8 +3594,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>FAQ বন্ধ করুন</translation>
     </message>
     <message>
-        <source>3) How do I stake PIV?</source>
-        <translation>3) কিভাবে PIV স্টেক করব?</translation>
+        <source>3) How do I stake DCG?</source>
+        <translation>3) কিভাবে DCG স্টেক করব?</translation>
     </message>
     <message>
         <source>4) Where I should go if I need support?</source>
@@ -3618,16 +3618,16 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>PIVX হল ব্লকচেইন প্রযুক্তি ব্যবহারকারী ডিজিটাল অনলাইন অর্থের একটি রূপ বা ক্রিপ্টোকারেন্সি যা বিশ্বব্যাপী, তাত্ক্ষণিকভাবে এবং প্রায় শূন্য ফি সহ সহজেই স্থানান্তর করা যেতে পারে। PIVX বাজারের শীর্ষস্থানীয় নিরাপত্তা ও গোপনীয়তা অন্তর্ভুক্তকারী ক্রিপ্টোকারেন্সি, যেটি Sapling(SHIELD) বা zk-SNARKs ভিত্তিক গোপনীয়তা প্রোটোকল বাস্তবায়নকারী প্রথম PoS (প্রুফ অফ স্টেক) ক্রিপ্টোকারেন্সি।</translation>
     </message>
     <message>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>PIVX একটি প্রুফ অফ স্টেক (PoS) কনসেনসাস সিস্টেম অ্যালগরিদম ব্যবহার করে, PIVX-এর সমস্ত মালিককে সম্পূর্ণ নোড ওয়ালেট সহ নেটওয়ার্ক সুরক্ষিত করার সময় ব্লক পুরষ্কার উপার্জনে অংশগ্রহণ করার অনুমতি দেয়, সেইসাথে প্রস্তাবগুলি তৈরি করতে এবং ভোট দেওয়ার জন্য মাস্টারনোড চালানোর অনুমতি দেয়৷</translation>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <translation>DCG একটি প্রুফ অফ স্টেক (PoS) কনসেনসাস সিস্টেম অ্যালগরিদম ব্যবহার করে, DCG-এর সমস্ত মালিককে সম্পূর্ণ নোড ওয়ালেট সহ নেটওয়ার্ক সুরক্ষিত করার সময় ব্লক পুরষ্কার উপার্জনে অংশগ্রহণ করার অনুমতি দেয়, সেইসাথে প্রস্তাবগুলি তৈরি করতে এবং ভোট দেওয়ার জন্য মাস্টারনোড চালানোর অনুমতি দেয়৷</translation>
     </message>
     <message>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
-        <translation>সদ্য প্রাপ্ত PIVX খরচের জন্য যোগ্য হওয়ার জন্য নেটওয়ার্কে ৬টি নিশ্চিতকরণের প্রয়োজন যা ~৬ মিনিট সময় নিতে পারে।</translation>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <translation>সদ্য প্রাপ্ত DCG খরচের জন্য যোগ্য হওয়ার জন্য নেটওয়ার্কে ৬টি নিশ্চিতকরণের প্রয়োজন যা ~৬ মিনিট সময় নিতে পারে।</translation>
     </message>
     <message>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
-        <translation>নেটওয়ার্কে ব্যালেন্স দেখতে এবং খরচ করতে আপনার PIVX ওয়ালেটকেও সম্পূর্ণ সিঙ্ক্রোনাইজ করতে হবে।</translation>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <translation>নেটওয়ার্কে ব্যালেন্স দেখতে এবং খরচ করতে আপনার DCG ওয়ালেটকেও সম্পূর্ণ সিঙ্ক্রোনাইজ করতে হবে।</translation>
     </message>
     <message>
         <source>Make sure your wallet is completely synchronized and you are using the latest release.</source>
@@ -3694,8 +3694,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>মাস্টারনোড সুবিধা:</translation>
     </message>
     <message>
-        <source>Participate in PIVX Governance</source>
-        <translation>PIVX গভর্নেন্সে অংশগ্রহণ করুন</translation>
+        <source>Participate in DCG Governance</source>
+        <translation>DCG গভর্নেন্সে অংশগ্রহণ করুন</translation>
     </message>
     <message>
         <source>Earn Masternode Rewards</source>
@@ -3706,8 +3706,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>ভবিষ্যতে বিক্রয়ের জন্য পণ্য</translation>
     </message>
     <message>
-        <source>Help secure the PIVX network</source>
-        <translation>PIVX নেটওয়ার্ক সুরক্ষিত করতে সাহায্য করুন</translation>
+        <source>Help secure the DCG network</source>
+        <translation>DCG নেটওয়ার্ক সুরক্ষিত করতে সাহায্য করুন</translation>
     </message>
     <message>
         <source>Requirements:</source>
@@ -4048,8 +4048,8 @@ Are you sure?
         <translation>নোড নেটওয়ার্ক বিকল্পগুলি কাস্টমাইজ করুন</translation>
     </message>
     <message>
-        <source>Automatically open the PIVX client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>রাউটারে স্বয়ংক্রিয়ভাবে PIVX ক্লায়েন্ট পোর্ট খুলুন। এটি তখনই কাজ করে যখন আপনার রাউটার NAT-PMP সমর্থন করে এবং এটি সক্রিয় থাকে। বহিরাগত পোর্ট এলোমেলো হতে পারে.</translation>
+        <source>Automatically open the DCG client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>রাউটারে স্বয়ংক্রিয়ভাবে DCG ক্লায়েন্ট পোর্ট খুলুন। এটি তখনই কাজ করে যখন আপনার রাউটার NAT-PMP সমর্থন করে এবং এটি সক্রিয় থাকে। বহিরাগত পোর্ট এলোমেলো হতে পারে.</translation>
     </message>
     <message>
         <source>Map port using NAT-PMP</source>
@@ -4246,8 +4246,8 @@ Are you sure?
         <translation>প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী</translation>
     </message>
     <message>
-        <source>About PIVX</source>
-        <translation>PIVX সম্পর্কে</translation>
+        <source>About DCG</source>
+        <translation>DCG সম্পর্কে</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4986,8 +4986,8 @@ Select fewer inputs with coin control.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;/body&gt;&lt;p&gt;যেমন আমাদের ইশতেহারে বলা হয়েছে: গোপনীয়তা একটি অ-আলোচনাযোগ্য মৌলিক মানবাধিকার; এটি ব্যবহারকারীদের যখনই এবং যার সাথে ইচ্ছা, তাদের ডেটা ভাগ করার স্বাধীনতা দেয় - PIVX স্ব-সার্বভৌমত্বে বিশ্বাস করে।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <source>The masternode network is PIVX's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
-        <translation>মাস্টারনোড নেটওয়ার্ক হল ব্লকচেইনের উপরে PIVX-এর দ্বিতীয় স্তরের নেটওয়ার্ক যা আমাদের DAO কে বিকেন্দ্রীভূত শাসন এবং একটি কোষাগার প্রদান করতে সক্ষম করে।</translation>
+        <source>The masternode network is DCG's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <translation>মাস্টারনোড নেটওয়ার্ক হল ব্লকচেইনের উপরে DCG-এর দ্বিতীয় স্তরের নেটওয়ার্ক যা আমাদের DAO কে বিকেন্দ্রীভূত শাসন এবং একটি কোষাগার প্রদান করতে সক্ষম করে।</translation>
     </message>
     <message>
         <source>How PIVX respects your privacy?</source>

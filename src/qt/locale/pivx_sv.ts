@@ -626,9 +626,9 @@ for staking</source>
         <translation>Fel vid laddning av delegationer %1</translation>
     </message>
     <message>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
-        <translation>Du kan delegera dina PIVs, för att låta en hot node (24/7 online node)
+        <translation>Du kan delegera dina DCG, för att låta en hot node (24/7 online node)
 stakea för dig, medan du behåller dina nycklar offline på ett säkert sätt.</translation>
     </message>
     <message>
@@ -636,8 +636,8 @@ stakea för dig, medan du behåller dina nycklar offline på ett säkert sätt.<
         <translation>Ange ägaradressen</translation>
     </message>
     <message>
-        <source>Accept PIV delegation / Delegate PIV</source>
-        <translation>Acceptera PIV delegation / Delegera PIV</translation>
+        <source>Accept DCG delegation / Delegate DCG</source>
+        <translation>Acceptera DCG delegation / Delegera DCG</translation>
     </message>
     <message>
         <source>Cold Staking address</source>
@@ -831,8 +831,8 @@ adress</translation>
         <translation>Skapa nytt förslag</translation>
     </message>
     <message>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
-        <translation>Se till att du har 50 PIV för förslagsavgiften</translation>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
+        <translation>Se till att du har 50 DCG för förslagsavgiften</translation>
     </message>
     <message>
         <source>Proposal Name</source>
@@ -926,8 +926,8 @@ adress</translation>
         <translation>Visa kontohistoriken</translation>
     </message>
     <message>
-        <source>How to get PIV</source>
-        <translation>Hur man får PIV</translation>
+        <source>How to get DCG</source>
+        <translation>Hur man får DCG</translation>
     </message>
     <message>
         <source>Sort by</source>
@@ -962,8 +962,8 @@ adress</translation>
         <translation>Staking/MN belöningar</translation>
     </message>
     <message>
-        <source>Amount of PIV stakes and masternodes rewards.</source>
-        <translation>Antal PIV-insatser och masternodes-belöningar.</translation>
+        <source>Amount of DCG stakes and masternodes rewards.</source>
+        <translation>Antal DCG-insatser och masternodes-belöningar.</translation>
     </message>
     <message>
         <source>Rewards statistics</source>
@@ -1050,8 +1050,8 @@ Den startar automatiskt så snart plånboken har tillräckligt många bekräftel
         <translation>Redigera skickande adress</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid PIVX address.</source>
-        <translation>Den inmatade adressen "%1" är ej en giltig PIVX adress.</translation>
+        <source>The entered address "%1" is not a valid DCG address.</source>
+        <translation>Den inmatade adressen "%1" är ej en giltig DCG adress.</translation>
     </message>
     <message>
         <source>The entered address "%1" is already in the address book.</source>
@@ -1240,8 +1240,8 @@ Var en del av DAO.</translation>
         <translation>Eftersom detta är första gången programmet startas får du välja var %1 kommer att lagra sina data.</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
-        <translation>%1 kommer att ladda ner och lagra en kopia av PIVX blockkedjan. Minst %2GB data kommer att lagras i denna mapp och den kommer att växa över tiden. Plånboken kommer också att lagras i denna mapp.</translation>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <translation>%1 kommer att ladda ner och lagra en kopia av DCG blockkedjan. Minst %2GB data kommer att lagras i denna mapp och den kommer att växa över tiden. Plånboken kommer också att lagras i denna mapp.</translation>
     </message>
     <message>
         <source>Use the default data directory</source>
@@ -1453,8 +1453,8 @@ Var en del av DAO.</translation>
         <translation>Felaktig IP adress</translation>
     </message>
     <message>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>För att skapa en PIVX masternode måste du avsätta %1 (enheten för PIVX) till nätverket (dessa mynt är dock fortfarande dina och kommer aldrig lämna din ägo).</translation>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <translation>För att skapa en DCG masternode måste du avsätta %1 (enheten för DCG) till nätverket (dessa mynt är dock fortfarande dina och kommer aldrig lämna din ägo).</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1785,8 +1785,8 @@ NODER</translation>
         <translation>Öppna URI</translation>
     </message>
     <message>
-        <source>Open PIVX URI</source>
-        <translation>Öppna PIVX URI</translation>
+        <source>Open DCG URI</source>
+        <translation>Öppna DCG URI</translation>
     </message>
     <message>
         <source>CANCEL</source>
@@ -1883,8 +1883,8 @@ Adress: %4
         <translation>Kan ej starta pivx: klicka-för-att-betala hanterare</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
-        <translation>URI kunde ej analyseras! Detta kan orsakas av en ogiltig PIVX adress eller felproducerade URI parametrar.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
+        <translation>URI kunde ej analyseras! Detta kan orsakas av en ogiltig DCG adress eller felproducerade URI parametrar.</translation>
     </message>
 </context>
 <context>
@@ -2007,8 +2007,8 @@ Adress: %4
         <translation>Mängd</translation>
     </message>
     <message>
-        <source>Enter PIVX address (e.g. %1)</source>
-        <translation>Ange PIVX-adress (t.ex. %1)</translation>
+        <source>Enter DCG address (e.g. %1)</source>
+        <translation>Ange DCG-adress (t.ex. %1)</translation>
     </message>
     <message>
         <source>%1 h</source>
@@ -2031,8 +2031,8 @@ Adress: %4
         <translation>Inget</translation>
     </message>
     <message>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
-        <translation>Ett fel inträffade. PIVX kan inte längre köras säkert och kommer att stängas ned för tillfället.</translation>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
+        <translation>Ett fel inträffade. DCG kan inte längre köras säkert och kommer att stängas ned för tillfället.</translation>
     </message>
     <message>
         <source>Error: Specified data directory "%1" does not exist.</source>
@@ -2274,8 +2274,8 @@ Adress: %4
         <translation>Blockchain</translation>
     </message>
     <message>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
-        <translation>Öppna PIVX felsökningslogg från den nuvarande data katalogen. Detta kan ta några sekunder för stora logg filer.</translation>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <translation>Öppna DCG felsökningslogg från den nuvarande data katalogen. Detta kan ta några sekunder för stora logg filer.</translation>
     </message>
     <message>
         <source>Number of Masternodes</source>
@@ -2470,8 +2470,8 @@ Adress: %4
         <translation>Ut:</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>Välkommen till PIVX RPC konsol.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>Välkommen till DCG RPC konsol.</translation>
     </message>
     <message>
         <source>&amp;Disconnect Node</source>
@@ -2588,16 +2588,16 @@ Adress: %4
 <context>
     <name>ReceiveWidget</name>
     <message>
-        <source>Scan the QR code or copy the address to receive PIV</source>
-        <translation>Skanna QR-koden eller kopiera adressen för att ta emot PIV</translation>
+        <source>Scan the QR code or copy the address to receive DCG</source>
+        <translation>Skanna QR-koden eller kopiera adressen för att ta emot DCG</translation>
     </message>
     <message>
         <source>Shielded</source>
         <translation>Skyddat</translation>
     </message>
     <message>
-        <source>Accept transparent or shielded PIV</source>
-        <translation>Acceptera transparent eller skyddat PIV</translation>
+        <source>Accept transparent or shielded DCG</source>
+        <translation>Acceptera transparent eller skyddat DCG</translation>
     </message>
     <message>
         <source>Add Label</source>
@@ -2873,8 +2873,8 @@ försök låsa upp plånboken</translation>
         <translation>Ange etikett</translation>
     </message>
     <message>
-        <source>The fee will be deducted from the amount being sent. The recipient will receive less PIV than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-        <translation>Avgiften kommer att dras av från det belopp som skickas. Mottagaren kommer att få mindre PIV än det belopp du anger i fältet för beloppet. Om flera mottagare väljs delas avgiften lika.</translation>
+        <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+        <translation>Avgiften kommer att dras av från det belopp som skickas. Mottagaren kommer att få mindre DCG än det belopp du anger i fältet för beloppet. Om flera mottagare väljs delas avgiften lika.</translation>
     </message>
     <message>
         <source>Subtract fee from amount</source>
@@ -2920,8 +2920,8 @@ Vill du fortsätta?</translation>
         <translation>Maximalt antal outputs nådd</translation>
     </message>
     <message>
-        <source>Parse a PIVX URI</source>
-        <translation>Bearbeta en PIVX URI</translation>
+        <source>Parse a DCG URI</source>
+        <translation>Bearbeta en DCG URI</translation>
     </message>
     <message>
         <source>Invalid entry, previous entries must be valid before add a new one</source>
@@ -3174,9 +3174,9 @@ Kom ihåg att skriva ner det och förvara det säkert, annars kan du förlora å
         <translation>BIP38 verktyg</translation>
     </message>
     <message>
-        <source>Encrypt your PIVX addresses (key pair actually) using BIP38 encryption.
+        <source>Encrypt your DCG addresses (key pair actually) using BIP38 encryption.
 Using this mechanism you can share your keys without middle-man risk, only need to store your passphrase safely</source>
-        <translation>Kryptera dina PIVX-adresser (nyckelpar faktiskt) med BIP38-kryptering. Med hjälp av denna mekanism kan du dela dina nycklar utan risk för mellanhand, du behöver bara lagra ditt lösenord på ett säkert sätt.</translation>
+        <translation>Kryptera dina DCG-adresser (nyckelpar faktiskt) med BIP38-kryptering. Med hjälp av denna mekanism kan du dela dina nycklar utan risk för mellanhand, du behöver bara lagra ditt lösenord på ett säkert sätt.</translation>
     </message>
     <message>
         <source>Encrypt</source>
@@ -3211,8 +3211,8 @@ Using this mechanism you can share your keys without middle-man risk, only need 
         <translation>AVKRYPTERA NYCKEL</translation>
     </message>
     <message>
-        <source>PIVX address</source>
-        <translation>PIVX-adress</translation>
+        <source>DCG address</source>
+        <translation>DCG-adress</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -3344,8 +3344,8 @@ Verify that you have installed a predetermined text editor.</source>
 Verifiera att du har installerat en fördefinierad textredigerare.</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>Välkommen till PIVX RPC konsol.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>Välkommen till DCG RPC konsol.</translation>
     </message>
     <message>
         <source>Use up and down arrows to navigate history, and %1 to clear screen.</source>
@@ -3509,20 +3509,20 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
         <translation>1) Vad är PIVX?</translation>
     </message>
     <message>
-        <source>2) Why are my PIV unspendable?</source>
-        <translation>2) Varför är mina PIV oanvändbara?</translation>
+        <source>2) Why are my DCG unspendable?</source>
+        <translation>2) Varför är mina DCG oanvändbara?</translation>
     </message>
     <message>
-        <source>What is PIVX?</source>
-        <translation>Vad är PIVX?</translation>
+        <source>What is DCG?</source>
+        <translation>Vad är DCG?</translation>
     </message>
     <message>
-        <source>Why are my PIV unspendable?</source>
-        <translation>Varför kan jag inte spendera mina PIV?</translation>
+        <source>Why are my DCG unspendable?</source>
+        <translation>Varför kan jag inte spendera mina DCG?</translation>
     </message>
     <message>
-        <source>How do I stake PIV?</source>
-        <translation>Hur stakear jag PIV?</translation>
+        <source>How do I stake DCG?</source>
+        <translation>Hur stakear jag DCG?</translation>
     </message>
     <message>
         <source>Where should I go if I need support?</source>
@@ -3545,8 +3545,8 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
         <translation>Stäng FAQ</translation>
     </message>
     <message>
-        <source>3) How do I stake PIV?</source>
-        <translation>3) Hur stakear jag PIV?</translation>
+        <source>3) How do I stake DCG?</source>
+        <translation>3) Hur stakear jag DCG?</translation>
     </message>
     <message>
         <source>4) Where I should go if I need support?</source>
@@ -3569,16 +3569,16 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
         <translation>PIVX är en form av digitalt onlinepengar som använder blockkedjeteknik och kan enkelt överföras globalt, omedelbart och med nästan inga avgifter. PIVX integrerar marknadsledande säkerhet och integritet och är också den första PoS (Proof of Stake) kryptovalutan som implementerar Sapling (SHIELD), en sekretessprotokoll baserad på zk-SNARKs.</translation>
     </message>
     <message>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>PIVX använder en Proof of Stake (PoS) konsensus systemalgoritm, vilket gör det möjligt för alla ägare av PIVX att delta i att tjäna blockbelöningar samtidigt som de säkrar nätverket med fulla nodplånböcker, samt att köra masternoder för att skapa och rösta om förslag.</translation>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <translation>DCG använder en Proof of Stake (PoS) konsensus systemalgoritm, vilket gör det möjligt för alla ägare av DCG att delta i att tjäna blockbelöningar samtidigt som de säkrar nätverket med fulla nodplånböcker, samt att köra masternoder för att skapa och rösta om förslag.</translation>
     </message>
     <message>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
-        <translation>Nyligen mottagen PIVX kräver 6 bekräftelser på nätverket för att bli berättigad till att spenderas, vilket kan ta ~6 minuter.</translation>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <translation>Nyligen mottagen DCG kräver 6 bekräftelser på nätverket för att bli berättigad till att spenderas, vilket kan ta ~6 minuter.</translation>
     </message>
     <message>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
-        <translation>Din PIVX-plånbok måste också vara helt synkroniserad för att kunna se och spendera saldon på nätverket.</translation>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <translation>Din DCG-plånbok måste också vara helt synkroniserad för att kunna se och spendera saldon på nätverket.</translation>
     </message>
     <message>
         <source>Make sure your wallet is completely synchronized and you are using the latest release.</source>
@@ -3645,8 +3645,8 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
         <translation>Masternode förmåner:</translation>
     </message>
     <message>
-        <source>Participate in PIVX Governance</source>
-        <translation>Delta i PIVX-styrning</translation>
+        <source>Participate in DCG Governance</source>
+        <translation>Delta i DCG-styrning</translation>
     </message>
     <message>
         <source>Earn Masternode Rewards</source>
@@ -3657,8 +3657,8 @@ Det uppstod ett fel när adresslistan skulle sparas till %1. Försök igen.</tra
         <translation>Commodity option för framtida försäljning</translation>
     </message>
     <message>
-        <source>Help secure the PIVX network</source>
-        <translation>Hjälp till att säkra PIVX-nätverket</translation>
+        <source>Help secure the DCG network</source>
+        <translation>Hjälp till att säkra DCG-nätverket</translation>
     </message>
     <message>
         <source>Requirements:</source>
@@ -3987,8 +3987,8 @@ Are you sure?
         <translation>Aktivera eller inaktivera nätverksaktivitet</translation>
     </message>
     <message>
-        <source>Automatically open the PIVX client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Automatiskt öppna PIVX-klientporten på routern. Detta fungerar endast om din router stöder NAT-PMP och det är aktiverat. Den externa porten kan vara slumpmässig.</translation>
+        <source>Automatically open the DCG client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Automatiskt öppna DCG-klientporten på routern. Detta fungerar endast om din router stöder NAT-PMP och det är aktiverat. Den externa porten kan vara slumpmässig.</translation>
     </message>
     <message>
         <source>Map port using NAT-PMP</source>
@@ -4173,8 +4173,8 @@ Are you sure?
         <translation>Hjälp</translation>
     </message>
     <message>
-        <source>About PIVX</source>
-        <translation>Om PIVX</translation>
+        <source>About DCG</source>
+        <translation>Om DCG</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4839,8 +4839,8 @@ Välj färre inmatningar med myntkontroll.</translation>
         <translation>Som vår manifest säger: Integritet är en icke-förhandlingsbar grundläggande mänsklig rättighet; den ger användarna friheten att dela sina data när som helst och med vem som helst de vill - PIVX tror på självbestämmande.</translation>
     </message>
     <message>
-        <source>The masternode network is PIVX's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
-        <translation>Masternodenätverket är PIVX: s andra lagnätverk ovanpå blockkedjan som gör det möjligt för vår DAO att erbjuda decentraliserad styrning och en kassa.</translation>
+        <source>The masternode network is DCG's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <translation>Masternodenätverket är DCG: s andra lagnätverk ovanpå blockkedjan som gör det möjligt för vår DAO att erbjuda decentraliserad styrning och en kassa.</translation>
     </message>
     <message>
         <source>How PIVX respects your privacy?</source>

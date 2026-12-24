@@ -3,6 +3,7 @@
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
 #include "qt/pivx/receivewidget.h"
+#include "guiconstants.h"
 #include "qt/pivx/forms/ui_receivewidget.h"
 #include "qt/pivx/requestdialog.h"
 #include "qt/pivx/addnewcontactdialog.h"
@@ -48,6 +49,8 @@ ReceiveWidget::ReceiveWidget(PIVXGUI* parent) :
     /* Button Group */
     setCssProperty(ui->pushLeft, "btn-check-left");
     setCssProperty(ui->pushRight, "btn-check-right");
+    ui->groupBox->setVisible(DCG_SHIELD_ENABLED);
+    ui->labelSubtitle2->setVisible(DCG_SHIELD_ENABLED);
     setCssSubtitleScreen(ui->labelSubtitle2);
     ui->labelSubtitle2->setContentsMargins(0,2,4,0);
 

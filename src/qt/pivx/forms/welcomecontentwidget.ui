@@ -698,7 +698,7 @@
                      <enum>Qt::NoFocus</enum>
                     </property>
                     <property name="text">
-                     <string>Privacy</string>
+                     <string>Security</string>
                     </property>
                     <property name="checkable">
                      <bool>true</bool>
@@ -963,7 +963,7 @@
                    <item alignment="Qt::AlignHCenter">
                     <widget class="QLabel" name="labelMessage2">
                      <property name="text">
-                      <string>DCG is the world’s most innovative Proof of Stake blockchain based technology. Developed by a team of highly experienced developers and cryptographers.</string>
+                      <string>DCG is the coin of the Daily Crypto Giveaways community. Its network is secured by staking (Proof of Stake) and masternodes.</string>
                      </property>
                      <property name="alignment">
                       <set>Qt::AlignHCenter|Qt::AlignTop</set>
@@ -1036,7 +1036,7 @@
                    </size>
                   </property>
                   <property name="text">
-                   <string>How DCG respects your privacy?</string>
+                   <string>Your keys, your coins</string>
                   </property>
                  </widget>
                 </item>
@@ -1056,7 +1056,7 @@
                 <item>
                  <widget class="QLabel" name="labelMessage3">
                   <property name="text">
-                   <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;As our manifesto says: Privacy is a non-negotiable basic human right; it grants users the freedom to share their data whenever and with whomever they want - DCG believes in self sovereignty.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                   <string>Your private keys stay on your computer. Nobody else can access your coins or recover them for you: keep a copy of your wallet.dat file in a safe place.</string>
                   </property>
                   <property name="alignment">
                    <set>Qt::AlignHCenter|Qt::AlignTop</set>

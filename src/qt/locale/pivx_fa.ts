@@ -462,7 +462,7 @@ for staking</source>
         <translation>مقدار</translation>
     </message>
     <message>
-        <source>0.00 PIV</source>
+        <source>0.00 DCG</source>
         <translation>0.00 پی آی وی</translation>
     </message>
     <message>
@@ -653,9 +653,9 @@ for staking</source>
         <translation>خطا در بارگیری واگذاری ها: %1</translation>
     </message>
     <message>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
-        <translation>شما میتوانید PIVs خود را واگذار کنید، به یک هات نود اجازه دهید (24/7 نود آنلاین)
+        <translation>شما میتوانید DCG خود را واگذار کنید، به یک هات نود اجازه دهید (24/7 نود آنلاین)
 درحالی که کلید ها را بطور ایمن در حالت آفلاین نگه می‌دارید، برای خود سهام گذاری کنید. </translation>
     </message>
     <message>
@@ -663,8 +663,8 @@ stake on your behalf, while you keep the keys securely offline.</source>
         <translation>آدرس مالک را وارد کنید</translation>
     </message>
     <message>
-        <source>Accept PIV delegation / Delegate PIV</source>
-        <translation>واگذاری PIV را قبول کنید / PIV را واگذار کنید </translation>
+        <source>Accept DCG delegation / Delegate DCG</source>
+        <translation>واگذاری DCG را قبول کنید / DCG را واگذار کنید </translation>
     </message>
     <message>
         <source>Cold Staking address</source>
@@ -857,8 +857,8 @@ address</source>
         <translation>طرح پیشنهادی جدید ایجاد کنید </translation>
     </message>
     <message>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
-        <translation>مطمئن شوید برای هزینه طرح پیشنهادی 50 PIV دارید</translation>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
+        <translation>مطمئن شوید برای هزینه طرح پیشنهادی 50 DCG دارید</translation>
     </message>
     <message>
         <source>Proposal Name</source>
@@ -948,8 +948,8 @@ address</source>
         <translation>تاریخچه اکاونت خود را ببینید</translation>
     </message>
     <message>
-        <source>How to get PIV</source>
-        <translation>چطور PIV بدست آوریم</translation>
+        <source>How to get DCG</source>
+        <translation>چطور DCG بدست آوریم</translation>
     </message>
     <message>
         <source>Sort by</source>
@@ -1060,8 +1060,8 @@ It will start automatically as soon as the wallet has enough confirmations on an
         <translation>آدرس ارسالی را ویرایش کنید</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid PIVX address.</source>
-        <translation>آدرس وارد شده "%1" یک PIV آدرس معتبر نیست. </translation>
+        <source>The entered address "%1" is not a valid DCG address.</source>
+        <translation>آدرس وارد شده "%1" یک DCG آدرس معتبر نیست. </translation>
     </message>
     <message>
         <source>The entered address "%1" is already in the address book.</source>
@@ -1262,8 +1262,8 @@ Be part of the DAO.</source>
         <translation>از آن رو که بار اول است این برنامه به راه انداخته می‌شود، شما می‌توانید محل ذخیره سازی داده توسط %1 را انتخاب کنید. </translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
-        <translation>%1 یک نسخه از بلاکچن PIVX را دانلود و ذخیره خواهد کرد. حداقل %2 گیگابایت داده درین دایرکتوری ذخیره شده، در طول زمان بر حجم آن اضافه خواهد شد. کیف پول نیز درین دایرکتوری ذخیره خواهد گردید. </translation>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <translation>%1 یک نسخه از بلاکچن DCG را دانلود و ذخیره خواهد کرد. حداقل %2 گیگابایت داده درین دایرکتوری ذخیره شده، در طول زمان بر حجم آن اضافه خواهد شد. کیف پول نیز درین دایرکتوری ذخیره خواهد گردید. </translation>
     </message>
     <message>
         <source>Use the default data directory</source>
@@ -1394,8 +1394,8 @@ Be part of the DAO.</source>
         <translation>آی پی آدرس نامعتبر</translation>
     </message>
     <message>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>برای ایجاد یک مسترنود PIVX، شما باید %1 (واحد PIVX) را به شبکه ( با این حال هم، این کوین ها هنوز از شماست و هیچ گاه از دارایی شما کاسته نمیشوند) اختصاص دهید. </translation>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <translation>برای ایجاد یک مسترنود DCG، شما باید %1 (واحد DCG) را به شبکه ( با این حال هم، این کوین ها هنوز از شماست و هیچ گاه از دارایی شما کاسته نمیشوند) اختصاص دهید. </translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1742,8 +1742,8 @@ STAKING</source>
         <translation>آدرس انترنتی URI را باز کنید </translation>
     </message>
     <message>
-        <source>Open PIVX URI</source>
-        <translation>آدرس انترنتی URI PIVX را باز کنید </translation>
+        <source>Open DCG URI</source>
+        <translation>آدرس انترنتی URI DCG را باز کنید </translation>
     </message>
     <message>
         <source>CANCEL</source>
@@ -1844,8 +1844,8 @@ Address: %4
         <translation>امکان راه اندازی pivx نیست، کنترول کننده کلیک-برای-پرداخت</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
-        <translation>امکان خوانش و تجزیه آدرس اینترنتی URI نیست! این می تواند ناشی از آدرس PIVX نامعتبر یا پارامترهای URI نادرست باشد.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
+        <translation>امکان خوانش و تجزیه آدرس اینترنتی URI نیست! این می تواند ناشی از آدرس DCG نامعتبر یا پارامترهای URI نادرست باشد.</translation>
     </message>
 </context>
 <context>
@@ -1968,8 +1968,8 @@ Address: %4
         <translation>مقدار</translation>
     </message>
     <message>
-        <source>Enter PIVX address (e.g. %1)</source>
-        <translation>آدرس PIVX را وارد کنید (برای مثال، %1)</translation>
+        <source>Enter DCG address (e.g. %1)</source>
+        <translation>آدرس DCG را وارد کنید (برای مثال، %1)</translation>
     </message>
     <message>
         <source>%1 d</source>
@@ -2004,8 +2004,8 @@ Address: %4
         <translation>هیچ کدام </translation>
     </message>
     <message>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
-        <translation>خطای جدی رخ داد. PIVX دیگر نمیتواند بطور امن ادامه دهد و خارج می‌شود. </translation>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
+        <translation>خطای جدی رخ داد. DCG دیگر نمیتواند بطور امن ادامه دهد و خارج می‌شود. </translation>
     </message>
     <message>
         <source>Error: Specified data directory "%1" does not exist.</source>
@@ -2271,8 +2271,8 @@ Address: %4
         <translation>بلاکچن </translation>
     </message>
     <message>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
-        <translation>فایل اشکال زدایی جدول ثبت PIVX را از داده دایرکتوری فعلی باز کنید. این عمل برای فایل جدول ثبت بزرگتر میتواند چند ثانیه زمان بر باشد. </translation>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <translation>فایل اشکال زدایی جدول ثبت DCG را از داده دایرکتوری فعلی باز کنید. این عمل برای فایل جدول ثبت بزرگتر میتواند چند ثانیه زمان بر باشد. </translation>
     </message>
     <message>
         <source>Number of Masternodes</source>
@@ -2479,8 +2479,8 @@ Address: %4
         <translation>خروج:</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>به کنسول PIVX RPC خوش آمدید. </translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>به کنسول DCG RPC خوش آمدید. </translation>
     </message>
     <message>
         <source>&amp;Disconnect Node</source>
@@ -2613,8 +2613,8 @@ Address: %4
 <context>
     <name>ReceiveWidget</name>
     <message>
-        <source>Scan the QR code or copy the address to receive PIV</source>
-        <translation>برای دریافت PIV، کود QR را اسکن یا آدرس را کپی کنید</translation>
+        <source>Scan the QR code or copy the address to receive DCG</source>
+        <translation>برای دریافت DCG، کود QR را اسکن یا آدرس را کپی کنید</translation>
     </message>
     <message>
         <source>Transparent</source>
@@ -2625,8 +2625,8 @@ Address: %4
         <translation>محافظت شده</translation>
     </message>
     <message>
-        <source>Accept transparent or shielded PIV</source>
-        <translation>PIV قابل رویت یا محافظت شده را بپذیرید</translation>
+        <source>Accept transparent or shielded DCG</source>
+        <translation>DCG قابل رویت یا محافظت شده را بپذیرید</translation>
     </message>
     <message>
         <source>Add Label</source>
@@ -2910,8 +2910,8 @@ try unlocking the wallet</source>
         <translation>برچسب را وارد کنید </translation>
     </message>
     <message>
-        <source>The fee will be deducted from the amount being sent. The recipient will receive less PIV than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-        <translation>هزینه از مبلغ ارسالی کسر خواهد شد. گیرنده PIV کمتری از آنچه در قسمت مقدار وارد کرده اید دریافت می کند. اگر چندین گیرنده انتخاب شوند، هزینه به طور مساوی تقسیم می شود. </translation>
+        <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+        <translation>هزینه از مبلغ ارسالی کسر خواهد شد. گیرنده DCG کمتری از آنچه در قسمت مقدار وارد کرده اید دریافت می کند. اگر چندین گیرنده انتخاب شوند، هزینه به طور مساوی تقسیم می شود. </translation>
     </message>
     <message>
         <source>Subtract fee from amount</source>
@@ -2957,8 +2957,8 @@ Do you want to continue?</source>
         <translation>به حداکثر مقدار خروجی رسیده شده است</translation>
     </message>
     <message>
-        <source>Parse a PIVX URI</source>
-        <translation>خوانش و تجزیه آدرس انترنتی PIVX URI </translation>
+        <source>Parse a DCG URI</source>
+        <translation>خوانش و تجزیه آدرس انترنتی DCG URI </translation>
     </message>
     <message>
         <source>Invalid entry, previous entries must be valid before add a new one</source>
@@ -3211,9 +3211,9 @@ Remember to write it down and store it safely, otherwise you might lose access t
         <translation>ابزار BIP38</translation>
     </message>
     <message>
-        <source>Encrypt your PIVX addresses (key pair actually) using BIP38 encryption.
+        <source>Encrypt your DCG addresses (key pair actually) using BIP38 encryption.
 Using this mechanism you can share your keys without middle-man risk, only need to store your passphrase safely</source>
-        <translation> با استفاده از رمزگذاری BIP38، آدرس‌های PIVX خود را رمزگذاری کنید (جفت کلید).
+        <translation> با استفاده از رمزگذاری BIP38، آدرس‌های DCG خود را رمزگذاری کنید (جفت کلید).
 با بکارگیری این مکانیسم می توانید کلیدهای خود را بدون خطر فرد وسط به اشتراک بگذارید، فقط باید رمز عبور خود را بطور ایمن ذخیره کنید</translation>
     </message>
     <message>
@@ -3249,8 +3249,8 @@ Using this mechanism you can share your keys without middle-man risk, only need 
         <translation>کلید را رمزگشایی کنید </translation>
     </message>
     <message>
-        <source>PIVX address</source>
-        <translation>آدرس PIVX </translation>
+        <source>DCG address</source>
+        <translation>آدرس DCG </translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -3382,8 +3382,8 @@ Verify that you have installed a predetermined text editor.</source>
 برسی کنید که یک ویرایشگر متن از پیش تعیین شده را نصب کرده اید.</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>به کنسول PIVX RPC خوش آمدید. </translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>به کنسول DCG RPC خوش آمدید. </translation>
     </message>
     <message>
         <source>Use up and down arrows to navigate history, and %1 to clear screen.</source>
@@ -3551,20 +3551,20 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>1) PIVX چیست؟</translation>
     </message>
     <message>
-        <source>2) Why are my PIV unspendable?</source>
-        <translation>2) چرا PIV من غیر قابل مصرف است؟ </translation>
+        <source>2) Why are my DCG unspendable?</source>
+        <translation>2) چرا DCG من غیر قابل مصرف است؟ </translation>
     </message>
     <message>
-        <source>What is PIVX?</source>
-        <translation>PIVX چیست؟</translation>
+        <source>What is DCG?</source>
+        <translation>DCG چیست؟</translation>
     </message>
     <message>
-        <source>Why are my PIV unspendable?</source>
-        <translation>چرا PIV من غیر قابل مصرف است؟</translation>
+        <source>Why are my DCG unspendable?</source>
+        <translation>چرا DCG من غیر قابل مصرف است؟</translation>
     </message>
     <message>
-        <source>How do I stake PIV?</source>
-        <translation>چگونه PIV را سهم گذاری کنم؟ </translation>
+        <source>How do I stake DCG?</source>
+        <translation>چگونه DCG را سهم گذاری کنم؟ </translation>
     </message>
     <message>
         <source>Where should I go if I need support?</source>
@@ -3587,8 +3587,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>بستن بخش سوالات متداول</translation>
     </message>
     <message>
-        <source>3) How do I stake PIV?</source>
-        <translation>3) چگونه PIV را سهم گذاری کنم؟</translation>
+        <source>3) How do I stake DCG?</source>
+        <translation>3) چگونه DCG را سهم گذاری کنم؟</translation>
     </message>
     <message>
         <source>4) Where I should go if I need support?</source>
@@ -3611,16 +3611,16 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>PIVX شکلی از پول آنلاین دیجیتال با استفاده از فناوری بلاک چین است که می تواند به راحتی به صورت جهانی، فوری و با هزینه تقریباً صفر منتقل شود. PIVX دارای امنیت و حریم خصوصی پیشتاز در بازار است و همچنین اولین ارز رمزنگاری PoS (اثبات سهام) است که Sapling (SHIELD)، یک پروتکل حریم خصوصی مبتنی بر zk-SNARKs را پیاده‌سازی می‌کند.</translation>
     </message>
     <message>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>با استفاده از الگوریتم سیستم اجماع اثبات سهام (PoS)، PIVX به همه دارندگان اجازه می‌دهد تا در کسب پاداش‌های بلاک شرکت کنند و در عین حال شبکه را با کیف پول‌های نود کامل ایمن سازند و همچنین Masternodes را برای ایجاد و رای دادن به پیشنهادات پیش ببرند. </translation>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <translation>با استفاده از الگوریتم سیستم اجماع اثبات سهام (PoS)، DCG به همه دارندگان اجازه می‌دهد تا در کسب پاداش‌های بلاک شرکت کنند و در عین حال شبکه را با کیف پول‌های نود کامل ایمن سازند و همچنین Masternodes را برای ایجاد و رای دادن به پیشنهادات پیش ببرند. </translation>
     </message>
     <message>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
-        <translation>PIVX جدیداً دریافت شده به 6 تأییدیه برای واجدشرایط مصرف شدن نیاز دارد که این عمل می‌تواند 6~ دقیقه طول بکشد. </translation>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <translation>DCG جدیداً دریافت شده به 6 تأییدیه برای واجدشرایط مصرف شدن نیاز دارد که این عمل می‌تواند 6~ دقیقه طول بکشد. </translation>
     </message>
     <message>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
-        <translation>برای دیدن و خرج نمودن بالانس ها در شبکه، کیف پول PIVX شما نیاز دارد تا کاملا همگام شود. </translation>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <translation>برای دیدن و خرج نمودن بالانس ها در شبکه، کیف پول DCG شما نیاز دارد تا کاملا همگام شود. </translation>
     </message>
     <message>
         <source>Make sure your wallet is completely synchronized and you are using the latest release.</source>
@@ -3687,8 +3687,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>مزایای اضافی مسترنود:</translation>
     </message>
     <message>
-        <source>Participate in PIVX Governance</source>
-        <translation>در اداره کل PIVX اشتراک کنید</translation>
+        <source>Participate in DCG Governance</source>
+        <translation>در اداره کل DCG اشتراک کنید</translation>
     </message>
     <message>
         <source>Earn Masternode Rewards</source>
@@ -3699,8 +3699,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>گزینه کالا برای فروش آینده</translation>
     </message>
     <message>
-        <source>Help secure the PIVX network</source>
-        <translation>کمک در ایمن سازی شبکه PIVX </translation>
+        <source>Help secure the DCG network</source>
+        <translation>کمک در ایمن سازی شبکه DCG </translation>
     </message>
     <message>
         <source>Requirements:</source>
@@ -4041,8 +4041,8 @@ Are you sure?
         <translation>شخصی سازی گزینه های شبکه نود </translation>
     </message>
     <message>
-        <source>Automatically open the PIVX client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>پورت کاربر PIVX را به صورت خودکار روی روتر باز کنید. این تنها زمانی کار می کند که روتر شما از NAT-PMP پشتیبانی کند و فعال باشد. پورت خارجی می تواند تصادفی باشد.</translation>
+        <source>Automatically open the DCG client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>پورت کاربر DCG را به صورت خودکار روی روتر باز کنید. این تنها زمانی کار می کند که روتر شما از NAT-PMP پشتیبانی کند و فعال باشد. پورت خارجی می تواند تصادفی باشد.</translation>
     </message>
     <message>
         <source>Map port using NAT-PMP</source>
@@ -4239,8 +4239,8 @@ Are you sure?
         <translation>سوالات متداول </translation>
     </message>
     <message>
-        <source>About PIVX</source>
-        <translation>درباره PIVX </translation>
+        <source>About DCG</source>
+        <translation>درباره DCG </translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4971,8 +4971,8 @@ Select fewer inputs with coin control.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;همانطور که مانیفست ما می گوید: حریم خصوصی یک حق اساسی و غیرقابل مذاکره بشر است. این به کاربران این امکان را می دهد که داده های خود را در هر زمان و با هرکسی که می خواهند به اشتراک بگذارند - PIVX به حاکمیت خود معتقد است.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <source>The masternode network is PIVX's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
-        <translation>شبکه مسترنود، لایه دوم شبکه PIVX در بالای بلاک چین است که سازمان خودگردان غیرمتمرکز DAO ما را قادر می‌سازد تا حاکمیت غیرمتمرکز و خزانه‌داری را ارائه دهد.</translation>
+        <source>The masternode network is DCG's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <translation>شبکه مسترنود، لایه دوم شبکه DCG در بالای بلاک چین است که سازمان خودگردان غیرمتمرکز DAO ما را قادر می‌سازد تا حاکمیت غیرمتمرکز و خزانه‌داری را ارائه دهد.</translation>
     </message>
     <message>
         <source>How PIVX respects your privacy?</source>

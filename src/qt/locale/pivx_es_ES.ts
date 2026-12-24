@@ -624,9 +624,9 @@ para staking</translation>
         <translation>Error al cargar las delegaciones:%1</translation>
     </message>
     <message>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
-        <translation>Puedes delegar tus PIV, dejando un nodo activo (nodo en línea 24/7)
+        <translation>Puedes delegar tus DCG, dejando un nodo activo (nodo en línea 24/7)
 Haga Stake en tu nombre, manteniendo las llaves en un lugar seguro fuera de línea.</translation>
     </message>
     <message>
@@ -634,8 +634,8 @@ Haga Stake en tu nombre, manteniendo las llaves en un lugar seguro fuera de lín
         <translation>Ingresa la dirección del propietario</translation>
     </message>
     <message>
-        <source>Accept PIV delegation / Delegate PIV</source>
-        <translation>Aceptar delegación de PIV / PIV Delegados</translation>
+        <source>Accept DCG delegation / Delegate DCG</source>
+        <translation>Aceptar delegación de DCG / DCG Delegados</translation>
     </message>
     <message>
         <source>Cold Staking address</source>
@@ -824,8 +824,8 @@ del propietario </translation>
         <translation>Crear Nueva Propuesta</translation>
     </message>
     <message>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
-        <translation>Asegúrate de tener 50 PIV para la comisión de la propuesta.</translation>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
+        <translation>Asegúrate de tener 50 DCG para la comisión de la propuesta.</translation>
     </message>
     <message>
         <source>Proposal Name</source>
@@ -915,8 +915,8 @@ del propietario </translation>
         <translation>Ver el historial de su cuenta</translation>
     </message>
     <message>
-        <source>How to get PIV</source>
-        <translation>Cómo obtener PIV</translation>
+        <source>How to get DCG</source>
+        <translation>Cómo obtener DCG</translation>
     </message>
     <message>
         <source>Sort by</source>
@@ -951,8 +951,8 @@ del propietario </translation>
         <translation>Staking/Recompensas de MN</translation>
     </message>
     <message>
-        <source>Amount of PIV stakes and masternodes rewards.</source>
-        <translation>Cantidad de recompensas en PIV por stakes y masternodes.</translation>
+        <source>Amount of DCG stakes and masternodes rewards.</source>
+        <translation>Cantidad de recompensas en DCG por stakes y masternodes.</translation>
     </message>
     <message>
         <source>Rewards statistics</source>
@@ -1034,8 +1034,8 @@ It will start automatically as soon as the wallet has enough confirmations on an
         <translation>Editar dirección de envío</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid PIVX address.</source>
-        <translation>La dirección introducida "%1" no es una dirección PIVX válida.</translation>
+        <source>The entered address "%1" is not a valid DCG address.</source>
+        <translation>La dirección introducida "%1" no es una dirección DCG válida.</translation>
     </message>
     <message>
         <source>The entered address "%1" is already in the address book.</source>
@@ -1236,8 +1236,8 @@ Sé parte de la DAO.</translation>
         <translation>Al ser la primera vez que se inicia el programa, usted puede elegir dónde guardará %1 sus datos.</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
-        <translation>%1 descargará y almacenará una copia de la cadena de bloques de PIVX. Se almacenarán al menos %2GB de datos en este directorio y crecerá con el tiempo. La wallet también se almacenará en este directorio.</translation>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <translation>%1 descargará y almacenará una copia de la cadena de bloques de DCG. Se almacenarán al menos %2GB de datos en este directorio y crecerá con el tiempo. La wallet también se almacenará en este directorio.</translation>
     </message>
     <message>
         <source>Use the default data directory</source>
@@ -1404,8 +1404,8 @@ Sé parte de la DAO.</translation>
         <translation>Dirección IP Inválida</translation>
     </message>
     <message>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>Para crear un Masternode de PIVX, debes dedicar %1 (la unidad de PIVX) a la red (sin embargo, estas monedas siguen siendo tuyas y nunca abandonarán tu posesión).</translation>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <translation>Para crear un Masternode de DCG, debes dedicar %1 (la unidad de DCG) a la red (sin embargo, estas monedas siguen siendo tuyas y nunca abandonarán tu posesión).</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1751,8 +1751,8 @@ MAESTROS</translation>
         <translation>Abrir URI</translation>
     </message>
     <message>
-        <source>Open PIVX URI</source>
-        <translation>Abrir PIVX URI</translation>
+        <source>Open DCG URI</source>
+        <translation>Abrir DCG URI</translation>
     </message>
     <message>
         <source>CANCEL</source>
@@ -1841,8 +1841,8 @@ Dirección: %4
         <translation>No se puede iniciar pivx: módulo click-to-pay</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
-        <translation>¡El identificador de la dirección no puede ser analizado! Esto puede ser causado por una dirección PIVX inválida o parámetros del identificador malformados.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
+        <translation>¡El identificador de la dirección no puede ser analizado! Esto puede ser causado por una dirección DCG inválida o parámetros del identificador malformados.</translation>
     </message>
 </context>
 <context>
@@ -1973,8 +1973,8 @@ Dirección: %4
         <translation>Cantidad</translation>
     </message>
     <message>
-        <source>Enter PIVX address (e.g. %1)</source>
-        <translation>Introduzca una dirección PIVX (p.e. %1)</translation>
+        <source>Enter DCG address (e.g. %1)</source>
+        <translation>Introduzca una dirección DCG (p.e. %1)</translation>
     </message>
     <message>
         <source>NETWORK</source>
@@ -1989,8 +1989,8 @@ Dirección: %4
         <translation>Ninguno</translation>
     </message>
     <message>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
-        <translation>Se produjo un error fatal. PIVX ya no puede continuar de forma segura y dejará de funcionar.   </translation>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
+        <translation>Se produjo un error fatal. DCG ya no puede continuar de forma segura y dejará de funcionar.   </translation>
     </message>
     <message>
         <source>Error: Specified data directory "%1" does not exist.</source>
@@ -2248,8 +2248,8 @@ Dirección: %4
         <translation>Blockchain</translation>
     </message>
     <message>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
-        <translation>Abrir el fichero de depuración PIVX en el directorio actual de datos. Esto puede llevar unos segundos para ficheros de depuración grandes.</translation>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <translation>Abrir el fichero de depuración DCG en el directorio actual de datos. Esto puede llevar unos segundos para ficheros de depuración grandes.</translation>
     </message>
     <message>
         <source>Number of Masternodes</source>
@@ -2452,8 +2452,8 @@ Dirección: %4
         <translation>Fuera:</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>Bienvenido a la consola RPC de PIVX.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>Bienvenido a la consola RPC de DCG.</translation>
     </message>
     <message>
         <source>&amp;Disconnect Node</source>
@@ -2566,16 +2566,16 @@ Dirección: %4
 <context>
     <name>ReceiveWidget</name>
     <message>
-        <source>Scan the QR code or copy the address to receive PIV</source>
-        <translation>Escanee el código QR o copie la dirección para recibir PIV</translation>
+        <source>Scan the QR code or copy the address to receive DCG</source>
+        <translation>Escanee el código QR o copie la dirección para recibir DCG</translation>
     </message>
     <message>
         <source>Transparent</source>
         <translation>Transparente</translation>
     </message>
     <message>
-        <source>Accept transparent or shielded PIV</source>
-        <translation>Aceptar PIV transparente o shielded</translation>
+        <source>Accept transparent or shielded DCG</source>
+        <translation>Aceptar DCG transparente o shielded</translation>
     </message>
     <message>
         <source>Add Label</source>
@@ -2851,8 +2851,8 @@ intenta desbloquear la wallet</translation>
         <translation>Introduce una etiqueta</translation>
     </message>
     <message>
-        <source>The fee will be deducted from the amount being sent. The recipient will receive less PIV than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-        <translation>La comisión se deducirá del monto que se envía. El destinatario recibirá menos PIV de lo que ingreses en el campo de cantidad. Si se seleccionan varios destinatarios, la tarifa se divide en partes iguales.</translation>
+        <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+        <translation>La comisión se deducirá del monto que se envía. El destinatario recibirá menos DCG de lo que ingreses en el campo de cantidad. Si se seleccionan varios destinatarios, la tarifa se divide en partes iguales.</translation>
     </message>
     <message>
         <source>Subtract fee from amount</source>
@@ -2898,8 +2898,8 @@ Do you want to continue?</source>
         <translation>Cantidad máxima de salidas alcanzadas</translation>
     </message>
     <message>
-        <source>Parse a PIVX URI</source>
-        <translation>Analizar una PIVX URI</translation>
+        <source>Parse a DCG URI</source>
+        <translation>Analizar una DCG URI</translation>
     </message>
     <message>
         <source>Invalid entry, previous entries must be valid before add a new one</source>
@@ -3154,9 +3154,9 @@ Recuerde anotarlos y almacenarlos de forma segura, de lo contrario, podría perd
         <translation>Herramienta BIP38</translation>
     </message>
     <message>
-        <source>Encrypt your PIVX addresses (key pair actually) using BIP38 encryption.
+        <source>Encrypt your DCG addresses (key pair actually) using BIP38 encryption.
 Using this mechanism you can share your keys without middle-man risk, only need to store your passphrase safely</source>
-        <translation>Cifre sus direcciones PIVX (par de claves en realidad) utilizando cifrado BIP38.
+        <translation>Cifre sus direcciones DCG (par de claves en realidad) utilizando cifrado BIP38.
 Con este mecanismo puede compartir sus claves sin riesgo de intermediarios, solo necesita almacenar su contraseña de forma segura</translation>
     </message>
     <message>
@@ -3192,8 +3192,8 @@ Con este mecanismo puede compartir sus claves sin riesgo de intermediarios, solo
         <translation>LLAVE DESENCRIPTADA</translation>
     </message>
     <message>
-        <source>PIVX address</source>
-        <translation>Dirección PIVX</translation>
+        <source>DCG address</source>
+        <translation>Dirección DCG</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -3325,8 +3325,8 @@ Verify that you have installed a predetermined text editor.</source>
 Verifica que tengas instalado un editor de texto predeterminado.</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>Bienvenido a la consola RPC de PIVX.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>Bienvenido a la consola RPC de DCG.</translation>
     </message>
     <message>
         <source>Use up and down arrows to navigate history, and %1 to clear screen.</source>
@@ -3490,20 +3490,20 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
         <translation>1) ¿Qué es PIVX?</translation>
     </message>
     <message>
-        <source>2) Why are my PIV unspendable?</source>
-        <translation>2) ¿Por qué mis PIV no se pueden gastar?</translation>
+        <source>2) Why are my DCG unspendable?</source>
+        <translation>2) ¿Por qué mis DCG no se pueden gastar?</translation>
     </message>
     <message>
-        <source>What is PIVX?</source>
-        <translation>¿Qué es PIVX?</translation>
+        <source>What is DCG?</source>
+        <translation>¿Qué es DCG?</translation>
     </message>
     <message>
-        <source>Why are my PIV unspendable?</source>
-        <translation>¿Por qué mi PIV no se pueden gastar?</translation>
+        <source>Why are my DCG unspendable?</source>
+        <translation>¿Por qué mi DCG no se pueden gastar?</translation>
     </message>
     <message>
-        <source>How do I stake PIV?</source>
-        <translation>¿Cómo apuesto PIV?</translation>
+        <source>How do I stake DCG?</source>
+        <translation>¿Cómo apuesto DCG?</translation>
     </message>
     <message>
         <source>Where should I go if I need support?</source>
@@ -3526,8 +3526,8 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
         <translation>Cerrar FAQ</translation>
     </message>
     <message>
-        <source>3) How do I stake PIV?</source>
-        <translation>3) ¿Cómo apuesto PIV?</translation>
+        <source>3) How do I stake DCG?</source>
+        <translation>3) ¿Cómo apuesto DCG?</translation>
     </message>
     <message>
         <source>4) Where I should go if I need support?</source>
@@ -3550,16 +3550,16 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
         <translation>PIVX es una forma de dinero digital en línea que utiliza la tecnología blockchain y que se puede transferir fácilmente a nivel mundial, al instante y con comisiones cercanas a cero. PIVX incorpora una seguridad y privacidad líder en el mercado y también es la primera criptomoneda PoS (Prueba de Participación) en implementar Sapling (SHIELD), un protocolo de privacidad basado en zk-SNARKs.</translation>
     </message>
     <message>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
-        <translation>PIVX utiliza un algoritmo de consenso de Prueba de Participación (PoS), permitiendo a todos los propietarios de PIVX participar en la obtención de recompensas de bloque mientras aseguran la red con wallet de nodo completo, así como ejecutar Masternodes para crear y votar propuestas.</translation>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <translation>DCG utiliza un algoritmo de consenso de Prueba de Participación (PoS), permitiendo a todos los propietarios de DCG participar en la obtención de recompensas de bloque mientras aseguran la red con wallet de nodo completo, así como ejecutar Masternodes para crear y votar propuestas.</translation>
     </message>
     <message>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
-        <translation>PIVX recién recibido requiere 6 confirmaciones en la red para ser elegible para gastar, lo cual puede tomar ~6 minutos.</translation>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <translation>DCG recién recibido requiere 6 confirmaciones en la red para ser elegible para gastar, lo cual puede tomar ~6 minutos.</translation>
     </message>
     <message>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
-        <translation>Tu wallet PIVX también necesita estar completamente sincronizada para ver y gastar saldos en la red.</translation>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <translation>Tu wallet DCG también necesita estar completamente sincronizada para ver y gastar saldos en la red.</translation>
     </message>
     <message>
         <source>Make sure your wallet is completely synchronized and you are using the latest release.</source>
@@ -3626,8 +3626,8 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
         <translation>Beneficios de Masternode:</translation>
     </message>
     <message>
-        <source>Participate in PIVX Governance</source>
-        <translation>Participa en la Gobernanza de PIVX.</translation>
+        <source>Participate in DCG Governance</source>
+        <translation>Participa en la Gobernanza de DCG.</translation>
     </message>
     <message>
         <source>Earn Masternode Rewards</source>
@@ -3638,8 +3638,8 @@ Ha habido un error al tratar de guardar la libreta de direcciones en %1. Por fav
         <translation>Opción de mercancía para futuras ventas</translation>
     </message>
     <message>
-        <source>Help secure the PIVX network</source>
-        <translation>Ayuda a asegurar la red de PIVX</translation>
+        <source>Help secure the DCG network</source>
+        <translation>Ayuda a asegurar la red de DCG</translation>
     </message>
     <message>
         <source>Requirements:</source>
@@ -3980,8 +3980,8 @@ Are you sure?
         <translation>Habilitar o deshabilitar la actividad de red</translation>
     </message>
     <message>
-        <source>Automatically open the PIVX client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>Abrir automáticamente el puerto del cliente PIVX en el router. Esto solo funciona cuando tu router admite NAT-PMP y está habilitado. El puerto externo podría ser aleatorio.</translation>
+        <source>Automatically open the DCG client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>Abrir automáticamente el puerto del cliente DCG en el router. Esto solo funciona cuando tu router admite NAT-PMP y está habilitado. El puerto externo podría ser aleatorio.</translation>
     </message>
     <message>
         <source>Map port using NAT-PMP</source>
@@ -4178,8 +4178,8 @@ Are you sure?
         <translation>Preguntas Frecuentes </translation>
     </message>
     <message>
-        <source>About PIVX</source>
-        <translation>Acerca de PIVX</translation>
+        <source>About DCG</source>
+        <translation>Acerca de DCG</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4879,8 +4879,8 @@ Seleccione menos entradas con control de monedas.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Como dice nuestro manifiesto: La privacidad es un derecho humano básico no negociable; concede a los usuarios la libertad de compartir sus datos cuando y con quien quieran - PIVX cree en la auto-soberanía&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <source>The masternode network is PIVX's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
-        <translation>La red masternode es la red de segunda capa de PIVX en la parte superior de la blockchain que permite a nuestra DAO proporcionar un gobierno descentralizado y una tesorería.</translation>
+        <source>The masternode network is DCG's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <translation>La red masternode es la red de segunda capa de DCG en la parte superior de la blockchain que permite a nuestra DAO proporcionar un gobierno descentralizado y una tesorería.</translation>
     </message>
     <message>
         <source>How PIVX respects your privacy?</source>

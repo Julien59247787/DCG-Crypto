@@ -455,7 +455,7 @@ for staking</source>
     <message>
         <location line="-269"/>
         <location line="+461"/>
-        <source>0.00 PIV</source>
+        <source>0.00 DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -696,7 +696,7 @@ for staking</source>
     </message>
     <message>
         <location filename="../pivx/forms/coldstakingwidget.ui" line="-603"/>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -707,7 +707,7 @@ stake on your behalf, while you keep the keys securely offline.</source>
     </message>
     <message>
         <location line="-139"/>
-        <source>Accept PIV delegation / Delegate PIV</source>
+        <source>Accept DCG delegation / Delegate DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -939,7 +939,7 @@ address</source>
     </message>
     <message>
         <location line="+13"/>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1061,7 +1061,7 @@ address</source>
     </message>
     <message>
         <location line="+357"/>
-        <source>How to get PIV</source>
+        <source>How to get DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1106,7 +1106,7 @@ address</source>
     </message>
     <message>
         <location line="+7"/>
-        <source>Amount of PIV stakes and masternodes rewards.</source>
+        <source>Amount of DCG stakes and masternodes rewards.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1231,7 +1231,7 @@ It will start automatically as soon as the wallet has enough confirmations on an
     </message>
     <message>
         <location line="+67"/>
-        <source>The entered address &quot;%1&quot; is not a valid PIVX address.</source>
+        <source>The entered address &quot;%1&quot; is not a valid DCG address.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1479,7 +1479,7 @@ Be part of the DAO.</source>
     </message>
     <message>
         <location line="+18"/>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1707,7 +1707,7 @@ Be part of the DAO.</source>
     </message>
     <message>
         <location line="-123"/>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2139,7 +2139,7 @@ STAKING</source>
     </message>
     <message>
         <location line="+45"/>
-        <source>Open PIVX URI</source>
+        <source>Open DCG URI</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2264,7 +2264,7 @@ Address: %4
     </message>
     <message>
         <location line="+60"/>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -2441,7 +2441,7 @@ Address: %4
     </message>
     <message>
         <location filename="../guiutil.cpp" line="+136"/>
-        <source>Enter PIVX address (e.g. %1)</source>
+        <source>Enter DCG address (e.g. %1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2497,7 +2497,7 @@ Address: %4
     </message>
     <message>
         <location filename="../pivx.cpp" line="+540"/>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2890,7 +2890,7 @@ Address: %4
     </message>
     <message>
         <location line="+93"/>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3152,7 +3152,7 @@ Address: %4
     </message>
     <message>
         <location line="-42"/>
-        <source>Welcome to the PIVX RPC console.</source>
+        <source>Welcome to the DCG RPC console.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3329,7 +3329,7 @@ Address: %4
     <name>ReceiveWidget</name>
     <message>
         <location filename="../pivx/forms/receivewidget.ui" line="+81"/>
-        <source>Scan the QR code or copy the address to receive PIV</source>
+        <source>Scan the QR code or copy the address to receive DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3344,7 +3344,7 @@ Address: %4
     </message>
     <message>
         <location line="+19"/>
-        <source>Accept transparent or shielded PIV</source>
+        <source>Accept transparent or shielded DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3704,7 +3704,7 @@ try unlocking the wallet</source>
     </message>
     <message>
         <location line="+38"/>
-        <source>The fee will be deducted from the amount being sent. The recipient will receive less PIV than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+        <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3760,7 +3760,7 @@ Do you want to continue?</source>
     </message>
     <message>
         <location line="-227"/>
-        <source>Parse a PIVX URI</source>
+        <source>Parse a DCG URI</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4058,7 +4058,7 @@ Remember to write it down and store it safely, otherwise you might lose access t
     </message>
     <message>
         <location line="+7"/>
-        <source>Encrypt your PIVX addresses (key pair actually) using BIP38 encryption.
+        <source>Encrypt your DCG addresses (key pair actually) using BIP38 encryption.
 Using this mechanism you can share your keys without middle-man risk, only need to store your passphrase safely</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4105,7 +4105,7 @@ Using this mechanism you can share your keys without middle-man risk, only need 
     </message>
     <message>
         <location line="+77"/>
-        <source>PIVX address</source>
+        <source>DCG address</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4272,7 +4272,7 @@ Verify that you have installed a predetermined text editor.</source>
     </message>
     <message>
         <location line="+138"/>
-        <source>Welcome to the PIVX RPC console.</source>
+        <source>Welcome to the DCG RPC console.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4482,7 +4482,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+31"/>
-        <source>2) Why are my PIV unspendable?</source>
+        <source>2) Why are my DCG unspendable?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4492,7 +4492,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+18"/>
-        <source>What is PIVX?</source>
+        <source>What is DCG?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4502,7 +4502,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+21"/>
-        <source>Why are my PIV unspendable?</source>
+        <source>Why are my DCG unspendable?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4512,7 +4512,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+18"/>
-        <source>How do I stake PIV?</source>
+        <source>How do I stake DCG?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4557,7 +4557,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+138"/>
-        <source>3) How do I stake PIV?</source>
+        <source>3) How do I stake DCG?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4587,17 +4587,17 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+6"/>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+8"/>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+3"/>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4682,7 +4682,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+2"/>
-        <source>Participate in PIVX Governance</source>
+        <source>Participate in DCG Governance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4697,7 +4697,7 @@ There was an error trying to save the address list to %1. Please try again.</sou
     </message>
     <message>
         <location line="+1"/>
-        <source>Help secure the PIVX network</source>
+        <source>Help secure the DCG network</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5146,7 +5146,7 @@ Are you sure?
     </message>
     <message>
         <location line="+62"/>
-        <source>Automatically open the PIVX client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+        <source>Automatically open the DCG client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5404,7 +5404,7 @@ Are you sure?
     </message>
     <message>
         <location line="+31"/>
-        <source>About PIVX</source>
+        <source>About DCG</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6353,7 +6353,7 @@ Select fewer inputs with coin control.</source>
     </message>
     <message>
         <location line="+83"/>
-        <source>The masternode network is PIVX&apos;s second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <source>The masternode network is DCG&apos;s second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

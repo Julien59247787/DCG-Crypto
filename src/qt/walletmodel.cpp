@@ -401,6 +401,7 @@ bool WalletModel::validateAddress(const QString& address)
     // Only regular base58 addresses and shielded addresses accepted here
     bool isStaking = false, isExchange = false;
     CWDestination dest = Standard::DecodeDestination(address.toStdString(), isStaking, isExchange);
+    if (!DCG_SHIELD_ENABLED && IsShieldedDestination(dest)) return false;
     const auto regDest = boost::get<CTxDestination>(&dest);
     if (regDest && IsValidDestination(*regDest) && isStaking) return false;
     return Standard::IsValidDestination(dest);
@@ -417,7 +418,7 @@ bool WalletModel::validateAddress(const QString& address, bool fStaking, bool& i
     CWDestination dest = Standard::DecodeDestination(address.toStdString(), isStaking, isExchange);
     if (IsShieldedDestination(dest)) {
         isShielded = true;
-        return true;
+        return DCG_SHIELD_ENABLED;
     }
     return Standard::IsValidDestination(dest) && (isStaking == fStaking);
 }

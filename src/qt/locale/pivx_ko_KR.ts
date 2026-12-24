@@ -630,17 +630,17 @@ for staking</source>
         <translation>위임 데이터 로딩 에러: %1</translation>
     </message>
     <message>
-        <source>You can delegate your PIVs, letting a hot node (24/7 online node)
+        <source>You can delegate your DCG, letting a hot node (24/7 online node)
 stake on your behalf, while you keep the keys securely offline.</source>
-        <translation>안전히 개인 프라이빗 키를 오프라인으로 보관한 상태로, 가지고 계신 PIV 를 매일 24시간 온라인으로 돌아가는 핫 노드로 위임하여, 대신 스테이킹을 하게 할수 있습니다. </translation>
+        <translation>안전히 개인 프라이빗 키를 오프라인으로 보관한 상태로, 가지고 계신 DCG 를 매일 24시간 온라인으로 돌아가는 핫 노드로 위임하여, 대신 스테이킹을 하게 할수 있습니다. </translation>
     </message>
     <message>
         <source>Enter owner address</source>
         <translation>Owner 주소 입력</translation>
     </message>
     <message>
-        <source>Accept PIV delegation / Delegate PIV</source>
-        <translation>PIV 위임권 수락하기 / PIV 위임 하기</translation>
+        <source>Accept DCG delegation / Delegate DCG</source>
+        <translation>DCG 위임권 수락하기 / DCG 위임 하기</translation>
     </message>
     <message>
         <source>Cold Staking address</source>
@@ -833,7 +833,7 @@ address</source>
         <translation>새로운 프로포절 만들기</translation>
     </message>
     <message>
-        <source>Make sure you have 50 PIV for the proposal fee</source>
+        <source>Make sure you have 50 DCG for the proposal fee</source>
         <translation>제안된 수수료를 위한 50 PIV를 가지고 있는지 확인하십시오.</translation>
     </message>
     <message>
@@ -924,7 +924,7 @@ address</source>
         <translation>계정의 거래 이력 보기</translation>
     </message>
     <message>
-        <source>How to get PIV</source>
+        <source>How to get DCG</source>
         <translation>PIV를 얻을 수 있는 방법</translation>
     </message>
     <message>
@@ -1031,8 +1031,8 @@ It will start automatically as soon as the wallet has enough confirmations on an
         <translation>보내는 주소 수정</translation>
     </message>
     <message>
-        <source>The entered address "%1" is not a valid PIVX address.</source>
-        <translation>입력된 주소 "%1"는 올바른 PIVX 주소가 아닙니다.</translation>
+        <source>The entered address "%1" is not a valid DCG address.</source>
+        <translation>입력된 주소 "%1"는 올바른 DCG 주소가 아닙니다.</translation>
     </message>
     <message>
         <source>The entered address "%1" is already in the address book.</source>
@@ -1228,8 +1228,8 @@ Be part of the DAO.</source>
         <translation>프로그램을 처음 실행하는 것이므로, %1이 데이터를 저장할 곳을 선택할 수 있습니다.</translation>
     </message>
     <message>
-        <source>%1 will download and store a copy of the PIVX block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
-        <translation>%1은 PIVX 블록 체인의 복사본을 다운로드하고 저장한다. 적어도 %2GB 의 데이터가 이 경로에 저장될 것이고, 이는 시간이 지날 수록 커질 것이다. 지갑 또한 해당 경로에 저장될 것입니다.</translation>
+        <source>%1 will download and store a copy of the DCG block chain. At least %2GB of data will be stored in this directory, and it will grow over time. The wallet will also be stored in this directory.</source>
+        <translation>%1은 DCG 블록 체인의 복사본을 다운로드하고 저장한다. 적어도 %2GB 의 데이터가 이 경로에 저장될 것이고, 이는 시간이 지날 수록 커질 것이다. 지갑 또한 해당 경로에 저장될 것입니다.</translation>
     </message>
     <message>
         <source>Use the default data directory</source>
@@ -1356,8 +1356,8 @@ Be part of the DAO.</source>
         <translation>유효하지 않은 IP 주소 임</translation>
     </message>
     <message>
-        <source>To create a PIVX Masternode you must dedicate %1 (the unit of PIVX) to the network (however, these coins are still yours and will never leave your possession).</source>
-        <translation>PIVX 마스터노드를 생성하기 위해  당신은 네트워크에 %1(PIVX의 단위)를 할당해야만 합니다.(하지만, 이 코인들은 여전히 당신의 것이며 당신의 소유에서 떠나지 않을 것입니다.)</translation>
+        <source>To create a DCG Masternode you must dedicate %1 (the unit of DCG) to the network (however, these coins are still yours and will never leave your possession).</source>
+        <translation>DCG 마스터노드를 생성하기 위해  당신은 네트워크에 %1(PIVX의 단위)를 할당해야만 합니다.(하지만, 이 코인들은 여전히 당신의 것이며 당신의 소유에서 떠나지 않을 것입니다.)</translation>
     </message>
     <message>
         <source>You can deactivate the node and unlock the coins at any time.</source>
@@ -1681,8 +1681,8 @@ STAKING</source>
         <translation>URI 열기</translation>
     </message>
     <message>
-        <source>Open PIVX URI</source>
-        <translation>PIVX URI 열기</translation>
+        <source>Open DCG URI</source>
+        <translation>DCG URI 열기</translation>
     </message>
     <message>
         <source>CANCEL</source>
@@ -1783,8 +1783,8 @@ Address: %4
         <translation>PIVX을 시작할 수 없습니다: 결제하기 위한 클릭 처리</translation>
     </message>
     <message>
-        <source>URI cannot be parsed! This can be caused by an invalid PIVX address or malformed URI parameters.</source>
-        <translation>URI를 분석할 수 없습니다! 이는 잘못된 PIVX 주소 또는 URI 매개변수 손상으로 인해 발생할 수 있습니다.</translation>
+        <source>URI cannot be parsed! This can be caused by an invalid DCG address or malformed URI parameters.</source>
+        <translation>URI를 분석할 수 없습니다! 이는 잘못된 DCG 주소 또는 URI 매개변수 손상으로 인해 발생할 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -1891,8 +1891,8 @@ Address: %4
         <translation>금액</translation>
     </message>
     <message>
-        <source>Enter PIVX address (e.g. %1)</source>
-        <translation>PIVX 주소 입력(예 : %1)</translation>
+        <source>Enter DCG address (e.g. %1)</source>
+        <translation>DCG 주소 입력(예 : %1)</translation>
     </message>
     <message>
         <source>%1 d</source>
@@ -1915,7 +1915,7 @@ Address: %4
         <translation>네트워크</translation>
     </message>
     <message>
-        <source>A fatal error occurred. PIVX can no longer continue safely and will quit.</source>
+        <source>A fatal error occurred. DCG can no longer continue safely and will quit.</source>
         <translation>치명적인 오류가 발생하였습니다. PIVX는 더 이상 안전하게 계속될 수 없으며, 곧 종료됩니다.</translation>
     </message>
     <message>
@@ -2166,8 +2166,8 @@ Address: %4
         <translation>블록체인</translation>
     </message>
     <message>
-        <source>Open the PIVX debug log file from the current data directory. This can take a few seconds for large log files.</source>
-        <translation>현재 데이터 디렉토리에서 PIVX 디버그 로그 파일을 엽니다. 로그 파일이 클 경우, 약간의 시간이 걸릴 수 있습니다.</translation>
+        <source>Open the DCG debug log file from the current data directory. This can take a few seconds for large log files.</source>
+        <translation>현재 데이터 디렉토리에서 DCG 디버그 로그 파일을 엽니다. 로그 파일이 클 경우, 약간의 시간이 걸릴 수 있습니다.</translation>
     </message>
     <message>
         <source>Number of Masternodes</source>
@@ -2374,8 +2374,8 @@ Address: %4
         <translation>출력:</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>PIVX RPC 콘솔에 오신 것을 환영합니다.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>DCG RPC 콘솔에 오신 것을 환영합니다.</translation>
     </message>
     <message>
         <source>&amp;Disconnect Node</source>
@@ -2472,12 +2472,12 @@ Address: %4
 <context>
     <name>ReceiveWidget</name>
     <message>
-        <source>Scan the QR code or copy the address to receive PIV</source>
+        <source>Scan the QR code or copy the address to receive DCG</source>
         <translation>PIV를 받기 위해 QR 코드를 스캔하거나 주소를 복사하십시오.</translation>
     </message>
     <message>
-        <source>Accept transparent or shielded PIV</source>
-        <translation>Transparent / Shielded PIV 받기 주소 선택</translation>
+        <source>Accept transparent or shielded DCG</source>
+        <translation>Transparent / Shielded DCG 받기 주소 선택</translation>
     </message>
     <message>
         <source>Add Label</source>
@@ -2757,7 +2757,7 @@ try unlocking the wallet</source>
         <translation>라벨 입력</translation>
     </message>
     <message>
-        <source>The fee will be deducted from the amount being sent. The recipient will receive less PIV than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+        <source>The fee will be deducted from the amount being sent. The recipient will receive less DCG than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
         <translation>수수료는 보낸 금액에서 차감됩니다. 수취인은 금액 필드에 입력한 것보다 적은 PIV를 받게 됩니다. 다수의 수취인들을 선택하게 되면, 수수료가 동등하게 분할 됩니다.</translation>
     </message>
     <message>
@@ -2803,8 +2803,8 @@ Do you want to continue?</source>
         <translation>최대 한도의 output 갯수에 도달함</translation>
     </message>
     <message>
-        <source>Parse a PIVX URI</source>
-        <translation>PIVX URI 쪼개기</translation>
+        <source>Parse a DCG URI</source>
+        <translation>DCG URI 쪼개기</translation>
     </message>
     <message>
         <source>Invalid entry, previous entries must be valid before add a new one</source>
@@ -3063,8 +3063,8 @@ This option creates a wallet.dat file that can be used to recover your whole bal
         <translation>키 암호 해재</translation>
     </message>
     <message>
-        <source>PIVX address</source>
-        <translation>PIVX 주소</translation>
+        <source>DCG address</source>
+        <translation>DCG 주소</translation>
     </message>
     <message>
         <source>Enter address</source>
@@ -3196,8 +3196,8 @@ Verify that you have installed a predetermined text editor.</source>
 미리 결정된 텍스트 에디터를 인스톨했는지 확인하세요.</translation>
     </message>
     <message>
-        <source>Welcome to the PIVX RPC console.</source>
-        <translation>PIVX RPC 콘솔에 오신 것을 환영합니다.</translation>
+        <source>Welcome to the DCG RPC console.</source>
+        <translation>DCG RPC 콘솔에 오신 것을 환영합니다.</translation>
     </message>
     <message>
         <source>Use up and down arrows to navigate history, and %1 to clear screen.</source>
@@ -3361,20 +3361,20 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>1) PIVX가 무엇입니까?</translation>
     </message>
     <message>
-        <source>2) Why are my PIV unspendable?</source>
+        <source>2) Why are my DCG unspendable?</source>
         <translation>2) 왜 내 PIV는 사용할 수 없는 건가요?</translation>
     </message>
     <message>
-        <source>What is PIVX?</source>
-        <translation>PIVX 가 무엇입니까?</translation>
+        <source>What is DCG?</source>
+        <translation>DCG 가 무엇입니까?</translation>
     </message>
     <message>
-        <source>Why are my PIV unspendable?</source>
+        <source>Why are my DCG unspendable?</source>
         <translation>왜 내 PIV는 사용할 수 없는 건가요?</translation>
     </message>
     <message>
-        <source>How do I stake PIV?</source>
-        <translation>PIV 지분을 가지려면 어떻게 해야하나요?</translation>
+        <source>How do I stake DCG?</source>
+        <translation>DCG 지분을 가지려면 어떻게 해야하나요?</translation>
     </message>
     <message>
         <source>Where should I go if I need support?</source>
@@ -3397,8 +3397,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>FAQ 닫기</translation>
     </message>
     <message>
-        <source>3) How do I stake PIV?</source>
-        <translation>3) PIVX 스테이킹은 어떻게 하나요?</translation>
+        <source>3) How do I stake DCG?</source>
+        <translation>3) DCG 스테이킹은 어떻게 하나요?</translation>
     </message>
     <message>
         <source>4) Where I should go if I need support?</source>
@@ -3421,16 +3421,16 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>PIVX는 블록체인 기술을 사용하는 디지털 온라인 화폐의 한 형태로 전 세계적으로 즉시 송금이 가능하며 수수료가 거의 없습니다. PIVX는 시장을 이끄는 보안&amp;프라이버시를 통합하고, zk-SNARK 기반 개인 정보 보호 프로토콜인 새플링(쉴드)를 구현하는 최초의 PoS(지분 증명) 암호화폐이기도 합니다.</translation>
     </message>
     <message>
-        <source>PIVX utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of PIVX to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
+        <source>DCG utilizes a Proof of Stake (PoS) consensus system algorithm, allowing all owners of DCG to participate in earning block rewards while securing the network with full node wallets, as well as to run Masternodes to create and vote on proposals.</source>
         <translation>PIVX는 지분 증명(Pos)합의 시스템 알고리즘을 활용하여 PIVX의 모든 소유자가 블록을 보상받는 동시에 전체 노드 지갑으로 네트워크를 보호하고 마스터노드를 실행하여 제안을 생성하고 투표할 수 있도록 합니다.</translation>
     </message>
     <message>
-        <source>Newly received PIVX requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
+        <source>Newly received DCG requires 6 confirmations on the network to become eligible for spending which can take ~6 minutes.</source>
         <translation>새로 받은 PIVX는 지불에 ~6분이 걸리는 자격을 가지기 위하여 네트워크에서 6개의 확인을 필요로 한다</translation>
     </message>
     <message>
-        <source>Your PIVX wallet also needs to be completely synchronized to see and spend balances on the network.</source>
-        <translation>당신의 PIVX 지갑은 네트워크 상에서 잔액을 보거나 지불하기 위해 완벽하게 동기화 되어야한다.</translation>
+        <source>Your DCG wallet also needs to be completely synchronized to see and spend balances on the network.</source>
+        <translation>당신의 DCG 지갑은 네트워크 상에서 잔액을 보거나 지불하기 위해 완벽하게 동기화 되어야한다.</translation>
     </message>
     <message>
         <source>Make sure your wallet is completely synchronized and you are using the latest release.</source>
@@ -3497,8 +3497,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>마스터노드 특전:</translation>
     </message>
     <message>
-        <source>Participate in PIVX Governance</source>
-        <translation>PIVX 통치에 참여</translation>
+        <source>Participate in DCG Governance</source>
+        <translation>DCG 통치에 참여</translation>
     </message>
     <message>
         <source>Earn Masternode Rewards</source>
@@ -3509,8 +3509,8 @@ There was an error trying to save the address list to %1. Please try again.</sou
         <translation>미래의 할인을 위한 상품 선택</translation>
     </message>
     <message>
-        <source>Help secure the PIVX network</source>
-        <translation>PIVX 네트워크를 안전하게 하는데 도움을 준다.</translation>
+        <source>Help secure the DCG network</source>
+        <translation>DCG 네트워크를 안전하게 하는데 도움을 준다.</translation>
     </message>
     <message>
         <source>Requirements:</source>
@@ -3839,8 +3839,8 @@ Are you sure?
         <translation>네트워크 노드 설정 옵션</translation>
     </message>
     <message>
-        <source>Automatically open the PIVX client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-        <translation>라우터에서 PIVX 클라이언트 포트를 자동으로 엽니다. 이 기능은 오직 라우터가 NAT-PMP를 지원하고 활성화 된 경우에만 작동합니다. 외부 포트는 무작위로 설정될 수 있습니다.</translation>
+        <source>Automatically open the DCG client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+        <translation>라우터에서 DCG 클라이언트 포트를 자동으로 엽니다. 이 기능은 오직 라우터가 NAT-PMP를 지원하고 활성화 된 경우에만 작동합니다. 외부 포트는 무작위로 설정될 수 있습니다.</translation>
     </message>
     <message>
         <source>Map port using NAT-PMP</source>
@@ -4025,8 +4025,8 @@ Are you sure?
         <translation>도움말</translation>
     </message>
     <message>
-        <source>About PIVX</source>
-        <translation>PIVX 정보</translation>
+        <source>About DCG</source>
+        <translation>DCG 정보</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4689,8 +4689,8 @@ Select fewer inputs with coin control.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;PIVX 선언서(manifesto) 내용: 프라이버시는 타협할 수 없는 인간의 기본적인 인권입니다. 사용자가 원한다면 언제든 누구에게든 정보를 공유할 수 있는 자유를 보장합니다. PIVX는 자기 주권(self sovereignty)을 추구합니다.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <source>The masternode network is PIVX's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
-        <translation>마스터노드 네트워크는 PIVX 블록체인의 상위의 2nd 레이어 네트워크입니다. 이를 통해 탈중앙화 거버넌스 및 예산 관리가 가능한 DAO를 구현합니다.</translation>
+        <source>The masternode network is DCG's second layer network on top of the blockchain that enables our DAO to provide decentralized governance and a treasury.</source>
+        <translation>마스터노드 네트워크는 DCG 블록체인의 상위의 2nd 레이어 네트워크입니다. 이를 통해 탈중앙화 거버넌스 및 예산 관리가 가능한 DAO를 구현합니다.</translation>
     </message>
     <message>
         <source>How PIVX respects your privacy?</source>
