@@ -31,6 +31,20 @@ static bool EnoughSyncAttempts(int nAttempts, int64_t nPhaseStarted)
     return nAttempts >= MASTERNODE_SYNC_THRESHOLD || (nAttempts >= 1 && GetTime() - nPhaseStarted > 30);
 }
 
+// DCG : la pointe a plus d'une heure ET un pair a annonce, en se connectant, une chaine nettement plus longue.
+// Si toute la chaine s'est arretee, personne n'annonce mieux : le staking reste permis, sinon elle ne repartirait plus.
+static bool IsCatchingUpBlocks()
+{
+    if (g_tiertwo_sync_state.IsSynced() || g_tiertwo_sync_state.IsBlockchainSynced()) return false;
+    if (!g_connman || Params().IsRegTestNet() || gArgs.GetBoolArg("-forcesync", false)) return false;
+    const int nOurHeight = mnodeman.GetBestHeight();
+    bool fBehind = false;
+    g_connman->ForEachNode([&fBehind, nOurHeight](CNode* pnode) {
+        if (pnode->nStartingHeight > nOurHeight + 10) fBehind = true;
+    });
+    return fBehind;
+}
+
 CMasternodeSync::CMasternodeSync()
 {
     Reset();
@@ -38,9 +52,8 @@ CMasternodeSync::CMasternodeSync()
 
 bool CMasternodeSync::NotCompleted()
 {
-    // DCG : pas de staking tant que les blocs ne sont pas a jour (l'etape des sporks finit bien avant eux)
-    if (!g_tiertwo_sync_state.IsSynced() && !g_tiertwo_sync_state.IsBlockchainSynced() &&
-        !Params().IsRegTestNet() && !gArgs.GetBoolArg("-forcesync", false)) return true;
+    // DCG : pas de staking pendant le rattrapage des blocs (l'etape des sporks finit bien avant)
+    if (IsCatchingUpBlocks()) return true;
     return (!g_tiertwo_sync_state.IsSynced() && (
             !g_tiertwo_sync_state.IsSporkListSynced() ||
             sporkManager.IsSporkActive(SPORK_8_MASTERNODE_PAYMENT_ENFORCEMENT) ||

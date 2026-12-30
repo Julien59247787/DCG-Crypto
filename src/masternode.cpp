@@ -566,7 +566,8 @@ bool CMasternodePing::CheckAndUpdate(int& nDos, bool fRequireAvailable, bool fCh
 
         // Update ping only if the masternode is in available state (pre-enabled or enabled)
         if (fRequireAvailable && !pmn->IsAvailableState()) {
-            nDos = 20;
+            // DCG : sans penalite. Au reveil du PC, nos masternodes en memoire sont expires : le pair n'y est pour rien.
+            nDos = 0;
             return false;
         }
 
