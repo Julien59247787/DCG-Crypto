@@ -25,6 +25,7 @@ CMasternodeSync masternodeSync;
 // DCG : un wallet neuf ne connait souvent qu'un seul pair (un seul point d'entree). Le code d'origine attend
 // MASTERNODE_SYNC_THRESHOLD (2) pairs differents a chaque etape : il restait sans fin sur "Synchronizing sporks" et
 // le staking ne demarrait pas. Apres 30 s dans l'etape, une seule demande faite suffit.
+static const int64_t LOST_MN_RESYNC_SECONDS = 2 * 60 * 60; // plus long que la memoire des pairs (1 h)
 static bool EnoughSyncAttempts(int nAttempts, int64_t nPhaseStarted)
 {
     return nAttempts >= MASTERNODE_SYNC_THRESHOLD || (nAttempts >= 1 && GetTime() - nPhaseStarted > 30);
@@ -220,6 +221,10 @@ void CMasternodeSync::Process()
         const bool fDcgForceSync = gArgs.GetBoolArg("-forcesync", false);
         if ((!legacy_obsolete && !fDcgForceSync && mnodeman.CountEnabled(true /* only_legacy */) <= 1) ||
             (legacy_obsolete && g_budgetman.CountProposals() == 0)) {
+            // DCG : pas de nouvelle synchro complete avant 2 h. Avec un seul pair, la relancer aussitot (toutes les
+            // 2 min) lui redemande des listes deja donnees : penalites, puis bannissement. En attendant, la liste des
+            // masternodes se remplit par leurs pings.
+            if (GetTime() - nAssetSyncStarted < LOST_MN_RESYNC_SECONDS) return;
             Reset();
         } else {
             return;
@@ -238,7 +243,12 @@ void CMasternodeSync::Process()
 
     // sporks synced but blockchain is not, wait until we're almost at a recent block to continue
     if (!g_tiertwo_sync_state.IsBlockchainSynced() &&
-        RequestedMasternodeAssets > MASTERNODE_SYNC_SPORKS) return;
+        RequestedMasternodeAssets > MASTERNODE_SYNC_SPORKS) {
+        // DCG : le delai de l'etape ne compte qu'a partir de la fin de la synchro des blocs, sinon elle est
+        // abandonnee avant d'avoir rien demande.
+        nAssetSyncStarted = GetTime();
+        return;
+    }
 
     // Skip after legacy obsolete. !TODO: remove when transition to DMN is complete
     bool fLegacyMnObsolete = deterministicMNManager->LegacyMNObsolete();
