@@ -38,6 +38,9 @@ CMasternodeSync::CMasternodeSync()
 
 bool CMasternodeSync::NotCompleted()
 {
+    // DCG : pas de staking tant que les blocs ne sont pas a jour (l'etape des sporks finit bien avant eux)
+    if (!g_tiertwo_sync_state.IsSynced() && !g_tiertwo_sync_state.IsBlockchainSynced() &&
+        !Params().IsRegTestNet() && !gArgs.GetBoolArg("-forcesync", false)) return true;
     return (!g_tiertwo_sync_state.IsSynced() && (
             !g_tiertwo_sync_state.IsSporkListSynced() ||
             sporkManager.IsSporkActive(SPORK_8_MASTERNODE_PAYMENT_ENFORCEMENT) ||

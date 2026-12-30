@@ -525,7 +525,8 @@ bool CMasternodePing::CheckAndUpdate(int& nDos, bool fRequireAvailable, bool fCh
 
     if (sigTime <= GetAdjustedTime() - 60 * 60) {
         LogPrint(BCLog::MNPING,"%s: Signature rejected, too far into the past %s - %d %d \n", __func__, vin.prevout.hash.ToString(), sigTime, GetAdjustedTime());
-        nDos = 30;
+        // DCG : refuse sans penalite (voir plus bas, ping perime)
+        nDos = 0;
         return false;
     }
 
@@ -540,8 +541,9 @@ bool CMasternodePing::CheckAndUpdate(int& nDos, bool fRequireAvailable, bool fCh
     if (!mnodeman.IsWithinDepth(blockHash, 2 * MNPING_DEPTH)) {
         LogPrint(BCLog::MNPING,"%s: Masternode %s block hash %s is too old or has an invalid block hash\n",
                                         __func__, vin.prevout.hash.ToString(), blockHash.ToString());
-        // don't ban peers relaying stale data before the active protocol enforcement
-        nDos = 33;
+        // DCG : refuse sans penalite. Un pair honnete sert des annonces dont le ping a quelques minutes ; avec 33 points
+        // par masternode, un wallet neuf pouvait bannir 24 h le seul point d'entree du reseau.
+        nDos = 0;
         return false;
     }
 
