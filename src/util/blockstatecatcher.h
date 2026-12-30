@@ -8,6 +8,8 @@
 #include "consensus/validation.h"
 #include "validationinterface.h"
 
+#include <memory>
+
 /**
  * Validation interface listener used to get feedback from ProcessNewBlock result.
  */
@@ -17,11 +19,8 @@ public:
     uint256 hash;
     bool found;
     CValidationState state;
-    bool isRegistered{false};
 
-    BlockStateCatcher(const uint256& hashIn) : hash(hashIn), found(false), state(){};
-    ~BlockStateCatcher() { if (isRegistered) UnregisterValidationInterface(this); }
-    void registerEvent() { RegisterValidationInterface(this); isRegistered = true; }
+    explicit BlockStateCatcher(const uint256& hashIn) : hash(hashIn), found(false), state(){};
     void setBlockHash(const uint256& _hash) { clear(); hash = _hash; }
     void clear() { hash.SetNull(); found = false; state = CValidationState(); }
     bool stateErrorFound() { return found && state.IsError(); }
@@ -32,6 +31,26 @@ protected:
         found = true;
         state = stateIn;
     };
+};
+
+/**
+ * Owns a BlockStateCatcher through a shared pointer: a callback already running
+ * on the scheduler thread keeps the listener alive, even when the thread that
+ * created it (the staking thread, for example) has already moved on.
+ */
+class BlockStateCatcherWrapper
+{
+private:
+    std::shared_ptr<BlockStateCatcher> stateCatcher;
+    bool isRegistered{false};
+
+public:
+    explicit BlockStateCatcherWrapper(const uint256& hashIn) : stateCatcher(std::make_shared<BlockStateCatcher>(hashIn)) {}
+    ~BlockStateCatcherWrapper() { if (isRegistered) UnregisterSharedValidationInterface(stateCatcher); }
+    BlockStateCatcherWrapper(const BlockStateCatcherWrapper&) = delete;
+    BlockStateCatcherWrapper& operator=(const BlockStateCatcherWrapper&) = delete;
+    void registerEvent() { RegisterSharedValidationInterface(stateCatcher); isRegistered = true; }
+    BlockStateCatcher& get() const { return *stateCatcher; }
 };
 
 #endif //PIVX_BLOCKSTATECATCHER_H
