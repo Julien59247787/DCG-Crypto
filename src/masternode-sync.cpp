@@ -22,6 +22,14 @@
 class CMasternodeSync;
 CMasternodeSync masternodeSync;
 
+// DCG : un wallet neuf ne connait souvent qu'un seul pair (un seul point d'entree). Le code d'origine attend
+// MASTERNODE_SYNC_THRESHOLD (2) pairs differents a chaque etape : il restait sans fin sur "Synchronizing sporks" et
+// le staking ne demarrait pas. Apres 30 s dans l'etape, une seule demande faite suffit.
+static bool EnoughSyncAttempts(int nAttempts, int64_t nPhaseStarted)
+{
+    return nAttempts >= MASTERNODE_SYNC_THRESHOLD || (nAttempts >= 1 && GetTime() - nPhaseStarted > 30);
+}
+
 CMasternodeSync::CMasternodeSync()
 {
     Reset();
@@ -269,7 +277,7 @@ bool CMasternodeSync::SyncWithNode(CNode* pnode, bool fLegacyMnObsolete)
     if (RequestedMasternodeAssets == MASTERNODE_SYNC_SPORKS) {
 
         // Sync sporks from at least 2 peers
-        if (RequestedMasternodeAttempt >= MASTERNODE_SYNC_THRESHOLD) {
+        if (EnoughSyncAttempts(RequestedMasternodeAttempt, nAssetSyncStarted)) {
             SwitchToNextAsset();
             return false;
         }
@@ -295,7 +303,7 @@ bool CMasternodeSync::SyncWithNode(CNode* pnode, bool fLegacyMnObsolete)
 
         int lastMasternodeList = g_tiertwo_sync_state.GetlastMasternodeList();
         LogPrint(BCLog::MASTERNODE, "CMasternodeSync::Process() - lastMasternodeList %lld (GetTime() - MASTERNODE_SYNC_TIMEOUT) %lld\n", lastMasternodeList, GetTime() - MASTERNODE_SYNC_TIMEOUT);
-        if (lastMasternodeList > 0 && lastMasternodeList < GetTime() - MASTERNODE_SYNC_TIMEOUT * 8 && RequestedMasternodeAttempt >= MASTERNODE_SYNC_THRESHOLD) {
+        if (lastMasternodeList > 0 && lastMasternodeList < GetTime() - MASTERNODE_SYNC_TIMEOUT * 8 && EnoughSyncAttempts(RequestedMasternodeAttempt, nAssetSyncStarted)) {
             // hasn't received a new item in the last 40 seconds AND has sent at least a minimum of MASTERNODE_SYNC_THRESHOLD GETMNLIST requests,
             // so we'll move to the next asset.
             SwitchToNextAsset();
@@ -339,7 +347,7 @@ bool CMasternodeSync::SyncWithNode(CNode* pnode, bool fLegacyMnObsolete)
         }
 
         int lastMasternodeWinner = g_tiertwo_sync_state.GetlastMasternodeWinner();
-        if (lastMasternodeWinner > 0 && lastMasternodeWinner < GetTime() - MASTERNODE_SYNC_TIMEOUT * 2 && RequestedMasternodeAttempt >= MASTERNODE_SYNC_THRESHOLD) { //hasn't received a new item in the last five seconds, so we'll move to the
+        if (lastMasternodeWinner > 0 && lastMasternodeWinner < GetTime() - MASTERNODE_SYNC_TIMEOUT * 2 && EnoughSyncAttempts(RequestedMasternodeAttempt, nAssetSyncStarted)) { //hasn't received a new item in the last five seconds, so we'll move to the
             SwitchToNextAsset();
             // in case we received a budget item while we were syncing the mnw, let's reset the last budget item received time.
             // reason: if we received for example a single proposal +50 seconds ago, then once the budget sync starts (right after this call),
@@ -384,7 +392,7 @@ bool CMasternodeSync::SyncWithNode(CNode* pnode, bool fLegacyMnObsolete)
     if (RequestedMasternodeAssets == MASTERNODE_SYNC_BUDGET) {
         int lastBudgetItem = g_tiertwo_sync_state.GetlastBudgetItem();
         // We'll start rejecting votes if we accidentally get set as synced too soon
-        if (lastBudgetItem > 0 && lastBudgetItem < GetTime() - MASTERNODE_SYNC_TIMEOUT * 10 && RequestedMasternodeAttempt >= MASTERNODE_SYNC_THRESHOLD) {
+        if (lastBudgetItem > 0 && lastBudgetItem < GetTime() - MASTERNODE_SYNC_TIMEOUT * 10 && EnoughSyncAttempts(RequestedMasternodeAttempt, nAssetSyncStarted)) {
             // Hasn't received a new item in the last fifty seconds and more than MASTERNODE_SYNC_THRESHOLD requests were sent,
             // so we'll move to the next asset
             SwitchToNextAsset();
