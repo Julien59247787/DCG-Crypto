@@ -1,7 +1,7 @@
 Daily Crypto Giveaways (DCG) Core — official repository
 =======================================================
 
-DCG is back: version 3.0 "Reborn" (current release: 3.0.2), based on PIVX 5.6.1, continues the original 2020 Daily Crypto Giveaways project
+DCG is back: version 3.0 "Reborn" (current release: 3.0.0, shown as `v3.0.0 (2027)` in the wallet), based on PIVX 5.6.1, continues the original 2020 Daily Crypto Giveaways project
 (same chain, same coins, same binaries `dailycrypto-qt`, `dailycryptod`, `dailycrypto-cli`).
 
 ## Official sources
