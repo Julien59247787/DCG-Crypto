@@ -1362,7 +1362,7 @@ bool AppInitMain()
     RegisterValidationInterface(peerLogic.get());
 
     // sanitize comments per BIP-0014, format user agent and check total size
-    std::vector<std::string> uacomments;
+    std::vector<std::string> uacomments = {DCG_EDITION}; // DCG : distingue la 3.0.0 du lancement des premieres 3.0.0
     for (const std::string& cmt : gArgs.GetArgs("-uacomment")) {
         if (cmt != SanitizeString(cmt, SAFE_CHARS_UA_COMMENT))
             return UIError(strprintf(_("User Agent comment (%s) contains unsafe characters."), cmt));

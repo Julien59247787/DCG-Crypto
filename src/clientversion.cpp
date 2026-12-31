@@ -18,7 +18,7 @@ const std::string CLIENT_NAME(PACKAGE_NAME);
 /**
  * Client version number
  */
-#define CLIENT_VERSION_SUFFIX ""
+#define CLIENT_VERSION_SUFFIX " (" DCG_EDITION ")"
 
 
 /**

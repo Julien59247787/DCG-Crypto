@@ -837,6 +837,9 @@ void TryATMP(const CMutableTransaction& mtx, bool fOverrideFees)
             }
         } else if (fHaveChain) {
             throw JSONRPCError(RPC_TRANSACTION_ALREADY_IN_CHAIN, "transaction already in block chain");
+        } else {
+            // Already in the mempool: do not wait forever for a callback that was never queued.
+            promise.set_value();
         }
 
     } // cs_main

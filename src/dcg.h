@@ -14,6 +14,7 @@
 
 #include "amount.h"
 #include "chainparams.h"
+#include "hash.h"
 #include "key_io.h"
 #include "primitives/transaction.h"
 #include "script/standard.h"
@@ -47,7 +48,8 @@ inline bool DcgIsReborn(int nHeight) { return nHeight >= DcgRebornHeight(); }
 
 // Recompense v1.0.8.2 pour le bloc de hauteur nHeight.
 // Le code d'origine decrementait la hauteur en interne (GetBlockValue(pprev->nHeight + 1) puis nHeight--) :
-// la premine de 60 000 DCG est donc portee par le bloc 2, et le PoS paie 0,1 DCG a partir du bloc 502.
+// la formule place donc la premine de 60 000 DCG au bloc 2, et le PoS paie 0,1 DCG a partir du bloc 502.
+// Sur la chaine reelle, la premine est dans le bloc 3 : IsBlockValueValid l'accepte par sa regle d'avant Reborn.
 inline CAmount DcgLegacyBlockValue(int nHeight)
 {
     const int h = nHeight - 1;
@@ -151,10 +153,10 @@ inline bool DcgCheckRebornReserve(const CTransaction& tx)
 }
 
 // Adresses gelees a partir du bloc Reborn (scan du bloc 325 811 : >= 1 000 DCG ou issues directement de la premine).
-inline bool DcgIsFrozenScript(const CScript& script)
+inline bool DcgIsFrozenKey(const uint160& keyHash)
 {
-    static const std::set<CScript> setFrozen = []() {
-        std::set<CScript> setF;
+    static const std::set<uint160> setFrozen = []() {
+        std::set<uint160> setF;
         static const char* vFrozen[] = {
             "DAZaQzuAB5mo9cRtMwjdQdpQ9LHMpfz9UH", "DHuJ1zsd9LG42h9bAwxZHi7BMLUoKUU25W", "DE2YRvi434AnP9c8quj49acN2vkCiBZFf2",
             "DSiNBMFkaFeJJAFFRvJWsTicDoekUAAuMp", "DEmLvxs96oegKohbmjRadh5EvSXMwhGNaQ", "DPNYT9A6iP26y8eXJ7wKaCddJbkedKd23Y",
@@ -166,10 +168,40 @@ inline bool DcgIsFrozenScript(const CScript& script)
             "DKugpE9jNpBKRokX8dwiR1Kov2sqdgSGp4", "DTwP1CxyCHd6FfRmp49HTHErCXS2uEGYZJ", "DN4L4WgKoNMQG6nJNzXiru5r9mEmycysDe",
             "D7v9EAUJ6iLeEspKLrWUb17cKuL6MA2pET",
         };
-        for (const char* psz : vFrozen) setF.insert(DcgScript(psz));
+        for (const char* psz : vFrozen) {
+            const CTxDestination dest = DecodeDestination(psz);
+            const CKeyID* keyID = boost::get<CKeyID>(&dest);
+            assert(keyID);
+            setF.insert(*keyID);
+        }
         return setF;
     }();
-    return setFrozen.count(script) > 0;
+    return setFrozen.count(keyHash) > 0;
+}
+
+// Le gel porte sur la cle, quelle que soit la forme de la sortie : adresse, cle publique directe (anciens gains de
+// staking), adresse d'echange, delegation (cle du proprietaire) ou multisignature contenant une cle gelee.
+inline bool DcgIsFrozenScript(const CScript& script)
+{
+    txnouttype type;
+    std::vector<std::vector<unsigned char>> vSolutions;
+    if (!Solver(script, type, vSolutions)) return false;
+    switch (type) {
+    case TX_PUBKEY:
+        return DcgIsFrozenKey(Hash160(vSolutions[0]));
+    case TX_PUBKEYHASH:
+    case TX_EXCHANGEADDR:
+        return DcgIsFrozenKey(uint160(vSolutions[0]));
+    case TX_COLDSTAKE:
+        return DcgIsFrozenKey(uint160(vSolutions[1])); // [0] = cle du staker, [1] = cle du proprietaire
+    case TX_MULTISIG:
+        for (size_t i = 1; i + 1 < vSolutions.size(); i++) {
+            if (DcgIsFrozenKey(Hash160(vSolutions[i]))) return true;
+        }
+        return false;
+    default:
+        return false;
+    }
 }
 
 inline bool DcgIsFrozenInput(const CScript& scriptPubKey, int nSpendHeight)

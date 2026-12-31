@@ -1090,6 +1090,20 @@ static void SendMoney(CWallet* const pwallet, const CTxDestination& address, CAm
 
 static SaplingOperation CreateShieldedTransaction(CWallet* const pwallet, const JSONRPCRequest& request);
 
+/** Add the wallet comments to an already committed transaction, and write them to disk. */
+static void StoreTxComments(CWallet* const pwallet, const uint256& txid, const std::string& commentStr, const std::string& toStr)
+{
+    if (commentStr.empty() && toStr.empty()) return;
+    LOCK(pwallet->cs_wallet);
+    CWalletTx& wtx = pwallet->mapWallet.at(txid);
+    if (!commentStr.empty()) wtx.mapValue["comment"] = commentStr;
+    if (!toStr.empty()) wtx.mapValue["to"] = toStr;
+    // The transaction is already sent: a write failure must not look like a failed payment.
+    if (!WalletBatch(pwallet->GetDBHandle()).WriteTx(wtx)) {
+        LogPrintf("%s: unable to write the comments of %s\n", __func__, txid.ToString());
+    }
+}
+
 /*
  * redirect sendtoaddress/sendmany inputs to shieldsendmany implementation (CreateShieldedTransaction)
  */
@@ -1129,15 +1143,7 @@ static UniValue ShieldSendManyTo(CWallet * const pwallet,
         throw JSONRPCError(RPC_WALLET_ERROR, res.getError());
 
     // add comments
-    const uint256& txHash = uint256S(txid);
-    auto it = pwallet->mapWallet.find(txHash);
-    assert(it != pwallet->mapWallet.end());
-    if (!commentStr.empty()) {
-        it->second.mapValue["comment"] = commentStr;
-    }
-    if (!toStr.empty()) {
-        it->second.mapValue["to"] = toStr;
-    }
+    StoreTxComments(pwallet, uint256S(txid), commentStr, toStr);
 
     return txid;
 }
@@ -1211,13 +1217,9 @@ UniValue sendtoaddress(const JSONRPCRequest& request)
     SendMoney(pwallet, address, nAmount, fSubtractFeeFromAmount, tx);
 
     // Wallet comments
-    CWalletTx& wtx = pwallet->mapWallet.at(tx->GetHash());
-    if (!commentStr.empty())
-        wtx.mapValue["comment"] = commentStr;
-    if (!toStr.empty())
-        wtx.mapValue["to"] = toStr;
+    StoreTxComments(pwallet, tx->GetHash(), commentStr, toStr);
 
-    return wtx.GetHash().GetHex();
+    return tx->GetHash().GetHex();
 }
 
 static UniValue CreateColdStakeDelegation(CWallet* const pwallet, const UniValue& params, CTransactionRef& txNew, CReserveKey& reservekey)
@@ -2410,12 +2412,9 @@ static UniValue legacy_sendmany(CWallet* const pwallet, const UniValue& sendTo, 
         throw JSONRPCError(RPC_WALLET_ERROR, res.ToString());
 
     // Set comment
-    CWalletTx& wtx = pwallet->mapWallet.at(txNew->GetHash());
-    if (!comment.empty()) {
-        wtx.mapValue["comment"] = comment;
-    }
+    StoreTxComments(pwallet, txNew->GetHash(), comment, "");
 
-    return wtx.GetHash().GetHex();
+    return txNew->GetHash().GetHex();
 }
 
 /*

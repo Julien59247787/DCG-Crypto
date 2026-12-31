@@ -36,6 +36,9 @@
 #include <string>
 #include <vector>
 
+//! DCG : edition du lancement, affichee partout ou la version l'est (d'autres fichiers 3.0.0 ont ete publies en 2026)
+#define DCG_EDITION "2027"
+
 static const int CLIENT_VERSION =
     1000000 * CLIENT_VERSION_MAJOR  ///
     + 10000 * CLIENT_VERSION_MINOR  ///
