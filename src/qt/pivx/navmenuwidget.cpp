@@ -19,7 +19,7 @@ NavMenuWidget::NavMenuWidget(PIVXGUI *mainWindow, QWidget *parent) :
     setCssProperty(ui->imgLogo, "img-nav-logo");
 
     // App version
-    ui->labelVersion->setText(QString(tr("v%1")).arg(QString::fromStdString(FormatVersionFriendly())));
+    ui->labelVersion->setText(QString(tr("v%1")).arg(QString::fromStdString(FormatVersionFriendly())) + "\n(" DCG_EDITION ")");
     ui->labelVersion->setProperty("cssClass", "text-title-white");
 
     // Buttons
@@ -39,6 +39,7 @@ NavMenuWidget::NavMenuWidget(PIVXGUI *mainWindow, QWidget *parent) :
     ui->btnSettings->setToolButtonStyle(Qt::ToolButtonTextUnderIcon);
     ui->btnGovernance->setProperty("name", "governance");
     ui->btnGovernance->setToolButtonStyle(Qt::ToolButtonTextUnderIcon);
+    ui->btnGovernance->setVisible(false); // DCG : le vote de budget de PIVX est ferme sur notre reseau
     btns = {ui->btnDashboard, ui->btnSend, ui->btnReceive, ui->btnAddress, ui->btnMaster, ui->btnColdStaking, ui->btnSettings, ui->btnGovernance};
     onNavSelected(ui->btnDashboard, true);
 

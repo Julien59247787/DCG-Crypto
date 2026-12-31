@@ -49,7 +49,7 @@ Splash::Splash(const NetworkStyle* networkStyle) :
     ui->frame->setProperty("cssClass", "container-splash");
     ui->layoutProgress->setProperty("cssClass", "bg-progress");
     ui->imgLogo->setProperty("cssClass", "img-splash-logo");
-    ui->lblVersion->setText(QString("v") + QString::fromStdString(FormatVersionFriendly()));
+    ui->lblVersion->setText(QString("v") + QString::fromStdString(FormatVersionFriendly()) + " (" DCG_EDITION ")");
 
     // DCG : etiquette "REBORN" facon post-it sur l'ecran de demarrage (relance 2026)
     QLabel* lblDcgReborn = new QLabel(ui->frame);
