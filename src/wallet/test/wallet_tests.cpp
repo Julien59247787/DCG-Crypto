@@ -557,6 +557,39 @@ void CheckBalances(const CWalletTx& tx,
     BOOST_CHECK(tx.IsAmountCached(CWalletTx::DEBIT, ISMINE_SPENDABLE));
 }
 
+// A rescan can report a transaction in its new block while the wallet still has it in the old one
+// (reorganization not yet delivered by the validation queue): the wallet must follow, not abort.
+BOOST_AUTO_TEST_CASE(rescan_during_reorg_tests)
+{
+    CWallet wallet("dummy", WalletDatabase::CreateMock());
+    bool fFirstRun;
+    BOOST_REQUIRE(wallet.LoadWallet(fFirstRun) == DB_LOAD_OK);
+
+    CMutableTransaction mtx;
+    mtx.vout.emplace_back(1 * COIN, CScript() << OP_TRUE);
+    const CTransactionRef tx = MakeTransactionRef(mtx);
+    const uint256 oldBlock = uint256S("0a");
+    const uint256 newBlock = uint256S("0b");
+
+    LOCK2(cs_main, wallet.cs_wallet);
+    auto add = [&](CWalletTx::Status status, int height, const uint256& block, int index) {
+        CWalletTx wtx(&wallet, tx);
+        wtx.m_confirm = CWalletTx::Confirmation(status, height, block, index);
+        BOOST_CHECK(wallet.AddToWallet(wtx));
+        const CWalletTx::Confirmation& res = wallet.mapWallet.at(tx->GetHash()).m_confirm;
+        BOOST_CHECK(res.status == status);
+        BOOST_CHECK_EQUAL(res.block_height, height);
+        BOOST_CHECK(res.hashBlock == block);
+        BOOST_CHECK_EQUAL(res.nIndex, index);
+    };
+    add(CWalletTx::Status::CONFIRMED, 10, oldBlock, 2);
+    add(CWalletTx::Status::CONFIRMED, 11, newBlock, 1);    // the rescan is ahead of the queue
+    add(CWalletTx::Status::UNCONFIRMED, 0, UINT256_ZERO, 0); // then the old block is disconnected
+    add(CWalletTx::Status::CONFIRMED, 11, newBlock, 1);    // and the new one connected
+    add(CWalletTx::Status::CONFIRMED, 11, newBlock, 1);    // same block again: nothing changes
+    BOOST_CHECK_EQUAL(wallet.mapWallet.size(), 1U);
+}
+
 /**
  * Validates the correct behaviour of the CWalletTx "standard" balance methods.
  * (where "standard" is defined by direct P2PKH scripts, no P2CS contracts nor other types)

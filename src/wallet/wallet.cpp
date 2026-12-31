@@ -1008,7 +1008,10 @@ bool CWallet::AddToWallet(const CWalletTx& wtxIn, bool fFlushOnClose)
 
     bool fUpdated = false;
     if (!fInsertedNew) {
-        if (wtxIn.m_confirm.status != wtx.m_confirm.status) {
+        // DCG: a rescan can see a transaction in its new block before the wallet has been told, by the
+        // validation queue, that the old block was disconnected. Follow the active chain instead of
+        // aborting: the queued notifications then set the same final state.
+        if (wtxIn.m_confirm.status != wtx.m_confirm.status || wtxIn.m_confirm.hashBlock != wtx.m_confirm.hashBlock) {
             wtx.m_confirm.status = wtxIn.m_confirm.status;
             wtx.m_confirm.nIndex = wtxIn.m_confirm.nIndex;
             wtx.m_confirm.hashBlock = wtxIn.m_confirm.hashBlock;
@@ -1017,7 +1020,6 @@ bool CWallet::AddToWallet(const CWalletTx& wtxIn, bool fFlushOnClose)
             fUpdated = true;
         } else {
             assert(wtx.m_confirm.nIndex == wtxIn.m_confirm.nIndex);
-            assert(wtx.m_confirm.hashBlock == wtxIn.m_confirm.hashBlock);
             assert(wtx.m_confirm.block_height == wtxIn.m_confirm.block_height);
         }
         if (HasSaplingSPKM() && m_sspk_man->UpdatedNoteData(wtxIn, wtx)) {
