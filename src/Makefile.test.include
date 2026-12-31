@@ -107,6 +107,7 @@ BITCOIN_TESTS =\
   test/convertbits_tests.cpp \
   test/compress_tests.cpp \
   test/crypto_tests.cpp \
+  test/dcg_tests.cpp \
   test/cuckoocache_tests.cpp \
   test/DoS_tests.cpp \
   test/evo_deterministicmns_tests.cpp \

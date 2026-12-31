@@ -125,6 +125,7 @@ set(BITCOIN_TESTS
         ${CMAKE_CURRENT_SOURCE_DIR}/convertbits_tests.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/compress_tests.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/crypto_tests.cpp
+        ${CMAKE_CURRENT_SOURCE_DIR}/dcg_tests.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/cuckoocache_tests.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/DoS_tests.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/evo_deterministicmns_tests.cpp
